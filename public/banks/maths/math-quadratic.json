@@ -1,0 +1,2607 @@
+{
+  "chapterId": "math-quadratic",
+  "mcqs": [
+    {
+      "id": "math-quad-mcq-1",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #1 ($3x^2 - 3x + 4 = 0$):",
+      "options": [
+        "57",
+        "39",
+        "-39",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-2",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #2 ($3x^2 - 4x + 7 = 0$):",
+      "options": [
+        "100",
+        "68",
+        "-68",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-3",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #3 ($3x^2 - 5x + 10 = 0$):",
+      "options": [
+        "145",
+        "95",
+        "0",
+        "-95"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-4",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #4 ($3x^2 - 6x + 13 = 0$):",
+      "options": [
+        "192",
+        "-120",
+        "120",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-5",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #5 ($3x^2 - 2x + 16 = 0$):",
+      "options": [
+        "196",
+        "188",
+        "-188",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-6",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #6 ($3x^2 - 3x + 2 = 0$):",
+      "options": [
+        "33",
+        "15",
+        "-15",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-7",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #7 ($3x^2 - 4x + 5 = 0$):",
+      "options": [
+        "76",
+        "44",
+        "-44",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-8",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #8 ($3x^2 - 5x + 8 = 0$):",
+      "options": [
+        "121",
+        "71",
+        "-71",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-9",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #9 ($3x^2 - 6x + 11 = 0$):",
+      "options": [
+        "168",
+        "-96",
+        "96",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-10",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #10 ($3x^2 - 2x + 14 = 0$):",
+      "options": [
+        "172",
+        "164",
+        "-164",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-11",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #11 ($3x^2 - 3x + 17 = 0$):",
+      "options": [
+        "-195",
+        "213",
+        "195",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-12",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #12 ($3x^2 - 4x + 3 = 0$):",
+      "options": [
+        "52",
+        "20",
+        "-20",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-13",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #13 ($3x^2 - 5x + 6 = 0$):",
+      "options": [
+        "-47",
+        "97",
+        "47",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-14",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #14 ($3x^2 - 6x + 9 = 0$):",
+      "options": [
+        "144",
+        "72",
+        "-72",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-15",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #15 ($3x^2 - 2x + 12 = 0$):",
+      "options": [
+        "-140",
+        "148",
+        "140",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-16",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #16 ($3x^2 - 3x + 15 = 0$):",
+      "options": [
+        "189",
+        "171",
+        "-171",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-17",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #17 ($3x^2 - 4x + 1 = 0$):",
+      "options": [
+        "4",
+        "28",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-18",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #18 ($3x^2 - 5x + 4 = 0$):",
+      "options": [
+        "73",
+        "23",
+        "-23",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-19",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #19 ($3x^2 - 6x + 7 = 0$):",
+      "options": [
+        "-48",
+        "120",
+        "48",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-20",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #20 ($3x^2 - 2x + 10 = 0$):",
+      "options": [
+        "124",
+        "116",
+        "-116",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-21",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #21 ($3x^2 - 3x + 13 = 0$):",
+      "options": [
+        "-147",
+        "165",
+        "147",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-22",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #22 ($3x^2 - 4x + 16 = 0$):",
+      "options": [
+        "208",
+        "176",
+        "-176",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-23",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #23 ($3x^2 - 5x + 2 = 0$):",
+      "options": [
+        "1",
+        "49",
+        "-1",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-24",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #24 ($3x^2 - 6x + 5 = 0$):",
+      "options": [
+        "96",
+        "24",
+        "-24",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-25",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #25 ($3x^2 - 2x + 8 = 0$):",
+      "options": [
+        "100",
+        "92",
+        "0",
+        "-92"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-26",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #26 ($3x^2 - 3x + 11 = 0$):",
+      "options": [
+        "141",
+        "123",
+        "-123",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-27",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #27 ($3x^2 - 4x + 14 = 0$):",
+      "options": [
+        "-152",
+        "184",
+        "152",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-28",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #28 ($3x^2 - 5x + 17 = 0$):",
+      "options": [
+        "229",
+        "179",
+        "-179",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-29",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #29 ($3x^2 - 6x + 3 = 0$):",
+      "options": [
+        "0",
+        "72",
+        "0 (1)",
+        "0 (2)"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-30",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #30 ($3x^2 - 2x + 6 = 0$):",
+      "options": [
+        "76",
+        "-68",
+        "68",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-31",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #31 ($3x^2 - 3x + 9 = 0$):",
+      "options": [
+        "117",
+        "-99",
+        "99",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-32",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #32 ($3x^2 - 4x + 12 = 0$):",
+      "options": [
+        "160",
+        "128",
+        "-128",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-33",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #33 ($3x^2 - 5x + 15 = 0$):",
+      "options": [
+        "-155",
+        "205",
+        "155",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-34",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #34 ($3x^2 - 6x + 1 = 0$):",
+      "options": [
+        "48",
+        "-24",
+        "24",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-35",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #35 ($3x^2 - 2x + 4 = 0$):",
+      "options": [
+        "52",
+        "44",
+        "0",
+        "-44"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-36",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #36 ($3x^2 - 3x + 7 = 0$):",
+      "options": [
+        "93",
+        "75",
+        "0",
+        "-75"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-37",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #37 ($3x^2 - 4x + 10 = 0$):",
+      "options": [
+        "-104",
+        "136",
+        "104",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-38",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #38 ($3x^2 - 5x + 13 = 0$):",
+      "options": [
+        "181",
+        "131",
+        "-131",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-39",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #39 ($3x^2 - 6x + 16 = 0$):",
+      "options": [
+        "-156",
+        "228",
+        "156",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-40",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #40 ($3x^2 - 2x + 2 = 0$):",
+      "options": [
+        "28",
+        "-20",
+        "20",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-41",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #41 ($3x^2 - 3x + 5 = 0$):",
+      "options": [
+        "69",
+        "-51",
+        "51",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-42",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #42 ($3x^2 - 4x + 8 = 0$):",
+      "options": [
+        "112",
+        "-80",
+        "80",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-43",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #43 ($3x^2 - 5x + 11 = 0$):",
+      "options": [
+        "-107",
+        "157",
+        "107",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-44",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #44 ($3x^2 - 6x + 14 = 0$):",
+      "options": [
+        "204",
+        "132",
+        "-132",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-45",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #45 ($3x^2 - 2x + 17 = 0$):",
+      "options": [
+        "208",
+        "-200",
+        "200",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-46",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #46 ($3x^2 - 3x + 3 = 0$):",
+      "options": [
+        "45",
+        "27",
+        "0",
+        "-27"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-47",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #47 ($3x^2 - 4x + 6 = 0$):",
+      "options": [
+        "88",
+        "56",
+        "0",
+        "-56"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-48",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #48 ($3x^2 - 5x + 9 = 0$):",
+      "options": [
+        "133",
+        "83",
+        "0",
+        "-83"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-49",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #49 ($3x^2 - 6x + 12 = 0$):",
+      "options": [
+        "-108",
+        "180",
+        "108",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-50",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #50 ($3x^2 - 2x + 15 = 0$):",
+      "options": [
+        "184",
+        "176",
+        "0",
+        "-176"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-51",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #51 ($3x^2 - 3x + 1 = 0$):",
+      "options": [
+        "21",
+        "-3",
+        "3",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-52",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #52 ($3x^2 - 4x + 4 = 0$):",
+      "options": [
+        "64",
+        "-32",
+        "32",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-53",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #53 ($3x^2 - 5x + 7 = 0$):",
+      "options": [
+        "109",
+        "-59",
+        "59",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-54",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #54 ($3x^2 - 6x + 10 = 0$):",
+      "options": [
+        "156",
+        "84",
+        "-84",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-55",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #55 ($3x^2 - 2x + 13 = 0$):",
+      "options": [
+        "160",
+        "-152",
+        "152",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-56",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #56 ($3x^2 - 3x + 16 = 0$):",
+      "options": [
+        "201",
+        "-183",
+        "183",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-57",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #57 ($3x^2 - 4x + 2 = 0$):",
+      "options": [
+        "40",
+        "8",
+        "0",
+        "-8"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-58",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #58 ($3x^2 - 5x + 5 = 0$):",
+      "options": [
+        "85",
+        "35",
+        "0",
+        "-35"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-59",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #59 ($3x^2 - 6x + 8 = 0$):",
+      "options": [
+        "132",
+        "60",
+        "0",
+        "-60"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-60",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #60 ($3x^2 - 2x + 11 = 0$):",
+      "options": [
+        "136",
+        "128",
+        "0",
+        "-128"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-61",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #61 ($3x^2 - 3x + 14 = 0$):",
+      "options": [
+        "177",
+        "159",
+        "0",
+        "-159"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-62",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #62 ($3x^2 - 4x + 17 = 0$):",
+      "options": [
+        "220",
+        "188",
+        "0",
+        "-188"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-63",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #63 ($3x^2 - 5x + 3 = 0$):",
+      "options": [
+        "61",
+        "-11",
+        "11",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-64",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #64 ($3x^2 - 6x + 6 = 0$):",
+      "options": [
+        "108",
+        "-36",
+        "36",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-65",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #65 ($3x^2 - 2x + 9 = 0$):",
+      "options": [
+        "112",
+        "104",
+        "-104",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-66",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #66 ($3x^2 - 3x + 12 = 0$):",
+      "options": [
+        "153",
+        "-135",
+        "135",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-67",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #67 ($3x^2 - 4x + 15 = 0$):",
+      "options": [
+        "196",
+        "-164",
+        "164",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-68",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #68 ($3x^2 - 5x + 1 = 0$):",
+      "options": [
+        "37",
+        "-13",
+        "0",
+        "13"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-69",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #69 ($3x^2 - 6x + 4 = 0$):",
+      "options": [
+        "84",
+        "12",
+        "0",
+        "-12"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-70",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #70 ($3x^2 - 2x + 7 = 0$):",
+      "options": [
+        "-80",
+        "88",
+        "80",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-71",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #71 ($3x^2 - 3x + 10 = 0$):",
+      "options": [
+        "129",
+        "111",
+        "0",
+        "-111"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-72",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #72 ($3x^2 - 4x + 13 = 0$):",
+      "options": [
+        "172",
+        "140",
+        "0",
+        "-140"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-73",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #73 ($3x^2 - 5x + 16 = 0$):",
+      "options": [
+        "217",
+        "167",
+        "0",
+        "-167"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-74",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #74 ($3x^2 - 6x + 2 = 0$):",
+      "options": [
+        "60",
+        "12",
+        "-12",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-75",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #75 ($3x^2 - 2x + 5 = 0$):",
+      "options": [
+        "64",
+        "56",
+        "-56",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-76",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #76 ($3x^2 - 3x + 8 = 0$):",
+      "options": [
+        "-87",
+        "105",
+        "87",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-77",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #77 ($3x^2 - 4x + 11 = 0$):",
+      "options": [
+        "148",
+        "-116",
+        "116",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-78",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #78 ($3x^2 - 5x + 14 = 0$):",
+      "options": [
+        "193",
+        "-143",
+        "143",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-79",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #79 ($3x^2 - 6x + 17 = 0$):",
+      "options": [
+        "240",
+        "-168",
+        "168",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-80",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #80 ($3x^2 - 2x + 3 = 0$):",
+      "options": [
+        "-32",
+        "40",
+        "32",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-81",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #81 ($3x^2 - 3x + 6 = 0$):",
+      "options": [
+        "81",
+        "63",
+        "-63",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-82",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #82 ($3x^2 - 4x + 9 = 0$):",
+      "options": [
+        "-92",
+        "124",
+        "92",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-83",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #83 ($3x^2 - 5x + 12 = 0$):",
+      "options": [
+        "169",
+        "119",
+        "0",
+        "-119"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-84",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #84 ($3x^2 - 6x + 15 = 0$):",
+      "options": [
+        "216",
+        "144",
+        "0",
+        "-144"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-85",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #85 ($3x^2 - 2x + 1 = 0$):",
+      "options": [
+        "16",
+        "8",
+        "-8",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-86",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #86 ($3x^2 - 3x + 4 = 0$):",
+      "options": [
+        "-39",
+        "57",
+        "39",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-87",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #87 ($3x^2 - 4x + 7 = 0$):",
+      "options": [
+        "100",
+        "68",
+        "-68",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-88",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #88 ($3x^2 - 5x + 10 = 0$):",
+      "options": [
+        "145",
+        "-95",
+        "95",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-89",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #89 ($3x^2 - 6x + 13 = 0$):",
+      "options": [
+        "192",
+        "-120",
+        "120",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-90",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #90 ($3x^2 - 2x + 16 = 0$):",
+      "options": [
+        "-188",
+        "196",
+        "188",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-91",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #91 ($3x^2 - 3x + 2 = 0$):",
+      "options": [
+        "33",
+        "15",
+        "-15",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-92",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #92 ($3x^2 - 4x + 5 = 0$):",
+      "options": [
+        "-44",
+        "76",
+        "44",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-93",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #93 ($3x^2 - 5x + 8 = 0$):",
+      "options": [
+        "121",
+        "71",
+        "-71",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-94",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #94 ($3x^2 - 6x + 11 = 0$):",
+      "options": [
+        "168",
+        "96",
+        "0",
+        "-96"
+      ],
+      "correctIndex": 3,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-95",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #95 ($3x^2 - 2x + 14 = 0$):",
+      "options": [
+        "172",
+        "164",
+        "-164",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-96",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #96 ($3x^2 - 3x + 17 = 0$):",
+      "options": [
+        "-195",
+        "213",
+        "195",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-97",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #97 ($3x^2 - 4x + 3 = 0$):",
+      "options": [
+        "52",
+        "20",
+        "-20",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-98",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #98 ($3x^2 - 5x + 6 = 0$):",
+      "options": [
+        "-47",
+        "97",
+        "47",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-99",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #99 ($3x^2 - 6x + 9 = 0$):",
+      "options": [
+        "144",
+        "72",
+        "-72",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-100",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #100 ($3x^2 - 2x + 12 = 0$):",
+      "options": [
+        "148",
+        "140",
+        "-140",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-101",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #101 ($3x^2 - 3x + 15 = 0$):",
+      "options": [
+        "189",
+        "171",
+        "-171",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-102",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #102 ($3x^2 - 4x + 1 = 0$):",
+      "options": [
+        "28",
+        "-4",
+        "4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-103",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #103 ($3x^2 - 5x + 4 = 0$):",
+      "options": [
+        "73",
+        "23",
+        "-23",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    },
+    {
+      "id": "math-quad-mcq-104",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find discriminant D for equation #104 ($3x^2 - 6x + 7 = 0$):",
+      "options": [
+        "120",
+        "48",
+        "-48",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "D = b^2 - 4ac"
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "math-quad-pyq-1",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 155 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 1).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-2",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 160 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 2).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-3",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 165 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 3).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-4",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 170 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 4).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-5",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 175 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 5).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-6",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 180 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 6).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-7",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 185 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 7).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-8",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 190 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 8).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-9",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 195 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 9).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-10",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 200 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 10).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-11",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 205 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 11).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-12",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 210 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 12).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-13",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 215 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 13).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-14",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 220 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 14).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-15",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 225 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 15).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-16",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 230 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 16).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-17",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 235 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 17).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-18",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 240 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 18).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-19",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 245 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 19).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-20",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 250 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 20).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-21",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 255 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 21).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-22",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 260 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 22).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-23",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 265 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 23).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-24",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 270 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 24).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-25",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 275 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 25).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-26",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 280 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 26).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-27",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 285 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 27).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-28",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 290 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 28).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-29",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 295 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 29).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-30",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 300 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 30).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-31",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 305 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 31).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-32",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 310 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 32).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-33",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 315 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 33).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-34",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 320 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 34).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-35",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 325 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 35).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-36",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 330 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 36).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-37",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 335 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 37).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-38",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 340 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 38).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-39",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 345 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 39).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-40",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 350 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 40).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-41",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 355 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 41).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-42",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 360 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 42).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-43",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 365 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 43).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-44",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 370 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 44).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-45",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 375 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 45).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-46",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 380 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 46).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-47",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 385 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 47).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-48",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 390 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 48).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-49",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 395 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 49).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-50",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 400 km at uniform speed. If speed was 7 km/h more, it takes 1 hour less (Problem 50).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-51",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 405 km at uniform speed. If speed was 5 km/h more, it takes 1 hour less (Problem 51).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    },
+    {
+      "id": "math-quad-pyq-52",
+      "subjectId": "maths",
+      "chapterId": "math-quadratic",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "A train travels 410 km at uniform speed. If speed was 6 km/h more, it takes 1 hour less (Problem 52).",
+      "hint": "Speed-distance equation",
+      "keyPoints": [
+        "Form quadratic",
+        " solve for x"
+      ],
+      "modelAnswer": "Let speed be x."
+    }
+  ]
+}

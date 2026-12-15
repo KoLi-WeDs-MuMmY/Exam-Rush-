@@ -1,0 +1,2607 @@
+{
+  "chapterId": "math-polynomials",
+  "mcqs": [
+    {
+      "id": "math-poly-mcq-1",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is -2 for polynomial #1, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (-2)x + (-2)",
+        "x^2 + (-2)x + (-2)",
+        "x^2 + x + 1",
+        "x^2 - (-2)x + (-2) (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-2",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is 0 for polynomial #2, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (0)",
+        "x^2 - (0)x + (-1)",
+        "x^2 - (-1)x + (0)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-3",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is 2 for polynomial #3, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (0)x + (2)",
+        "x^2 - (2)x + (0)",
+        "x^2 - (0)x + (2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-4",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is 4 for polynomial #4, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (4)",
+        "x^2 - (1)x + (4)",
+        "x^2 - (4)x + (1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-5",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is 6 for polynomial #5, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (2)x + (6)",
+        "x^2 + (2)x + (6)",
+        "x^2 - (6)x + (2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-6",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is -3 for polynomial #6, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (3)x + (-3)",
+        "x^2 - (3)x + (-3)",
+        "x^2 - (-3)x + (3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-7",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is -1 for polynomial #7, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-3)x + (-1)",
+        "x^2 - (-1)x + (-3)",
+        "x^2 - (-3)x + (-1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-8",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is 1 for polynomial #8, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-2)x + (1)",
+        "x^2 - (1)x + (-2)",
+        "x^2 - (-2)x + (1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-9",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is 3 for polynomial #9, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (3)",
+        "x^2 - (-1)x + (3)",
+        "x^2 - (3)x + (-1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-10",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is 5 for polynomial #10, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (0)x + (5)",
+        "x^2 - (0)x + (5)",
+        "x^2 - (5)x + (0)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-11",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is -4 for polynomial #11, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (1)x + (-4)",
+        "x^2 + (1)x + (-4)",
+        "x^2 - (-4)x + (1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-12",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is -2 for polynomial #12, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (2)x + (-2)",
+        "x^2 - (2)x + (-2)",
+        "x^2 - (-2)x + (2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-13",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is 0 for polynomial #13, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (3)x + (0)",
+        "x^2 - (0)x + (3)",
+        "x^2 + x + 1",
+        "x^2 - (3)x + (0)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-14",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is 2 for polynomial #14, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (-3)x + (2)",
+        "x^2 + (-3)x + (2)",
+        "x^2 - (2)x + (-3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-15",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is 4 for polynomial #15, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-2)x + (4)",
+        "x^2 - (-2)x + (4)",
+        "x^2 - (4)x + (-2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-16",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is 6 for polynomial #16, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (6)",
+        "x^2 - (6)x + (-1)",
+        "x^2 - (-1)x + (6)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-17",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is -3 for polynomial #17, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (0)x + (-3)",
+        "x^2 - (-3)x + (0)",
+        "x^2 - (0)x + (-3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-18",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is -1 for polynomial #18, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (-1)",
+        "x^2 - (1)x + (-1)",
+        "x^2 - (-1)x + (1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-19",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is 1 for polynomial #19, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (2)x + (1)",
+        "x^2 - (2)x + (1)",
+        "x^2 - (1)x + (2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-20",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is 3 for polynomial #20, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (3)x + (3)",
+        "x^2 + (3)x + (3)",
+        "x^2 + x + 1",
+        "x^2 - (3)x + (3) (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-21",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is 5 for polynomial #21, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-3)x + (5)",
+        "x^2 - (5)x + (-3)",
+        "x^2 + x + 1",
+        "x^2 - (-3)x + (5)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-22",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is -4 for polynomial #22, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (-2)x + (-4)",
+        "x^2 + (-2)x + (-4)",
+        "x^2 - (-4)x + (-2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-23",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is -2 for polynomial #23, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (-2)",
+        "x^2 - (-2)x + (-1)",
+        "x^2 + x + 1",
+        "x^2 - (-1)x + (-2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-24",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is 0 for polynomial #24, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (0)x + (0)",
+        "x^2 + x + 1",
+        "x^2 - (0)x + (0)",
+        "x^2 - (0)x + (0) (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-25",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is 2 for polynomial #25, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (2)",
+        "x^2 - (1)x + (2)",
+        "x^2 - (2)x + (1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-26",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is 4 for polynomial #26, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (2)x + (4)",
+        "x^2 + (2)x + (4)",
+        "x^2 - (4)x + (2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-27",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is 6 for polynomial #27, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (3)x + (6)",
+        "x^2 - (6)x + (3)",
+        "x^2 + x + 1",
+        "x^2 - (3)x + (6)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-28",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is -3 for polynomial #28, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-3)x + (-3)",
+        "x^2 + x + 1",
+        "x^2 - (-3)x + (-3)",
+        "x^2 - (-3)x + (-3) (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-29",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is -1 for polynomial #29, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-2)x + (-1)",
+        "x^2 - (-1)x + (-2)",
+        "x^2 + x + 1",
+        "x^2 - (-2)x + (-1)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-30",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is 1 for polynomial #30, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (1)",
+        "x^2 - (-1)x + (1)",
+        "x^2 - (1)x + (-1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-31",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is 3 for polynomial #31, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (0)x + (3)",
+        "x^2 - (0)x + (3)",
+        "x^2 - (3)x + (0)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-32",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is 5 for polynomial #32, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (5)",
+        "x^2 - (5)x + (1)",
+        "x^2 - (1)x + (5)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-33",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is -4 for polynomial #33, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (2)x + (-4)",
+        "x^2 - (-4)x + (2)",
+        "x^2 + x + 1",
+        "x^2 - (2)x + (-4)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-34",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is -2 for polynomial #34, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (3)x + (-2)",
+        "x^2 + (3)x + (-2)",
+        "x^2 - (-2)x + (3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-35",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is 0 for polynomial #35, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-3)x + (0)",
+        "x^2 - (0)x + (-3)",
+        "x^2 - (-3)x + (0)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-36",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is 2 for polynomial #36, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-2)x + (2)",
+        "x^2 - (2)x + (-2)",
+        "x^2 + x + 1",
+        "x^2 - (-2)x + (2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-37",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is 4 for polynomial #37, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (-1)x + (4)",
+        "x^2 + (-1)x + (4)",
+        "x^2 - (4)x + (-1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-38",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is 6 for polynomial #38, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (0)x + (6)",
+        "x^2 - (6)x + (0)",
+        "x^2 - (0)x + (6)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-39",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is -3 for polynomial #39, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (-3)",
+        "x^2 - (-3)x + (1)",
+        "x^2 + x + 1",
+        "x^2 - (1)x + (-3)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-40",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is -1 for polynomial #40, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (2)x + (-1)",
+        "x^2 - (-1)x + (2)",
+        "x^2 - (2)x + (-1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-41",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is 1 for polynomial #41, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (3)x + (1)",
+        "x^2 + (3)x + (1)",
+        "x^2 - (1)x + (3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-42",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is 3 for polynomial #42, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-3)x + (3)",
+        "x^2 - (-3)x + (3)",
+        "x^2 - (3)x + (-3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-43",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is 5 for polynomial #43, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (-2)x + (5)",
+        "x^2 + (-2)x + (5)",
+        "x^2 - (5)x + (-2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-44",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is -4 for polynomial #44, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (-4)",
+        "x^2 - (-4)x + (-1)",
+        "x^2 + x + 1",
+        "x^2 - (-1)x + (-4)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-45",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is -2 for polynomial #45, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (0)x + (-2)",
+        "x^2 - (-2)x + (0)",
+        "x^2 + x + 1",
+        "x^2 - (0)x + (-2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-46",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is 0 for polynomial #46, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (0)",
+        "x^2 - (1)x + (0)",
+        "x^2 - (0)x + (1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-47",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is 2 for polynomial #47, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (2)x + (2)",
+        "x^2 + (2)x + (2)",
+        "x^2 + x + 1",
+        "x^2 - (2)x + (2) (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-48",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is 4 for polynomial #48, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (3)x + (4)",
+        "x^2 - (4)x + (3)",
+        "x^2 + x + 1",
+        "x^2 - (3)x + (4)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-49",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is 6 for polynomial #49, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (-3)x + (6)",
+        "x^2 + (-3)x + (6)",
+        "x^2 - (6)x + (-3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-50",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is -3 for polynomial #50, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-2)x + (-3)",
+        "x^2 - (-2)x + (-3)",
+        "x^2 - (-3)x + (-2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-51",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is -1 for polynomial #51, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (-1)",
+        "x^2 + x + 1",
+        "x^2 - (-1)x + (-1)",
+        "x^2 - (-1)x + (-1) (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-52",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is 1 for polynomial #52, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (0)x + (1)",
+        "x^2 - (0)x + (1)",
+        "x^2 - (1)x + (0)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-53",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is 3 for polynomial #53, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (3)",
+        "x^2 - (3)x + (1)",
+        "x^2 - (1)x + (3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-54",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is 5 for polynomial #54, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (2)x + (5)",
+        "x^2 - (5)x + (2)",
+        "x^2 + x + 1",
+        "x^2 - (2)x + (5)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-55",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is -4 for polynomial #55, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (3)x + (-4)",
+        "x^2 - (-4)x + (3)",
+        "x^2 - (3)x + (-4)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-56",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is -2 for polynomial #56, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-3)x + (-2)",
+        "x^2 - (-3)x + (-2)",
+        "x^2 - (-2)x + (-3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-57",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is 0 for polynomial #57, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-2)x + (0)",
+        "x^2 - (-2)x + (0)",
+        "x^2 - (0)x + (-2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-58",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is 2 for polynomial #58, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (2)",
+        "x^2 - (2)x + (-1)",
+        "x^2 - (-1)x + (2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-59",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is 4 for polynomial #59, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (0)x + (4)",
+        "x^2 - (4)x + (0)",
+        "x^2 - (0)x + (4)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-60",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is 6 for polynomial #60, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (6)",
+        "x^2 - (6)x + (1)",
+        "x^2 + x + 1",
+        "x^2 - (1)x + (6)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-61",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is -3 for polynomial #61, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (2)x + (-3)",
+        "x^2 + (2)x + (-3)",
+        "x^2 - (-3)x + (2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-62",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is -1 for polynomial #62, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (3)x + (-1)",
+        "x^2 - (-1)x + (3)",
+        "x^2 + x + 1",
+        "x^2 - (3)x + (-1)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-63",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is 1 for polynomial #63, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-3)x + (1)",
+        "x^2 - (1)x + (-3)",
+        "x^2 + x + 1",
+        "x^2 - (-3)x + (1)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-64",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is 3 for polynomial #64, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-2)x + (3)",
+        "x^2 - (3)x + (-2)",
+        "x^2 - (-2)x + (3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-65",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is 5 for polynomial #65, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (5)",
+        "x^2 - (-1)x + (5)",
+        "x^2 - (5)x + (-1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-66",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is -4 for polynomial #66, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (0)x + (-4)",
+        "x^2 - (0)x + (-4)",
+        "x^2 - (-4)x + (0)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-67",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is -2 for polynomial #67, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (-2)",
+        "x^2 - (-2)x + (1)",
+        "x^2 - (1)x + (-2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-68",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is 0 for polynomial #68, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (2)x + (0)",
+        "x^2 + (2)x + (0)",
+        "x^2 - (0)x + (2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-69",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is 2 for polynomial #69, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (3)x + (2)",
+        "x^2 - (2)x + (3)",
+        "x^2 + x + 1",
+        "x^2 - (3)x + (2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-70",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is 4 for polynomial #70, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-3)x + (4)",
+        "x^2 - (4)x + (-3)",
+        "x^2 - (-3)x + (4)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-71",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is 6 for polynomial #71, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-2)x + (6)",
+        "x^2 - (6)x + (-2)",
+        "x^2 + x + 1",
+        "x^2 - (-2)x + (6)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-72",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is -3 for polynomial #72, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (-3)",
+        "x^2 - (-3)x + (-1)",
+        "x^2 - (-1)x + (-3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-73",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is -1 for polynomial #73, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (0)x + (-1)",
+        "x^2 + (0)x + (-1)",
+        "x^2 - (-1)x + (0)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-74",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is 1 for polynomial #74, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (1)",
+        "x^2 + x + 1",
+        "x^2 - (1)x + (1)",
+        "x^2 - (1)x + (1) (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-75",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is 3 for polynomial #75, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (2)x + (3)",
+        "x^2 - (3)x + (2)",
+        "x^2 + x + 1",
+        "x^2 - (2)x + (3)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-76",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is 5 for polynomial #76, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (3)x + (5)",
+        "x^2 + (3)x + (5)",
+        "x^2 - (5)x + (3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-77",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is -4 for polynomial #77, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-3)x + (-4)",
+        "x^2 - (-3)x + (-4)",
+        "x^2 - (-4)x + (-3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-78",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is -2 for polynomial #78, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (-2)x + (-2)",
+        "x^2 + (-2)x + (-2)",
+        "x^2 + x + 1",
+        "x^2 - (-2)x + (-2) (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-79",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is 0 for polynomial #79, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (-1)x + (0)",
+        "x^2 + (-1)x + (0)",
+        "x^2 - (0)x + (-1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-80",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is 2 for polynomial #80, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (0)x + (2)",
+        "x^2 + (0)x + (2)",
+        "x^2 - (2)x + (0)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-81",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is 4 for polynomial #81, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (4)",
+        "x^2 - (4)x + (1)",
+        "x^2 + x + 1",
+        "x^2 - (1)x + (4)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-82",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is 6 for polynomial #82, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (2)x + (6)",
+        "x^2 - (6)x + (2)",
+        "x^2 - (2)x + (6)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-83",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is -3 for polynomial #83, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (3)x + (-3)",
+        "x^2 - (3)x + (-3)",
+        "x^2 - (-3)x + (3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-84",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is -1 for polynomial #84, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (-3)x + (-1)",
+        "x^2 + (-3)x + (-1)",
+        "x^2 - (-1)x + (-3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-85",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is 1 for polynomial #85, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (-2)x + (1)",
+        "x^2 + (-2)x + (1)",
+        "x^2 - (1)x + (-2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-86",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is 3 for polynomial #86, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (3)",
+        "x^2 - (3)x + (-1)",
+        "x^2 + x + 1",
+        "x^2 - (-1)x + (3)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-87",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is 5 for polynomial #87, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (0)x + (5)",
+        "x^2 - (0)x + (5)",
+        "x^2 - (5)x + (0)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-88",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is -4 for polynomial #88, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (1)x + (-4)",
+        "x^2 + (1)x + (-4)",
+        "x^2 - (-4)x + (1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-89",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is -2 for polynomial #89, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (2)x + (-2)",
+        "x^2 - (2)x + (-2)",
+        "x^2 - (-2)x + (2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-90",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is 0 for polynomial #90, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (3)x + (0)",
+        "x^2 - (3)x + (0)",
+        "x^2 - (0)x + (3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-91",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is 2 for polynomial #91, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (-3)x + (2)",
+        "x^2 + (-3)x + (2)",
+        "x^2 - (2)x + (-3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-92",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is 4 for polynomial #92, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-2)x + (4)",
+        "x^2 - (-2)x + (4)",
+        "x^2 - (4)x + (-2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-93",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is 6 for polynomial #93, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (6)",
+        "x^2 - (6)x + (-1)",
+        "x^2 - (-1)x + (6)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-94",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is -3 for polynomial #94, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (0)x + (-3)",
+        "x^2 - (-3)x + (0)",
+        "x^2 - (0)x + (-3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-95",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is -1 for polynomial #95, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (-1)",
+        "x^2 - (1)x + (-1)",
+        "x^2 - (-1)x + (1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-96",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is 1 for polynomial #96, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (2)x + (1)",
+        "x^2 - (1)x + (2)",
+        "x^2 + x + 1",
+        "x^2 - (2)x + (1)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-97",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is 3 for polynomial #97, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (3)x + (3)",
+        "x^2 + (3)x + (3)",
+        "x^2 + x + 1",
+        "x^2 - (3)x + (3) (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-98",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -3 and product is 5 for polynomial #98, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-3)x + (5)",
+        "x^2 - (5)x + (-3)",
+        "x^2 + x + 1",
+        "x^2 - (-3)x + (5)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-99",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -2 and product is -4 for polynomial #99, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (-2)x + (-4)",
+        "x^2 + (-2)x + (-4)",
+        "x^2 - (-4)x + (-2)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-100",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is -1 and product is -2 for polynomial #100, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (-1)x + (-2)",
+        "x^2 - (-1)x + (-2)",
+        "x^2 - (-2)x + (-1)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-101",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 0 and product is 0 for polynomial #101, find the quadratic polynomial:",
+      "options": [
+        "x^2 - (0)x + (0)",
+        "x^2 + (0)x + (0)",
+        "x^2 + x + 1",
+        "x^2 - (0)x + (0) (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-102",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 1 and product is 2 for polynomial #102, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (1)x + (2)",
+        "x^2 - (2)x + (1)",
+        "x^2 + x + 1",
+        "x^2 - (1)x + (2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-103",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 2 and product is 4 for polynomial #103, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (2)x + (4)",
+        "x^2 - (4)x + (2)",
+        "x^2 - (2)x + (4)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "x^2 - (sum)x + product = 0"
+    },
+    {
+      "id": "math-poly-mcq-104",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If sum of zeroes is 3 and product is 6 for polynomial #104, find the quadratic polynomial:",
+      "options": [
+        "x^2 + (3)x + (6)",
+        "x^2 - (3)x + (6)",
+        "x^2 - (6)x + (3)",
+        "x^2 + x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2 - (sum)x + product = 0"
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "math-poly-pyq-1",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 3x + 1$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 1).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{3}{1}.$"
+    },
+    {
+      "id": "math-poly-pyq-2",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 4x + 2$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 2).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{4}{2}.$"
+    },
+    {
+      "id": "math-poly-pyq-3",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 5x + 3$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 3).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{5}{3}.$"
+    },
+    {
+      "id": "math-poly-pyq-4",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 6x + 4$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 4).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{6}{4}.$"
+    },
+    {
+      "id": "math-poly-pyq-5",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 7x + 5$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 5).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{7}{5}.$"
+    },
+    {
+      "id": "math-poly-pyq-6",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 8x + 6$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 6).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{8}{6}.$"
+    },
+    {
+      "id": "math-poly-pyq-7",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 9x + 7$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 7).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{9}{7}.$"
+    },
+    {
+      "id": "math-poly-pyq-8",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 10x + 8$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 8).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{10}{8}.$"
+    },
+    {
+      "id": "math-poly-pyq-9",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 11x + 9$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 9).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{11}{9}.$"
+    },
+    {
+      "id": "math-poly-pyq-10",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 12x + 10$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 10).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{12}{10}.$"
+    },
+    {
+      "id": "math-poly-pyq-11",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 13x + 11$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 11).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{13}{11}.$"
+    },
+    {
+      "id": "math-poly-pyq-12",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 14x + 12$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 12).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{14}{12}.$"
+    },
+    {
+      "id": "math-poly-pyq-13",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 15x + 13$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 13).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{15}{13}.$"
+    },
+    {
+      "id": "math-poly-pyq-14",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 16x + 14$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 14).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{16}{14}.$"
+    },
+    {
+      "id": "math-poly-pyq-15",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 17x + 15$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 15).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{17}{15}.$"
+    },
+    {
+      "id": "math-poly-pyq-16",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 18x + 16$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 16).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{18}{16}.$"
+    },
+    {
+      "id": "math-poly-pyq-17",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 19x + 17$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 17).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{19}{17}.$"
+    },
+    {
+      "id": "math-poly-pyq-18",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 20x + 18$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 18).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{20}{18}.$"
+    },
+    {
+      "id": "math-poly-pyq-19",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 21x + 19$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 19).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{21}{19}.$"
+    },
+    {
+      "id": "math-poly-pyq-20",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 22x + 20$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 20).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{22}{20}.$"
+    },
+    {
+      "id": "math-poly-pyq-21",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 23x + 21$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 21).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{23}{21}.$"
+    },
+    {
+      "id": "math-poly-pyq-22",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 24x + 22$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 22).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{24}{22}.$"
+    },
+    {
+      "id": "math-poly-pyq-23",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 25x + 23$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 23).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{25}{23}.$"
+    },
+    {
+      "id": "math-poly-pyq-24",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 26x + 24$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 24).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{26}{24}.$"
+    },
+    {
+      "id": "math-poly-pyq-25",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 27x + 25$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 25).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{27}{25}.$"
+    },
+    {
+      "id": "math-poly-pyq-26",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 28x + 26$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 26).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{28}{26}.$"
+    },
+    {
+      "id": "math-poly-pyq-27",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 29x + 27$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 27).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{29}{27}.$"
+    },
+    {
+      "id": "math-poly-pyq-28",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 30x + 28$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 28).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{30}{28}.$"
+    },
+    {
+      "id": "math-poly-pyq-29",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 31x + 29$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 29).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{31}{29}.$"
+    },
+    {
+      "id": "math-poly-pyq-30",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 32x + 30$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 30).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{32}{30}.$"
+    },
+    {
+      "id": "math-poly-pyq-31",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 33x + 31$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 31).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{33}{31}.$"
+    },
+    {
+      "id": "math-poly-pyq-32",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 34x + 32$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 32).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{34}{32}.$"
+    },
+    {
+      "id": "math-poly-pyq-33",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 35x + 33$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 33).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{35}{33}.$"
+    },
+    {
+      "id": "math-poly-pyq-34",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 36x + 34$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 34).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{36}{34}.$"
+    },
+    {
+      "id": "math-poly-pyq-35",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 37x + 35$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 35).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{37}{35}.$"
+    },
+    {
+      "id": "math-poly-pyq-36",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 38x + 36$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 36).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{38}{36}.$"
+    },
+    {
+      "id": "math-poly-pyq-37",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 39x + 37$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 37).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{39}{37}.$"
+    },
+    {
+      "id": "math-poly-pyq-38",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 40x + 38$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 38).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{40}{38}.$"
+    },
+    {
+      "id": "math-poly-pyq-39",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 41x + 39$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 39).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{41}{39}.$"
+    },
+    {
+      "id": "math-poly-pyq-40",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 42x + 40$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 40).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{42}{40}.$"
+    },
+    {
+      "id": "math-poly-pyq-41",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 43x + 41$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 41).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{43}{41}.$"
+    },
+    {
+      "id": "math-poly-pyq-42",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 44x + 42$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 42).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{44}{42}.$"
+    },
+    {
+      "id": "math-poly-pyq-43",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 45x + 43$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 43).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{45}{43}.$"
+    },
+    {
+      "id": "math-poly-pyq-44",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 46x + 44$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 44).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{46}{44}.$"
+    },
+    {
+      "id": "math-poly-pyq-45",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 47x + 45$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 45).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{47}{45}.$"
+    },
+    {
+      "id": "math-poly-pyq-46",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 48x + 46$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 46).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{48}{46}.$"
+    },
+    {
+      "id": "math-poly-pyq-47",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 49x + 47$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 47).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{49}{47}.$"
+    },
+    {
+      "id": "math-poly-pyq-48",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 50x + 48$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 48).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{50}{48}.$"
+    },
+    {
+      "id": "math-poly-pyq-49",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 51x + 49$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 49).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{51}{49}.$"
+    },
+    {
+      "id": "math-poly-pyq-50",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 52x + 50$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 50).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{52}{50}.$"
+    },
+    {
+      "id": "math-poly-pyq-51",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 53x + 51$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 51).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{53}{51}.$"
+    },
+    {
+      "id": "math-poly-pyq-52",
+      "subjectId": "maths",
+      "chapterId": "math-polynomials",
+      "marks": 3,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If $\\alpha, \\beta$ are zeroes of $x^2 - 54x + 52$, find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (Case 52).",
+      "hint": "Use -b/a and c/a",
+      "keyPoints": [
+        "Sum & product",
+        " algebraic identity"
+      ],
+      "modelAnswer": "$\\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{54}{52}.$"
+    }
+  ]
+}

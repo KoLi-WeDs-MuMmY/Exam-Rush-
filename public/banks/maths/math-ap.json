@@ -1,0 +1,2607 @@
+{
+  "chapterId": "math-ap",
+  "mcqs": [
+    {
+      "id": "math-ap-mcq-1",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #1 with first term 2 and common difference 3:",
+      "options": [
+        "29",
+        "32",
+        "35",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-2",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #2 with first term 3 and common difference 4:",
+      "options": [
+        "43",
+        "51",
+        "47",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-3",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #3 with first term 4 and common difference 2:",
+      "options": [
+        "28",
+        "26",
+        "30",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-4",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #4 with first term 1 and common difference 3:",
+      "options": [
+        "37",
+        "40",
+        "43",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-5",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #5 with first term 2 and common difference 4:",
+      "options": [
+        "34",
+        "42",
+        "8",
+        "38"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-6",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #6 with first term 3 and common difference 2:",
+      "options": [
+        "21",
+        "25",
+        "6",
+        "23"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-7",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #7 with first term 4 and common difference 3:",
+      "options": [
+        "37",
+        "34",
+        "40",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-8",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #8 with first term 1 and common difference 4:",
+      "options": [
+        "45",
+        "49",
+        "53",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-9",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #9 with first term 2 and common difference 2:",
+      "options": [
+        "26",
+        "28",
+        "30",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-10",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #10 with first term 3 and common difference 3:",
+      "options": [
+        "27",
+        "33",
+        "9",
+        "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-11",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #11 with first term 4 and common difference 4:",
+      "options": [
+        "44",
+        "40",
+        "48",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-12",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #12 with first term 1 and common difference 2:",
+      "options": [
+        "21",
+        "25",
+        "23",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-13",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #13 with first term 2 and common difference 3:",
+      "options": [
+        "35",
+        "41",
+        "6",
+        "38"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-14",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #14 with first term 3 and common difference 4:",
+      "options": [
+        "55",
+        "51",
+        "59",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-15",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #15 with first term 4 and common difference 2:",
+      "options": [
+        "20",
+        "22",
+        "24",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-16",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #16 with first term 1 and common difference 3:",
+      "options": [
+        "28",
+        "34",
+        "31",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-17",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #17 with first term 2 and common difference 4:",
+      "options": [
+        "42",
+        "50",
+        "8",
+        "46"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-18",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #18 with first term 3 and common difference 2:",
+      "options": [
+        "25",
+        "29",
+        "6",
+        "27"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-19",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #19 with first term 4 and common difference 3:",
+      "options": [
+        "43",
+        "40",
+        "46",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-20",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #20 with first term 1 and common difference 4:",
+      "options": [
+        "33",
+        "41",
+        "37",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-21",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #21 with first term 2 and common difference 2:",
+      "options": [
+        "22",
+        "20",
+        "24",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-22",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #22 with first term 3 and common difference 3:",
+      "options": [
+        "33",
+        "36",
+        "39",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-23",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #23 with first term 4 and common difference 4:",
+      "options": [
+        "48",
+        "56",
+        "52",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-24",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #24 with first term 1 and common difference 2:",
+      "options": [
+        "27",
+        "25",
+        "29",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-25",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #25 with first term 2 and common difference 3:",
+      "options": [
+        "26",
+        "32",
+        "29",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-26",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #26 with first term 3 and common difference 4:",
+      "options": [
+        "39",
+        "47",
+        "12",
+        "43"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-27",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #27 with first term 4 and common difference 2:",
+      "options": [
+        "24",
+        "28",
+        "8",
+        "26"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-28",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #28 with first term 1 and common difference 3:",
+      "options": [
+        "37",
+        "34",
+        "40",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-29",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #29 with first term 2 and common difference 4:",
+      "options": [
+        "50",
+        "54",
+        "58",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-30",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #30 with first term 3 and common difference 2:",
+      "options": [
+        "19",
+        "23",
+        "21",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-31",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #31 with first term 4 and common difference 3:",
+      "options": [
+        "31",
+        "37",
+        "12",
+        "34"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-32",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #32 with first term 1 and common difference 4:",
+      "options": [
+        "45",
+        "41",
+        "49",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-33",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #33 with first term 2 and common difference 2:",
+      "options": [
+        "24",
+        "28",
+        "26",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-34",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #34 with first term 3 and common difference 3:",
+      "options": [
+        "39",
+        "45",
+        "9",
+        "42"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-35",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #35 with first term 4 and common difference 4:",
+      "options": [
+        "36",
+        "44",
+        "16",
+        "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-36",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #36 with first term 1 and common difference 2:",
+      "options": [
+        "19",
+        "23",
+        "2",
+        "21"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-37",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #37 with first term 2 and common difference 3:",
+      "options": [
+        "35",
+        "32",
+        "38",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-38",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #38 with first term 3 and common difference 4:",
+      "options": [
+        "47",
+        "51",
+        "55",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-39",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #39 with first term 4 and common difference 2:",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-40",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #40 with first term 1 and common difference 3:",
+      "options": [
+        "25",
+        "28",
+        "31",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-41",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #41 with first term 2 and common difference 4:",
+      "options": [
+        "38",
+        "46",
+        "42",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-42",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #42 with first term 3 and common difference 2:",
+      "options": [
+        "25",
+        "23",
+        "27",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-43",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #43 with first term 4 and common difference 3:",
+      "options": [
+        "37",
+        "40",
+        "43",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-44",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #44 with first term 1 and common difference 4:",
+      "options": [
+        "49",
+        "57",
+        "53",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-45",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #45 with first term 2 and common difference 2:",
+      "options": [
+        "18",
+        "22",
+        "4",
+        "20"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-46",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #46 with first term 3 and common difference 3:",
+      "options": [
+        "33",
+        "30",
+        "36",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-47",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #47 with first term 4 and common difference 4:",
+      "options": [
+        "44",
+        "48",
+        "52",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-48",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #48 with first term 1 and common difference 2:",
+      "options": [
+        "23",
+        "25",
+        "27",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-49",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #49 with first term 2 and common difference 3:",
+      "options": [
+        "38",
+        "44",
+        "41",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-50",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #50 with first term 3 and common difference 4:",
+      "options": [
+        "39",
+        "35",
+        "43",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-51",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #51 with first term 4 and common difference 2:",
+      "options": [
+        "22",
+        "26",
+        "24",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-52",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #52 with first term 1 and common difference 3:",
+      "options": [
+        "31",
+        "37",
+        "3",
+        "34"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-53",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #53 with first term 2 and common difference 4:",
+      "options": [
+        "50",
+        "46",
+        "54",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-54",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #54 with first term 3 and common difference 2:",
+      "options": [
+        "27",
+        "31",
+        "29",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-55",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #55 with first term 4 and common difference 3:",
+      "options": [
+        "31",
+        "28",
+        "34",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-56",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #56 with first term 1 and common difference 4:",
+      "options": [
+        "37",
+        "41",
+        "45",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-57",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #57 with first term 2 and common difference 2:",
+      "options": [
+        "22",
+        "24",
+        "26",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-58",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #58 with first term 3 and common difference 3:",
+      "options": [
+        "36",
+        "42",
+        "39",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-59",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #59 with first term 4 and common difference 4:",
+      "options": [
+        "52",
+        "60",
+        "16",
+        "56"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-60",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #60 with first term 1 and common difference 2:",
+      "options": [
+        "19",
+        "17",
+        "21",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-61",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #61 with first term 2 and common difference 3:",
+      "options": [
+        "29",
+        "32",
+        "35",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-62",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #62 with first term 3 and common difference 4:",
+      "options": [
+        "43",
+        "51",
+        "47",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-63",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #63 with first term 4 and common difference 2:",
+      "options": [
+        "28",
+        "26",
+        "30",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-64",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #64 with first term 1 and common difference 3:",
+      "options": [
+        "37",
+        "40",
+        "43",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-65",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #65 with first term 2 and common difference 4:",
+      "options": [
+        "34",
+        "38",
+        "42",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-66",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #66 with first term 3 and common difference 2:",
+      "options": [
+        "21",
+        "23",
+        "25",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-67",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #67 with first term 4 and common difference 3:",
+      "options": [
+        "34",
+        "40",
+        "37",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-68",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #68 with first term 1 and common difference 4:",
+      "options": [
+        "45",
+        "53",
+        "4",
+        "49"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-69",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #69 with first term 2 and common difference 2:",
+      "options": [
+        "26",
+        "30",
+        "4",
+        "28"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-70",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #70 with first term 3 and common difference 3:",
+      "options": [
+        "27",
+        "33",
+        "9",
+        "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-71",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #71 with first term 4 and common difference 4:",
+      "options": [
+        "44",
+        "40",
+        "48",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-72",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #72 with first term 1 and common difference 2:",
+      "options": [
+        "21",
+        "25",
+        "23",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-73",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #73 with first term 2 and common difference 3:",
+      "options": [
+        "35",
+        "41",
+        "6",
+        "38"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-74",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #74 with first term 3 and common difference 4:",
+      "options": [
+        "55",
+        "51",
+        "59",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-75",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #75 with first term 4 and common difference 2:",
+      "options": [
+        "20",
+        "22",
+        "24",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-76",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #76 with first term 1 and common difference 3:",
+      "options": [
+        "28",
+        "34",
+        "31",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-77",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #77 with first term 2 and common difference 4:",
+      "options": [
+        "42",
+        "50",
+        "8",
+        "46"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-78",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #78 with first term 3 and common difference 2:",
+      "options": [
+        "25",
+        "29",
+        "6",
+        "27"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-79",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #79 with first term 4 and common difference 3:",
+      "options": [
+        "43",
+        "40",
+        "46",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-80",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #80 with first term 1 and common difference 4:",
+      "options": [
+        "33",
+        "41",
+        "37",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-81",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #81 with first term 2 and common difference 2:",
+      "options": [
+        "22",
+        "20",
+        "24",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-82",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #82 with first term 3 and common difference 3:",
+      "options": [
+        "33",
+        "36",
+        "39",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-83",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #83 with first term 4 and common difference 4:",
+      "options": [
+        "48",
+        "56",
+        "52",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-84",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #84 with first term 1 and common difference 2:",
+      "options": [
+        "27",
+        "25",
+        "29",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-85",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #85 with first term 2 and common difference 3:",
+      "options": [
+        "26",
+        "32",
+        "29",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-86",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #86 with first term 3 and common difference 4:",
+      "options": [
+        "39",
+        "47",
+        "12",
+        "43"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-87",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #87 with first term 4 and common difference 2:",
+      "options": [
+        "24",
+        "28",
+        "8",
+        "26"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-88",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #88 with first term 1 and common difference 3:",
+      "options": [
+        "37",
+        "34",
+        "40",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-89",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #89 with first term 2 and common difference 4:",
+      "options": [
+        "50",
+        "54",
+        "58",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-90",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #90 with first term 3 and common difference 2:",
+      "options": [
+        "19",
+        "23",
+        "21",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-91",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #91 with first term 4 and common difference 3:",
+      "options": [
+        "31",
+        "37",
+        "12",
+        "34"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-92",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #92 with first term 1 and common difference 4:",
+      "options": [
+        "45",
+        "41",
+        "49",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-93",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #93 with first term 2 and common difference 2:",
+      "options": [
+        "24",
+        "28",
+        "26",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-94",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #94 with first term 3 and common difference 3:",
+      "options": [
+        "39",
+        "45",
+        "9",
+        "42"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-95",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #95 with first term 4 and common difference 4:",
+      "options": [
+        "36",
+        "44",
+        "16",
+        "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-96",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #96 with first term 1 and common difference 2:",
+      "options": [
+        "19",
+        "23",
+        "2",
+        "21"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-97",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #97 with first term 2 and common difference 3:",
+      "options": [
+        "35",
+        "32",
+        "38",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-98",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #98 with first term 3 and common difference 4:",
+      "options": [
+        "47",
+        "51",
+        "55",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-99",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #99 with first term 4 and common difference 2:",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-100",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 10th term of AP #100 with first term 1 and common difference 3:",
+      "options": [
+        "25",
+        "31",
+        "3",
+        "28"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-101",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 11th term of AP #101 with first term 2 and common difference 4:",
+      "options": [
+        "42",
+        "38",
+        "46",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-102",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 12th term of AP #102 with first term 3 and common difference 2:",
+      "options": [
+        "23",
+        "27",
+        "25",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-103",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 13th term of AP #103 with first term 4 and common difference 3:",
+      "options": [
+        "37",
+        "43",
+        "12",
+        "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "an = a + (n-1)d"
+    },
+    {
+      "id": "math-ap-mcq-104",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "CBSE Board",
+      "questionText": "Find the 14th term of AP #104 with first term 1 and common difference 4:",
+      "options": [
+        "53",
+        "49",
+        "57",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "an = a + (n-1)d"
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "math-ap-pyq-1",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 1n$, find the 20th term (Case 1).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-2",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 2n$, find the 20th term (Case 2).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-3",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 3n$, find the 20th term (Case 3).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-4",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 4n$, find the 20th term (Case 4).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-5",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 5n$, find the 20th term (Case 5).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-6",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 6n$, find the 20th term (Case 6).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-7",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 7n$, find the 20th term (Case 7).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-8",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 8n$, find the 20th term (Case 8).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-9",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 9n$, find the 20th term (Case 9).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-10",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 10n$, find the 20th term (Case 10).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-11",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 11n$, find the 20th term (Case 11).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-12",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 12n$, find the 20th term (Case 12).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-13",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 13n$, find the 20th term (Case 13).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-14",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 14n$, find the 20th term (Case 14).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-15",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 15n$, find the 20th term (Case 15).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-16",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 16n$, find the 20th term (Case 16).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-17",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 17n$, find the 20th term (Case 17).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-18",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 18n$, find the 20th term (Case 18).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-19",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 19n$, find the 20th term (Case 19).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-20",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 20n$, find the 20th term (Case 20).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-21",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 21n$, find the 20th term (Case 21).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-22",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 22n$, find the 20th term (Case 22).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-23",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 23n$, find the 20th term (Case 23).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-24",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 24n$, find the 20th term (Case 24).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-25",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 25n$, find the 20th term (Case 25).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-26",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 26n$, find the 20th term (Case 26).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-27",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 27n$, find the 20th term (Case 27).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-28",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 28n$, find the 20th term (Case 28).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-29",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 29n$, find the 20th term (Case 29).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-30",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 30n$, find the 20th term (Case 30).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-31",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 31n$, find the 20th term (Case 31).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-32",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 32n$, find the 20th term (Case 32).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-33",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 33n$, find the 20th term (Case 33).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-34",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 34n$, find the 20th term (Case 34).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-35",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 35n$, find the 20th term (Case 35).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-36",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 36n$, find the 20th term (Case 36).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-37",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 37n$, find the 20th term (Case 37).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-38",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 38n$, find the 20th term (Case 38).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-39",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 39n$, find the 20th term (Case 39).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-40",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 40n$, find the 20th term (Case 40).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-41",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 41n$, find the 20th term (Case 41).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-42",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 42n$, find the 20th term (Case 42).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-43",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 43n$, find the 20th term (Case 43).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-44",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 44n$, find the 20th term (Case 44).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-45",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 45n$, find the 20th term (Case 45).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-46",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 46n$, find the 20th term (Case 46).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-47",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 47n$, find the 20th term (Case 47).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-48",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 48n$, find the 20th term (Case 48).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-49",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 49n$, find the 20th term (Case 49).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-50",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 50n$, find the 20th term (Case 50).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-51",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 51n$, find the 20th term (Case 51).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    },
+    {
+      "id": "math-ap-pyq-52",
+      "subjectId": "maths",
+      "chapterId": "math-ap",
+      "marks": 4,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "Board Exam",
+      "questionText": "If sum of first n terms of an AP is $S_n = 2n^2 + 52n$, find the 20th term (Case 52).",
+      "hint": "a_n = S_n - S_{n-1}",
+      "keyPoints": [
+        "Sn formula",
+        " a20 calculation"
+      ],
+      "modelAnswer": "a_20 = S_20 - S_19"
+    }
+  ]
+}

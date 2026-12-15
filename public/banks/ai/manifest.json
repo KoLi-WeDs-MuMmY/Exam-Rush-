@@ -1,0 +1,164 @@
+{
+  "version": 24,
+  "updatedAt": "2026-12-14T12:42:35.864Z",
+  "totalMcqs": 0,
+  "totalPyqs": 0,
+  "subjects": {
+    "maths": {
+      "mcqs": 0,
+      "pyqs": 0,
+      "total": 0,
+      "byChapter": {},
+      "byDifficulty": {
+        "board": {
+          "mcqs": 0,
+          "pyqs": 0
+        },
+        "exemplar": {
+          "mcqs": 0,
+          "pyqs": 0
+        },
+        "hots": {
+          "mcqs": 0,
+          "pyqs": 0
+        }
+      },
+      "byMarks": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 0
+      }
+    },
+    "science": {
+      "mcqs": 0,
+      "pyqs": 0,
+      "total": 0,
+      "byChapter": {},
+      "byDifficulty": {
+        "board": {
+          "mcqs": 0,
+          "pyqs": 0
+        },
+        "exemplar": {
+          "mcqs": 0,
+          "pyqs": 0
+        },
+        "hots": {
+          "mcqs": 0,
+          "pyqs": 0
+        }
+      },
+      "byMarks": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 0
+      }
+    },
+    "sst": {
+      "mcqs": 0,
+      "pyqs": 0,
+      "total": 0,
+      "byChapter": {},
+      "byDifficulty": {
+        "board": {
+          "mcqs": 0,
+          "pyqs": 0
+        },
+        "exemplar": {
+          "mcqs": 0,
+          "pyqs": 0
+        },
+        "hots": {
+          "mcqs": 0,
+          "pyqs": 0
+        }
+      },
+      "byMarks": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 0
+      }
+    },
+    "english": {
+      "mcqs": 0,
+      "pyqs": 0,
+      "total": 0,
+      "byChapter": {},
+      "byDifficulty": {
+        "board": {
+          "mcqs": 0,
+          "pyqs": 0
+        },
+        "exemplar": {
+          "mcqs": 0,
+          "pyqs": 0
+        },
+        "hots": {
+          "mcqs": 0,
+          "pyqs": 0
+        }
+      },
+      "byMarks": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 0
+      }
+    },
+    "kannada": {
+      "mcqs": 0,
+      "pyqs": 0,
+      "total": 0,
+      "byChapter": {},
+      "byDifficulty": {
+        "board": {
+          "mcqs": 0,
+          "pyqs": 0
+        },
+        "exemplar": {
+          "mcqs": 0,
+          "pyqs": 0
+        },
+        "hots": {
+          "mcqs": 0,
+          "pyqs": 0
+        }
+      },
+      "byMarks": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 0
+      }
+    },
+    "computer": {
+      "mcqs": 0,
+      "pyqs": 0,
+      "total": 0,
+      "byChapter": {},
+      "byDifficulty": {
+        "board": {
+          "mcqs": 0,
+          "pyqs": 0
+        },
+        "exemplar": {
+          "mcqs": 0,
+          "pyqs": 0
+        },
+        "hots": {
+          "mcqs": 0,
+          "pyqs": 0
+        }
+      },
+      "byMarks": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 0
+      }
+    }
+  }
+}

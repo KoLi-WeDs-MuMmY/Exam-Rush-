@@ -1,0 +1,2607 @@
+{
+  "chapterId": "math-linear-eq",
+  "mcqs": [
+    {
+      "id": "math-lin-mcq-1",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #1 ($3x + 2y = 1$ and $8x + 3y = 2$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-2",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #2 ($6x + 2y = 2$ and $8x + 6y = 4$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-3",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #3 ($9x + 2y = 3$ and $8x + 9y = 6$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-4",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #4 ($1x + 2y = 4$ and $8x + 1y = 8$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-5",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #5 ($4x + 2y = 5$ and $8x + 4y = 10$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-6",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #6 ($7x + 2y = 6$ and $8x + 7y = 12$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-7",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #7 ($10x + 2y = 7$ and $8x + 10y = 14$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-8",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #8 ($2x + 2y = 8$ and $8x + 2y = 16$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-9",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #9 ($5x + 2y = 9$ and $8x + 5y = 18$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-10",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #10 ($8x + 2y = 10$ and $8x + 8y = 20$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-11",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #11 ($0x + 2y = 11$ and $8x + 0y = 22$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-12",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #12 ($3x + 2y = 12$ and $8x + 3y = 24$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-13",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #13 ($6x + 2y = 13$ and $8x + 6y = 26$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-14",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #14 ($9x + 2y = 14$ and $8x + 9y = 28$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-15",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #15 ($1x + 2y = 15$ and $8x + 1y = 30$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-16",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #16 ($4x + 2y = 16$ and $8x + 4y = 32$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-17",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #17 ($7x + 2y = 17$ and $8x + 7y = 34$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-18",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #18 ($10x + 2y = 18$ and $8x + 10y = 36$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-19",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #19 ($2x + 2y = 19$ and $8x + 2y = 38$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-20",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #20 ($5x + 2y = 20$ and $8x + 5y = 40$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-21",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #21 ($8x + 2y = 21$ and $8x + 8y = 42$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-22",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #22 ($0x + 2y = 22$ and $8x + 0y = 44$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-23",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #23 ($3x + 2y = 23$ and $8x + 3y = 46$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-24",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #24 ($6x + 2y = 24$ and $8x + 6y = 48$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-25",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #25 ($9x + 2y = 25$ and $8x + 9y = 50$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-26",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #26 ($1x + 2y = 26$ and $8x + 1y = 52$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-27",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #27 ($4x + 2y = 27$ and $8x + 4y = 54$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-28",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #28 ($7x + 2y = 28$ and $8x + 7y = 56$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-29",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #29 ($10x + 2y = 29$ and $8x + 10y = 58$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-30",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #30 ($2x + 2y = 30$ and $8x + 2y = 60$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-31",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #31 ($5x + 2y = 31$ and $8x + 5y = 62$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-32",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #32 ($8x + 2y = 32$ and $8x + 8y = 64$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-33",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #33 ($0x + 2y = 33$ and $8x + 0y = 66$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-34",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #34 ($3x + 2y = 34$ and $8x + 3y = 68$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-35",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #35 ($6x + 2y = 35$ and $8x + 6y = 70$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-36",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #36 ($9x + 2y = 36$ and $8x + 9y = 72$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-37",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #37 ($1x + 2y = 37$ and $8x + 1y = 74$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-38",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #38 ($4x + 2y = 38$ and $8x + 4y = 76$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-39",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #39 ($7x + 2y = 39$ and $8x + 7y = 78$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-40",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #40 ($10x + 2y = 40$ and $8x + 10y = 80$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-41",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #41 ($2x + 2y = 41$ and $8x + 2y = 82$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-42",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #42 ($5x + 2y = 42$ and $8x + 5y = 84$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-43",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #43 ($8x + 2y = 43$ and $8x + 8y = 86$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-44",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #44 ($0x + 2y = 44$ and $8x + 0y = 88$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-45",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #45 ($3x + 2y = 45$ and $8x + 3y = 90$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-46",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #46 ($6x + 2y = 46$ and $8x + 6y = 92$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-47",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #47 ($9x + 2y = 47$ and $8x + 9y = 94$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-48",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #48 ($1x + 2y = 48$ and $8x + 1y = 96$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-49",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #49 ($4x + 2y = 49$ and $8x + 4y = 98$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-50",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #50 ($7x + 2y = 50$ and $8x + 7y = 100$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-51",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #51 ($10x + 2y = 51$ and $8x + 10y = 102$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-52",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #52 ($2x + 2y = 52$ and $8x + 2y = 104$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-53",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #53 ($5x + 2y = 53$ and $8x + 5y = 106$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-54",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #54 ($8x + 2y = 54$ and $8x + 8y = 108$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-55",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #55 ($0x + 2y = 55$ and $8x + 0y = 110$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-56",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #56 ($3x + 2y = 56$ and $8x + 3y = 112$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-57",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #57 ($6x + 2y = 57$ and $8x + 6y = 114$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-58",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #58 ($9x + 2y = 58$ and $8x + 9y = 116$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-59",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #59 ($1x + 2y = 59$ and $8x + 1y = 118$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-60",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #60 ($4x + 2y = 60$ and $8x + 4y = 120$) have infinitely many solutions?",
+      "options": [
+        "-4",
+        "4",
+        "0",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-61",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #61 ($7x + 2y = 61$ and $8x + 7y = 122$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-62",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #62 ($10x + 2y = 62$ and $8x + 10y = 124$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-63",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #63 ($2x + 2y = 63$ and $8x + 2y = 126$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-64",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #64 ($5x + 2y = 64$ and $8x + 5y = 128$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-65",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #65 ($8x + 2y = 65$ and $8x + 8y = 130$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-66",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #66 ($0x + 2y = 66$ and $8x + 0y = 132$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-67",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #67 ($3x + 2y = 67$ and $8x + 3y = 134$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-68",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #68 ($6x + 2y = 68$ and $8x + 6y = 136$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-69",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #69 ($9x + 2y = 69$ and $8x + 9y = 138$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-70",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #70 ($1x + 2y = 70$ and $8x + 1y = 140$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-71",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #71 ($4x + 2y = 71$ and $8x + 4y = 142$) have infinitely many solutions?",
+      "options": [
+        "-4",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-72",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #72 ($7x + 2y = 72$ and $8x + 7y = 144$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-73",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #73 ($10x + 2y = 73$ and $8x + 10y = 146$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-74",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #74 ($2x + 2y = 74$ and $8x + 2y = 148$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-75",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #75 ($5x + 2y = 75$ and $8x + 5y = 150$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-76",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #76 ($8x + 2y = 76$ and $8x + 8y = 152$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-77",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #77 ($0x + 2y = 77$ and $8x + 0y = 154$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-78",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #78 ($3x + 2y = 78$ and $8x + 3y = 156$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-79",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #79 ($6x + 2y = 79$ and $8x + 6y = 158$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-80",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #80 ($9x + 2y = 80$ and $8x + 9y = 160$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-81",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #81 ($1x + 2y = 81$ and $8x + 1y = 162$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-82",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #82 ($4x + 2y = 82$ and $8x + 4y = 164$) have infinitely many solutions?",
+      "options": [
+        "-4",
+        "4",
+        "0",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-83",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #83 ($7x + 2y = 83$ and $8x + 7y = 166$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-84",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #84 ($10x + 2y = 84$ and $8x + 10y = 168$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-85",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #85 ($2x + 2y = 85$ and $8x + 2y = 170$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-86",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #86 ($5x + 2y = 86$ and $8x + 5y = 172$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-87",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #87 ($8x + 2y = 87$ and $8x + 8y = 174$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-88",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #88 ($0x + 2y = 88$ and $8x + 0y = 176$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-89",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #89 ($3x + 2y = 89$ and $8x + 3y = 178$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-90",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #90 ($6x + 2y = 90$ and $8x + 6y = 180$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-91",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #91 ($9x + 2y = 91$ and $8x + 9y = 182$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-92",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #92 ($1x + 2y = 92$ and $8x + 1y = 184$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-93",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #93 ($4x + 2y = 93$ and $8x + 4y = 186$) have infinitely many solutions?",
+      "options": [
+        "-4",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-94",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #94 ($7x + 2y = 94$ and $8x + 7y = 188$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-95",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #95 ($10x + 2y = 95$ and $8x + 10y = 190$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-96",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #96 ($2x + 2y = 96$ and $8x + 2y = 192$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-97",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #97 ($5x + 2y = 97$ and $8x + 5y = 194$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-98",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #98 ($8x + 2y = 98$ and $8x + 8y = 196$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-99",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #99 ($0x + 2y = 99$ and $8x + 0y = 198$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "4 or -4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-100",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #100 ($3x + 2y = 100$ and $8x + 3y = 200$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "4 or -4"
+      ],
+      "correctIndex": 3,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-101",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #101 ($6x + 2y = 101$ and $8x + 6y = 202$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-102",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #102 ($9x + 2y = 102$ and $8x + 9y = 204$) have infinitely many solutions?",
+      "options": [
+        "4",
+        "4 or -4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-103",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #103 ($1x + 2y = 103$ and $8x + 1y = 206$) have infinitely many solutions?",
+      "options": [
+        "4 or -4",
+        "4",
+        "-4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    },
+    {
+      "id": "math-lin-mcq-104",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "For what value of $k$ does system #104 ($4x + 2y = 104$ and $8x + 4y = 208$) have infinitely many solutions?",
+      "options": [
+        "-4",
+        "4",
+        "0",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "a1/a2 = b1/b2 = c1/c2"
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "math-lin-pyq-1",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 11$ and $4x - 5y = 1$ (Set 1).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-2",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 12$ and $4x - 5y = 2$ (Set 2).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-3",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 13$ and $4x - 5y = 3$ (Set 3).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-4",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 14$ and $4x - 5y = 4$ (Set 4).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-5",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 15$ and $4x - 5y = 5$ (Set 5).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-6",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 16$ and $4x - 5y = 6$ (Set 6).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-7",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 17$ and $4x - 5y = 7$ (Set 7).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-8",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 18$ and $4x - 5y = 8$ (Set 8).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-9",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 19$ and $4x - 5y = 9$ (Set 9).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-10",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 20$ and $4x - 5y = 10$ (Set 10).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-11",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 21$ and $4x - 5y = 11$ (Set 11).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-12",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 22$ and $4x - 5y = 12$ (Set 12).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-13",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 23$ and $4x - 5y = 13$ (Set 13).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-14",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 24$ and $4x - 5y = 14$ (Set 14).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-15",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 25$ and $4x - 5y = 15$ (Set 15).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-16",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 26$ and $4x - 5y = 16$ (Set 16).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-17",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 27$ and $4x - 5y = 17$ (Set 17).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-18",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 28$ and $4x - 5y = 18$ (Set 18).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-19",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 29$ and $4x - 5y = 19$ (Set 19).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-20",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 30$ and $4x - 5y = 20$ (Set 20).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-21",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 31$ and $4x - 5y = 21$ (Set 21).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-22",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 32$ and $4x - 5y = 22$ (Set 22).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-23",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 33$ and $4x - 5y = 23$ (Set 23).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-24",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 34$ and $4x - 5y = 24$ (Set 24).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-25",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 35$ and $4x - 5y = 25$ (Set 25).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-26",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 36$ and $4x - 5y = 26$ (Set 26).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-27",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 37$ and $4x - 5y = 27$ (Set 27).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-28",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 38$ and $4x - 5y = 28$ (Set 28).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-29",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 39$ and $4x - 5y = 29$ (Set 29).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-30",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 40$ and $4x - 5y = 30$ (Set 30).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-31",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 41$ and $4x - 5y = 31$ (Set 31).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-32",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 42$ and $4x - 5y = 32$ (Set 32).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-33",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 43$ and $4x - 5y = 33$ (Set 33).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-34",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 44$ and $4x - 5y = 34$ (Set 34).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-35",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 45$ and $4x - 5y = 35$ (Set 35).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-36",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 46$ and $4x - 5y = 36$ (Set 36).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-37",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 47$ and $4x - 5y = 37$ (Set 37).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-38",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 48$ and $4x - 5y = 38$ (Set 38).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-39",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 49$ and $4x - 5y = 39$ (Set 39).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-40",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 50$ and $4x - 5y = 40$ (Set 40).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-41",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 51$ and $4x - 5y = 41$ (Set 41).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-42",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 52$ and $4x - 5y = 42$ (Set 42).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-43",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 53$ and $4x - 5y = 43$ (Set 43).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-44",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 54$ and $4x - 5y = 44$ (Set 44).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-45",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 55$ and $4x - 5y = 45$ (Set 45).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-46",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 56$ and $4x - 5y = 46$ (Set 46).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-47",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 57$ and $4x - 5y = 47$ (Set 47).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-48",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 58$ and $4x - 5y = 48$ (Set 48).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-49",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 59$ and $4x - 5y = 49$ (Set 49).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-50",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 60$ and $4x - 5y = 50$ (Set 50).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-51",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 61$ and $4x - 5y = 51$ (Set 51).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    },
+    {
+      "id": "math-lin-pyq-52",
+      "subjectId": "maths",
+      "chapterId": "math-linear-eq",
+      "marks": 5,
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Solve algebraically: $2x + 3y = 62$ and $4x - 5y = 52$ (Set 52).",
+      "hint": "Elimination method",
+      "keyPoints": [
+        "Equalize coefficients",
+        " solve linear system"
+      ],
+      "modelAnswer": "Multiply and eliminate x."
+    }
+  ]
+}

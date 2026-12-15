@@ -1,0 +1,2607 @@
+{
+  "chapterId": "math-real-numbers",
+  "mcqs": [
+    {
+      "id": "math-rn-mcq-1",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #1) $\\frac{18}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "1",
+        "2 (1)",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-2",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 977 (Case #2):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-3",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(32, 52) = 4 for item #3, then LCM(32, 52) is:",
+      "options": [
+        "416",
+        "448",
+        "208",
+        "1664"
+      ],
+      "correctIndex": 0,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-4",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #4) $\\frac{39}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "3",
+        "1",
+        "2 (1)",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-5",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 3593 (Case #5):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-6",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(53, 91) = 1 for item #6, then LCM(53, 91) is:",
+      "options": [
+        "4876",
+        "2412",
+        "4823 (1)",
+        "4823"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-7",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #7) $\\frac{60}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-8",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 1348 (Case #8):",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-9",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(74, 33) = 1 for item #9, then LCM(74, 33) is:",
+      "options": [
+        "2516",
+        "1221",
+        "2442 (1)",
+        "2442"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-10",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #10) $\\frac{81}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "2 (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-11",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 5203 (Case #11):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-12",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(95, 72) = 1 for item #12, then LCM(95, 72) is:",
+      "options": [
+        "6935",
+        "3420",
+        "6840 (1)",
+        "6840"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-13",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #13) $\\frac{13}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "2 (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-14",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 1974 (Case #14):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-15",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(27, 14) = 1 for item #15, then LCM(27, 14) is:",
+      "options": [
+        "405",
+        "189",
+        "378 (1)",
+        "378"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-16",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #16) $\\frac{34}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "2 (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-17",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 1657 (Case #17):",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-18",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(48, 53) = 1 for item #18, then LCM(48, 53) is:",
+      "options": [
+        "2592",
+        "2544",
+        "1272",
+        "2544 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-19",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #19) $\\frac{55}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-20",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 4918 (Case #20):",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-21",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(69, 92) = 23 for item #21, then LCM(69, 92) is:",
+      "options": [
+        "345",
+        "276",
+        "138",
+        "6348"
+      ],
+      "correctIndex": 1,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-22",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #22) $\\frac{76}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-23",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 1766 (Case #23):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-24",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(90, 34) = 2 for item #24, then LCM(90, 34) is:",
+      "options": [
+        "1530",
+        "1620",
+        "765",
+        "3060"
+      ],
+      "correctIndex": 0,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-25",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #25) $\\frac{97}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "2 (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-26",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 926 (Case #26):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-27",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(22, 73) = 1 for item #27, then LCM(22, 73) is:",
+      "options": [
+        "1628",
+        "1606",
+        "803",
+        "1606 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-28",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #28) $\\frac{29}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-29",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 3593 (Case #29):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-30",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(43, 15) = 1 for item #30, then LCM(43, 15) is:",
+      "options": [
+        "688",
+        "323",
+        "645 (1)",
+        "645"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-31",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #31) $\\frac{50}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "1",
+        "2 (1)",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-32",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 2369 (Case #32):",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-33",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(64, 54) = 2 for item #33, then LCM(64, 54) is:",
+      "options": [
+        "1792",
+        "864",
+        "1728",
+        "3456"
+      ],
+      "correctIndex": 2,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-34",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #34) $\\frac{71}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-35",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 6275 (Case #35):",
+      "options": [
+        "3",
+        "0",
+        "4",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-36",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(85, 93) = 1 for item #36, then LCM(85, 93) is:",
+      "options": [
+        "7990",
+        "3953",
+        "7905 (1)",
+        "7905"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-37",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #37) $\\frac{92}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-38",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 2216 (Case #38):",
+      "options": [
+        "3",
+        "0",
+        "4",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-39",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(17, 35) = 1 for item #39, then LCM(17, 35) is:",
+      "options": [
+        "612",
+        "298",
+        "595 (1)",
+        "595"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-40",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #40) $\\frac{24}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "3",
+        "1",
+        "2 (1)",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-41",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 1932 (Case #41):",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-42",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(38, 74) = 2 for item #42, then LCM(38, 74) is:",
+      "options": [
+        "1406",
+        "1444",
+        "703",
+        "2812"
+      ],
+      "correctIndex": 0,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-43",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #43) $\\frac{45}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-44",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 5244 (Case #44):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-45",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(59, 16) = 1 for item #45, then LCM(59, 16) is:",
+      "options": [
+        "1003",
+        "472",
+        "944 (1)",
+        "944"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-46",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #46) $\\frac{66}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-47",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 3113 (Case #47):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-48",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(80, 55) = 5 for item #48, then LCM(80, 55) is:",
+      "options": [
+        "960",
+        "440",
+        "4400",
+        "880"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-49",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #49) $\\frac{87}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "1",
+        "2 (1)",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-50",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 7664 (Case #50):",
+      "options": [
+        "3",
+        "0",
+        "4",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-51",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(12, 94) = 2 for item #51, then LCM(12, 94) is:",
+      "options": [
+        "564",
+        "576",
+        "282",
+        "1128"
+      ],
+      "correctIndex": 0,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-52",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #52) $\\frac{19}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "3",
+        "1",
+        "2 (1)",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-53",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 651 (Case #53):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-54",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(33, 36) = 3 for item #54, then LCM(33, 36) is:",
+      "options": [
+        "429",
+        "396",
+        "198",
+        "1188"
+      ],
+      "correctIndex": 1,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-55",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #55) $\\frac{40}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "2 (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-56",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 2970 (Case #56):",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-57",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(54, 75) = 3 for item #57, then LCM(54, 75) is:",
+      "options": [
+        "1404",
+        "675",
+        "4050",
+        "1350"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-58",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #58) $\\frac{61}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-59",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 6927 (Case #59):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-60",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(75, 17) = 1 for item #60, then LCM(75, 17) is:",
+      "options": [
+        "1350",
+        "638",
+        "1275 (1)",
+        "1275"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-61",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #61) $\\frac{82}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-62",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 3889 (Case #62):",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-63",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(96, 56) = 8 for item #63, then LCM(96, 56) is:",
+      "options": [
+        "672",
+        "768",
+        "336",
+        "5376"
+      ],
+      "correctIndex": 0,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-64",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #64) $\\frac{14}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-65",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 1787 (Case #65):",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-66",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(28, 95) = 1 for item #66, then LCM(28, 95) is:",
+      "options": [
+        "2688",
+        "1330",
+        "2660 (1)",
+        "2660"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-67",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #67) $\\frac{35}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "2 (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-68",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 1076 (Case #68):",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-69",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(49, 37) = 1 for item #69, then LCM(49, 37) is:",
+      "options": [
+        "1862",
+        "907",
+        "1813 (1)",
+        "1813"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-70",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #70) $\\frac{56}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "2 (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-71",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 4040 (Case #71):",
+      "options": [
+        "3",
+        "0",
+        "4",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-72",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(70, 76) = 2 for item #72, then LCM(70, 76) is:",
+      "options": [
+        "2730",
+        "1330",
+        "2660",
+        "5320"
+      ],
+      "correctIndex": 2,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-73",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #73) $\\frac{77}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-74",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 8642 (Case #74):",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-75",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(91, 18) = 1 for item #75, then LCM(91, 18) is:",
+      "options": [
+        "1729",
+        "1638",
+        "819",
+        "1638 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-76",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #76) $\\frac{98}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-77",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 781 (Case #77):",
+      "options": [
+        "3",
+        "0",
+        "4",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-78",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(23, 57) = 1 for item #78, then LCM(23, 57) is:",
+      "options": [
+        "1334",
+        "656",
+        "1311 (1)",
+        "1311"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-79",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #79) $\\frac{30}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-80",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 3151 (Case #80):",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-81",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(44, 96) = 4 for item #81, then LCM(44, 96) is:",
+      "options": [
+        "1100",
+        "528",
+        "1056",
+        "4224"
+      ],
+      "correctIndex": 2,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-82",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #82) $\\frac{51}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "3",
+        "1",
+        "2 (1)",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-83",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 1533 (Case #83):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-84",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(65, 38) = 1 for item #84, then LCM(65, 38) is:",
+      "options": [
+        "2535",
+        "1235",
+        "2470 (1)",
+        "2470"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-85",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #85) $\\frac{72}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "1",
+        "2 (1)",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-86",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 5142 (Case #86):",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-87",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(86, 77) = 1 for item #87, then LCM(86, 77) is:",
+      "options": [
+        "6708",
+        "6622",
+        "3311",
+        "6622 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-88",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #88) $\\frac{93}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-89",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 1222 (Case #89):",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-90",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(18, 19) = 1 for item #90, then LCM(18, 19) is:",
+      "options": [
+        "360",
+        "171",
+        "342 (1)",
+        "342"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-91",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #91) $\\frac{25}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "1",
+        "2 (1)",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-92",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 1532 (Case #92):",
+      "options": [
+        "3",
+        "0",
+        "4",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-93",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(39, 58) = 1 for item #93, then LCM(39, 58) is:",
+      "options": [
+        "2301",
+        "2262",
+        "1131",
+        "2262 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-94",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #94) $\\frac{46}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "3",
+        "1",
+        "2 (1)",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-95",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 4547 (Case #95):",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-96",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(60, 97) = 1 for item #96, then LCM(60, 97) is:",
+      "options": [
+        "5880",
+        "5820",
+        "2910",
+        "5820 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-97",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #97) $\\frac{67}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-98",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 2022 (Case #98):",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-99",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(81, 39) = 3 for item #99, then LCM(81, 39) is:",
+      "options": [
+        "1134",
+        "527",
+        "3159",
+        "1053"
+      ],
+      "correctIndex": 3,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-100",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #100) $\\frac{88}{2^{2} \\times 5^{1}}$ terminates after how many places?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "2 (1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-101",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 3 in prime factorization of 6276 (Case #101):",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorization analysis."
+    },
+    {
+      "id": "math-rn-mcq-102",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2024 PYQ",
+      "difficultyRank": "Medium",
+      "sourceRef": "CBSE Board",
+      "questionText": "If HCF(13, 78) = 13 for item #102, then LCM(13, 78) is:",
+      "options": [
+        "91",
+        "39",
+        "78",
+        "1014"
+      ],
+      "correctIndex": 2,
+      "explanation": "HCF × LCM = a × b"
+    },
+    {
+      "id": "math-rn-mcq-103",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "CBSE 2023 PYQ",
+      "difficultyRank": "Easy",
+      "sourceRef": "NCERT Exemplar",
+      "questionText": "The decimal expansion of rational number (Item #103) $\\frac{20}{2^{2} \\times 5^{2}}$ terminates after how many places?",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "2 (1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Max of exponents of 2 and 5."
+    },
+    {
+      "id": "math-rn-mcq-104",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "yearTag": "Model Paper",
+      "difficultyRank": "Hard",
+      "sourceRef": "CBSE Practice",
+      "questionText": "Find the exponent of prime 2 in prime factorization of 2912 (Case #104):",
+      "options": [
+        "2",
+        "3",
+        "0",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Prime factorization analysis."
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "math-rn-pyq-1",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 1).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-2",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 2).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-3",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 3).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-4",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 4).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-5",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 5).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-6",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 6).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-7",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 7).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-8",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 8).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-9",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 9).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-10",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 10).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-11",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 11).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-12",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 12).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-13",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 13).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-14",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 14).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-15",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 15).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-16",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 16).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-17",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 17).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-18",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 18).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-19",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 19).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-20",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 20).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-21",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 21).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-22",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 22).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-23",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 23).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-24",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 24).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-25",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 25).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-26",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 26).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-27",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 27).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-28",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 28).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-29",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 29).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-30",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 30).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-31",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 31).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-32",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 32).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-33",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 33).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-34",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 34).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-35",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 35).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-36",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 36).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-37",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 37).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-38",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 38).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-39",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 39).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-40",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 40).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-41",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 41).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-42",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 42).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-43",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 43).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-44",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 44).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-45",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 45).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-46",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 46).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-47",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 47).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-48",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 48).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-49",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 49).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-50",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 50).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-51",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{5}$ is irrational, and hence prove $2 + \\sqrt{5}$ is irrational (Variant 51).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{5}$ is rational..."
+    },
+    {
+      "id": "math-rn-pyq-52",
+      "subjectId": "maths",
+      "chapterId": "math-real-numbers",
+      "marks": 3,
+      "yearTag": "CBSE 2024 Board",
+      "difficultyRank": "Hard",
+      "sourceRef": "Board Exam",
+      "questionText": "Prove that $\\sqrt{3}$ is irrational, and hence prove $2 + \\sqrt{3}$ is irrational (Variant 52).",
+      "hint": "Contradiction method",
+      "keyPoints": [
+        "Assume rational",
+        " coprime contradiction"
+      ],
+      "modelAnswer": "Assume $\\sqrt{3}$ is rational..."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Class 10 Board 90+ Command Center",
+  "description": "Distraction-free CBSE Class 10 board preparation planner featuring the 4-stage Textbook Workaround pipeline, two-phase daily schedule, English Repair Lab, and Mock Weak-Spot Log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,275 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private authenticated student profile isolated under users/{userId}/private/profile.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 320,
+          "description": "Verified student email address."
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "Student display name."
+        },
+        "photoURL": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Google profile avatar URL."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last update timestamp."
+        }
+      },
+      "required": ["uid", "email", "displayName", "photoURL", "createdAt", "updatedAt"]
+    },
+    "StudyState": {
+      "title": "StudyState",
+      "description": "Compact student progress state including 4-stage chapter mastery, roadmap completion deltas, focus minutes, and English Lab drafts.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "theme": {
+          "type": "string",
+          "enum": ["dark", "light"],
+          "maxLength": 10,
+          "description": "Visual theme preference."
+        },
+        "activeDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "maxLength": 10,
+          "description": "Currently selected roadmap date (YYYY-MM-DD)."
+        },
+        "rebalanceCount": {
+          "type": "number",
+          "description": "Total number of schedule rebalances performed."
+        },
+        "lastRebalanceSummary": {
+          "type": "string",
+          "maxLength": 240,
+          "description": "Human-readable summary of last rebalance action."
+        },
+        "chapterProgress": {
+          "type": "object",
+          "description": "Map of chapter IDs to 4-stage completion flags and personal notes."
+        },
+        "completedBlockIds": {
+          "type": "object",
+          "description": "Map of completed roadmap block IDs to true."
+        },
+        "shiftedBlocks": {
+          "type": "object",
+          "description": "Map of rebalanced block IDs to shifted date, timeSlot, and shiftedFrom."
+        },
+        "completedDates": {
+          "type": "object",
+          "description": "Map of YYYY-MM-DD dates with completed study activity."
+        },
+        "focusMinutesByDate": {
+          "type": "object",
+          "description": "Map of YYYY-MM-DD dates to logged focus minutes."
+        },
+        "englishPassage": {
+          "type": "object",
+          "description": "Unseen Passage 4-step checklist and scratchpad drafts."
+        },
+        "writingDrafts": {
+          "type": "object",
+          "description": "Saved drafts for editor, enquiry, and analytical writing templates."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last update timestamp."
+        }
+      },
+      "required": [
+        "uid",
+        "theme",
+        "activeDate",
+        "rebalanceCount",
+        "lastRebalanceSummary",
+        "chapterProgress",
+        "completedBlockIds",
+        "shiftedBlocks",
+        "completedDates",
+        "focusMinutesByDate",
+        "englishPassage",
+        "writingDrafts",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "MistakeEntry": {
+      "title": "MistakeEntry",
+      "description": "Individual entry in the student's English Mistake & Simple-Sentence Notebook.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["Grammar", "Spelling", "Sentence Framing", "Format"],
+          "maxLength": 32,
+          "description": "Error category."
+        },
+        "wrongSentence": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600,
+          "description": "Original error sentence."
+        },
+        "cleanSentence": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600,
+          "description": "Corrected simple sentence rewrite."
+        },
+        "ruleNote": {
+          "type": "string",
+          "maxLength": 400,
+          "description": "Concise rule reminder."
+        },
+        "createdDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "maxLength": 10,
+          "description": "Date logged (YYYY-MM-DD)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last update timestamp."
+        }
+      },
+      "required": [
+        "uid",
+        "category",
+        "wrongSentence",
+        "cleanSentence",
+        "ruleNote",
+        "createdDate",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "MockTestEntry": {
+      "title": "MockTestEntry",
+      "description": "Sample paper / PYQ score log with chapter-level lost-mark breakdown.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "subjectId": {
+          "type": "string",
+          "enum": ["maths", "science", "sst", "english", "kannada", "computer"],
+          "maxLength": 20,
+          "description": "CBSE subject identifier."
+        },
+        "paperTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180,
+          "description": "Name of sample paper or pre-board."
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "maxLength": 10,
+          "description": "Attempt date (YYYY-MM-DD)."
+        },
+        "score": {
+          "type": "number",
+          "description": "Marks scored."
+        },
+        "maxMarks": {
+          "type": "number",
+          "description": "Maximum theory marks (80 or 50)."
+        },
+        "lostMarks": {
+          "type": "array",
+          "description": "Bounded list (max 30) of chapter-level lost-mark items."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last update timestamp."
+        }
+      },
+      "required": [
+        "uid",
+        "subjectId",
+        "paperTitle",
+        "date",
+        "score",
+        "maxMarks",
+        "lostMarks",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "PII-isolated private user profile document (docId strictly 'profile')."
+    },
+    "/users/{userId}/studyState/{docId}": {
+      "schema": { "$ref": "#/entities/StudyState" },
+      "description": "Primary synced study state document (docId strictly 'main')."
+    },
+    "/users/{userId}/mistakes/{mistakeId}": {
+      "schema": { "$ref": "#/entities/MistakeEntry" },
+      "description": "Subcollection of English Mistake & Simple-Sentence Notebook entries."
+    },
+    "/users/{userId}/mockTests/{mockId}": {
+      "schema": { "$ref": "#/entities/MockTestEntry" },
+      "description": "Subcollection of logged Mock Test scores and weak-spot tags."
+    }
+  }
+}

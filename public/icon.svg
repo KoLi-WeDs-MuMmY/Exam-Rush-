@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#060607"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#DCD3C4" stroke-opacity="0.22" stroke-width="6"/>
+  <circle cx="256" cy="256" r="146" fill="none" stroke="#DCD3C4" stroke-opacity="0.16" stroke-width="22"/>
+  <circle cx="256" cy="256" r="146" fill="none" stroke="#F4F0E8" stroke-width="22" stroke-linecap="round" stroke-dasharray="760 220" transform="rotate(-90 256 256)"/>
+  <text x="256" y="274" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="112" fill="#F4F0E8">90+</text>
+</svg>

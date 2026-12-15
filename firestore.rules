@@ -1,0 +1,232 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Reusable hardened security primitives
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isVerifiedUser() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isIsoDate(val) {
+      return val is string && val.size() == 10 && val.matches('^\\d{4}-\\d{2}-\\d{2}$');
+    }
+
+    // Entity 1: Private User Profile (PII isolated)
+    function isValidProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'email', 'displayName', 'photoURL', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'displayName', 'photoURL', 'createdAt', 'updatedAt'])
+        && data.uid is string && data.uid.size() <= 128 && data.uid == userId && data.uid == request.auth.uid
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 320
+        && data.displayName is string && data.displayName.size() <= 120
+        && data.photoURL is string && data.photoURL.size() <= 500
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Entity 2: Primary Study State
+    function isValidEnglishPassage(ep) {
+      return ep is map
+        && ep.keys().hasAll(['passageSteps', 'passageTopic', 'passageSummaryLines', 'passageAnswersDraft'])
+        && ep.keys().hasOnly(['passageSteps', 'passageTopic', 'passageSummaryLines', 'passageAnswersDraft'])
+        && ep.passageSteps is list
+        && ep.passageSteps.size() == 4
+        && ep.passageSteps[0] is bool
+        && ep.passageTopic is string && ep.passageTopic.size() <= 200
+        && ep.passageSummaryLines is string && ep.passageSummaryLines.size() <= 4000
+        && ep.passageAnswersDraft is string && ep.passageAnswersDraft.size() <= 6000;
+    }
+
+    function isValidWritingDrafts(wd) {
+      return wd is map
+        && wd.keys().hasAll(['editor', 'enquiry', 'analytical'])
+        && wd.keys().hasOnly(['editor', 'enquiry', 'analytical'])
+        && wd.editor is string && wd.editor.size() <= 5000
+        && wd.enquiry is string && wd.enquiry.size() <= 5000
+        && wd.analytical is string && wd.analytical.size() <= 5000;
+    }
+
+    function isValidStudyState(data, userId) {
+      return data.keys().hasAll([
+          'uid', 'theme', 'activeDate', 'rebalanceCount', 'lastRebalanceSummary',
+          'chapterProgress', 'completedBlockIds', 'shiftedBlocks',
+          'completedDates', 'focusMinutesByDate', 'englishPassage',
+          'writingDrafts', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid', 'theme', 'activeDate', 'rebalanceCount', 'lastRebalanceSummary',
+          'chapterProgress', 'completedBlockIds', 'shiftedBlocks',
+          'completedDates', 'focusMinutesByDate', 'englishPassage',
+          'writingDrafts', 'createdAt', 'updatedAt'
+        ])
+        && data.uid is string && data.uid.size() <= 128 && data.uid == userId && data.uid == request.auth.uid
+        && data.theme is string && data.theme.size() <= 10 && data.theme in ['dark', 'light']
+        && isIsoDate(data.activeDate)
+        && data.rebalanceCount is int && data.rebalanceCount >= 0 && data.rebalanceCount <= 10000
+        && data.lastRebalanceSummary is string && data.lastRebalanceSummary.size() <= 240
+        && data.chapterProgress is map && data.chapterProgress.keys().size() <= 80
+        && data.completedBlockIds is map && data.completedBlockIds.keys().size() <= 600
+        && data.shiftedBlocks is map && data.shiftedBlocks.keys().size() <= 600
+        && data.completedDates is map && data.completedDates.keys().size() <= 120
+        && data.focusMinutesByDate is map && data.focusMinutesByDate.keys().size() <= 120
+        && isValidEnglishPassage(data.englishPassage)
+        && isValidWritingDrafts(data.writingDrafts)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Entity 3: English Mistake Notebook Entry
+    function isValidMistake(data, userId) {
+      return data.keys().hasAll([
+          'uid', 'category', 'wrongSentence', 'cleanSentence',
+          'ruleNote', 'createdDate', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid', 'category', 'wrongSentence', 'cleanSentence',
+          'ruleNote', 'createdDate', 'createdAt', 'updatedAt'
+        ])
+        && data.uid is string && data.uid.size() <= 128 && data.uid == userId && data.uid == request.auth.uid
+        && data.category is string && data.category.size() <= 32
+        && data.category in ['Grammar', 'Spelling', 'Sentence Framing', 'Format']
+        && data.wrongSentence is string && data.wrongSentence.size() >= 1 && data.wrongSentence.size() <= 600
+        && data.cleanSentence is string && data.cleanSentence.size() >= 1 && data.cleanSentence.size() <= 600
+        && data.ruleNote is string && data.ruleNote.size() <= 400
+        && isIsoDate(data.createdDate)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Entity 4: Mock Test & Weak-Spot Entry
+    function isValidMockTest(data, userId) {
+      return data.keys().hasAll([
+          'uid', 'subjectId', 'paperTitle', 'date', 'score',
+          'maxMarks', 'lostMarks', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid', 'subjectId', 'paperTitle', 'date', 'score',
+          'maxMarks', 'lostMarks', 'createdAt', 'updatedAt'
+        ])
+        && data.uid is string && data.uid.size() <= 128 && data.uid == userId && data.uid == request.auth.uid
+        && data.subjectId is string && data.subjectId.size() <= 20
+        && data.subjectId in ['maths', 'science', 'sst', 'english', 'kannada', 'computer']
+        && data.paperTitle is string && data.paperTitle.size() >= 1 && data.paperTitle.size() <= 180
+        && isIsoDate(data.date)
+        && data.maxMarks is number && data.maxMarks in [50, 80]
+        && data.score is number && data.score >= 0 && data.score <= data.maxMarks
+        && data.lostMarks is list && data.lostMarks.size() <= 30
+        && (data.lostMarks.size() == 0 || (
+          data.lostMarks[0] is map
+          && data.lostMarks[0].keys().hasAll(['id', 'chapterId', 'marksLost', 'reason', 'note'])
+          && data.lostMarks[0].keys().hasOnly(['id', 'chapterId', 'marksLost', 'reason', 'note'])
+          && data.lostMarks[0].id is string && data.lostMarks[0].id.size() <= 64
+          && data.lostMarks[0].chapterId is string && data.lostMarks[0].chapterId.size() <= 64
+          && data.lostMarks[0].marksLost is number && data.lostMarks[0].marksLost >= 0 && data.lostMarks[0].marksLost <= 80
+          && data.lostMarks[0].reason is string && data.lostMarks[0].reason in ['Concept Gap', 'Silly Mistake', 'English Framing']
+          && data.lostMarks[0].note is string && data.lostMarks[0].note.size() <= 300
+        ))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Collection: /users/{userId}/private/profile
+    match /users/{userId}/private/{docId} {
+      allow get: if isValidId(userId) && docId == 'profile' && isOwner(userId);
+      allow list: if false;
+      allow create: if isValidId(userId) && docId == 'profile' && isOwner(userId)
+        && isValidProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId) && docId == 'profile' && isOwner(userId)
+        && isValidProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['email', 'displayName', 'photoURL', 'updatedAt']);
+      allow delete: if false;
+    }
+
+    // Collection: /users/{userId}/studyState/main
+    match /users/{userId}/studyState/{docId} {
+      allow get: if isValidId(userId) && docId == 'main' && isOwner(userId);
+      allow list: if false;
+      allow create: if isValidId(userId) && docId == 'main' && isOwner(userId)
+        && isValidStudyState(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId) && docId == 'main' && isOwner(userId)
+        && isValidStudyState(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'theme', 'activeDate', 'rebalanceCount', 'lastRebalanceSummary',
+          'chapterProgress', 'completedBlockIds', 'shiftedBlocks',
+          'completedDates', 'focusMinutesByDate', 'englishPassage',
+          'writingDrafts', 'updatedAt'
+        ]);
+      allow delete: if false;
+    }
+
+    // Collection: /users/{userId}/mistakes/{mistakeId}
+    match /users/{userId}/mistakes/{mistakeId} {
+      allow get: if isValidId(userId) && isValidId(mistakeId) && isOwner(userId);
+      allow list: if isValidId(userId) && isOwner(userId) && existing().uid == request.auth.uid;
+      allow create: if isValidId(userId) && isValidId(mistakeId) && isOwner(userId)
+        && isValidMistake(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId) && isValidId(mistakeId) && isOwner(userId)
+        && isValidMistake(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'category', 'wrongSentence', 'cleanSentence', 'ruleNote', 'updatedAt'
+        ]);
+      allow delete: if isValidId(userId) && isValidId(mistakeId) && isOwner(userId);
+    }
+
+    // Collection: /users/{userId}/mockTests/{mockId}
+    match /users/{userId}/mockTests/{mockId} {
+      allow get: if isValidId(userId) && isValidId(mockId) && isOwner(userId);
+      allow list: if isValidId(userId) && isOwner(userId) && existing().uid == request.auth.uid;
+      allow create: if isValidId(userId) && isValidId(mockId) && isOwner(userId)
+        && isValidMockTest(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId) && isValidId(mockId) && isOwner(userId)
+        && isValidMockTest(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'subjectId', 'paperTitle', 'date', 'score', 'maxMarks', 'lostMarks', 'updatedAt'
+        ]);
+      allow delete: if isValidId(userId) && isValidId(mockId) && isOwner(userId);
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": "2.1.0-unique-33pct",
+  "updatedAt": "2026-12-14T06:20:59.042Z",
+  "chaptersCount": 5,
+  "totalMcqs": 520,
+  "totalPyqs": 260,
+  "chapters": {
+    "math-real-numbers": {
+      "mcqs": 104,
+      "pyqs": 52
+    },
+    "math-polynomials": {
+      "mcqs": 104,
+      "pyqs": 52
+    },
+    "math-linear-eq": {
+      "mcqs": 104,
+      "pyqs": 52
+    },
+    "math-quadratic": {
+      "mcqs": 104,
+      "pyqs": 52
+    },
+    "math-ap": {
+      "mcqs": 104,
+      "pyqs": 52
+    }
+  }
+}
