@@ -7,6 +7,12 @@
     --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     --font-exam: 'Source Serif 4', Georgia, Cambria, serif;
+
+    /* Aura layers: empty until a flashcard aura preset is chosen */
+    --aura-glow: none;
+    --aura-card-tint: none;
+    --accent-solid: #8A8F98;
+    --text-dim: #6B6254;
   }
 
   html {
@@ -19,260 +25,215 @@
   }
 
   /* =========================================================
-     1. UPGRADED 5 CORE THEMES (Luminous 3D Glass Tokens)
+     1. FIVE BALANCED CORE THEMES
+     Each set uses one hue family for canvas + card and a
+     high-contrast ink, so glass layers never wash out text.
      ========================================================= */
 
-  /* Obsidian Dark (Default) */
+  /* Obsidian Dark (default) */
   [data-theme="dark"], html:not([data-theme]) {
-    --bg-main: #070910;
-    --bg-mesh: radial-gradient(120% 80% at 10% 0%, rgba(99, 102, 241, 0.16) 0%, transparent 55%),
-               radial-gradient(100% 70% at 95% 100%, rgba(217, 198, 165, 0.12) 0%, transparent 55%),
-               linear-gradient(155deg, #070910 0%, #0D111C 52%, #07080D 100%);
-    --text-main: #F2EEE7;
-    --surface-grad: linear-gradient(145deg, rgba(30, 36, 54, 0.72) 0%, rgba(16, 19, 29, 0.84) 60%, rgba(11, 13, 21, 0.9) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(33, 39, 56, 0.56) 0%, rgba(18, 21, 31, 0.72) 100%);
-    --chrome-bg: rgba(10, 12, 20, 0.82);
-    --border-rim: rgba(226, 218, 203, 0.18);
-    --border-rim-hover: rgba(226, 218, 203, 0.36);
-    --card-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.92), 0 10px 24px -10px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.16);
-    --card-shadow-hover: 0 32px 72px -16px rgba(0, 0, 0, 0.95), 0 14px 32px -10px rgba(79, 70, 229, 0.24), inset 0 1px 1px rgba(255, 255, 255, 0.28);
-    --btn-primary-bg: linear-gradient(135deg, #F3EDE2 0%, #D9CFBE 100%);
-    --btn-primary-fg: #0A0C12;
-    --btn-primary-glow: 0 14px 30px -8px rgba(226, 218, 203, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.85);
-    --orb-1: rgba(99, 102, 241, 0.24);
-    --orb-2: rgba(217, 198, 165, 0.17);
-    --accent-ring: rgba(165, 180, 252, 0.45);
+    --bg-main: #0A0B10;
+    --bg-mesh: radial-gradient(120% 80% at 8% 0%, rgba(99, 102, 241, 0.18) 0%, transparent 58%),
+               radial-gradient(100% 70% at 96% 100%, rgba(227, 199, 154, 0.12) 0%, transparent 58%),
+               linear-gradient(158deg, #0A0B10 0%, #10121B 54%, #090A0F 100%);
+    --text-main: #F3EFE7;
+    --text-dim: #A49C8E;
+    --surface-grad: linear-gradient(148deg, rgba(34, 37, 52, 0.78) 0%, rgba(21, 23, 33, 0.88) 62%, rgba(14, 15, 23, 0.92) 100%);
+    --surface-subtle-grad: linear-gradient(148deg, rgba(36, 39, 55, 0.6) 0%, rgba(20, 22, 31, 0.78) 100%);
+    --chrome-bg: rgba(10, 11, 17, 0.84);
+    --border-rim: rgba(233, 226, 212, 0.16);
+    --border-rim-hover: rgba(233, 226, 212, 0.34);
+    --card-shadow: 0 22px 52px -18px rgba(0, 0, 0, 0.9), 0 8px 20px -12px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    --card-shadow-hover: 0 30px 68px -16px rgba(0, 0, 0, 0.94), 0 12px 28px -10px rgba(99, 102, 241, 0.22), inset 0 1px 1px rgba(255, 255, 255, 0.26);
+    --btn-primary-bg: linear-gradient(135deg, #F3EDE2 0%, #DCD2C0 100%);
+    --btn-primary-fg: #0A0B10;
+    --btn-primary-glow: 0 12px 26px -10px rgba(233, 226, 212, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    --orb-1: rgba(99, 102, 241, 0.22);
+    --orb-2: rgba(227, 199, 154, 0.16);
+    --accent-ring: rgba(165, 180, 252, 0.42);
+    --accent-solid: #A5B4FC;
   }
 
-  /* Stone Light (Sunlit Gallery Glass) */
+  /* Stone Light */
   [data-theme="light"] {
-    --bg-main: #F2ECE0;
-    --bg-mesh: radial-gradient(110% 75% at 8% 4%, rgba(251, 191, 36, 0.18) 0%, transparent 55%),
-               radial-gradient(90% 75% at 92% 96%, rgba(56, 189, 248, 0.18) 0%, transparent 55%),
-               linear-gradient(155deg, #F7F3EA 0%, #EFE8DA 54%, #EAE2D2 100%);
-    --text-main: #181715;
-    --surface-grad: linear-gradient(145deg, rgba(255, 255, 255, 0.92) 0%, rgba(250, 247, 240, 0.82) 55%, rgba(242, 236, 224, 0.78) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(255, 255, 255, 0.78) 0%, rgba(245, 240, 230, 0.7) 100%);
-    --chrome-bg: rgba(248, 244, 236, 0.86);
-    --border-rim: rgba(30, 28, 25, 0.12);
-    --border-rim-hover: rgba(30, 28, 25, 0.28);
-    --card-shadow: 0 20px 44px -18px rgba(38, 32, 24, 0.16), 0 8px 18px -10px rgba(38, 32, 24, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.95);
-    --card-shadow-hover: 0 28px 60px -16px rgba(38, 32, 24, 0.22), 0 12px 24px -10px rgba(217, 119, 6, 0.14), inset 0 1px 1px rgba(255, 255, 255, 1);
-    --btn-primary-bg: linear-gradient(135deg, #1E1D1A 0%, #34302A 100%);
+    --bg-main: #F2EDE3;
+    --bg-mesh: radial-gradient(110% 75% at 6% 2%, rgba(240, 166, 60, 0.16) 0%, transparent 56%),
+               radial-gradient(90% 75% at 94% 96%, rgba(107, 168, 214, 0.16) 0%, transparent 56%),
+               linear-gradient(156deg, #F7F3EB 0%, #F0EADE 54%, #EBE4D6 100%);
+    --text-main: #1A1815;
+    --text-dim: #6B6254;
+    --surface-grad: linear-gradient(148deg, rgba(255, 255, 255, 0.95) 0%, rgba(252, 249, 243, 0.86) 56%, rgba(244, 238, 228, 0.8) 100%);
+    --surface-subtle-grad: linear-gradient(148deg, rgba(255, 255, 255, 0.82) 0%, rgba(247, 242, 232, 0.74) 100%);
+    --chrome-bg: rgba(249, 245, 237, 0.88);
+    --border-rim: rgba(26, 24, 21, 0.12);
+    --border-rim-hover: rgba(26, 24, 21, 0.28);
+    --card-shadow: 0 18px 40px -18px rgba(38, 32, 24, 0.18), 0 6px 16px -10px rgba(38, 32, 24, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    --card-shadow-hover: 0 26px 56px -16px rgba(38, 32, 24, 0.24), 0 10px 22px -10px rgba(180, 120, 30, 0.14), inset 0 1px 1px rgba(255, 255, 255, 1);
+    --btn-primary-bg: linear-gradient(135deg, #1E1D1A 0%, #3A352D 100%);
     --btn-primary-fg: #FAF6EE;
-    --btn-primary-glow: 0 14px 28px -10px rgba(24, 23, 21, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.2);
-    --orb-1: rgba(245, 158, 11, 0.22);
-    --orb-2: rgba(56, 189, 248, 0.2);
-    --accent-ring: rgba(30, 28, 25, 0.32);
+    --btn-primary-glow: 0 12px 24px -10px rgba(24, 23, 21, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    --orb-1: rgba(240, 166, 60, 0.2);
+    --orb-2: rgba(107, 168, 214, 0.18);
+    --accent-ring: rgba(26, 24, 21, 0.3);
+    --accent-solid: #B4690E;
   }
 
-  /* Deep Obsidian (OLED Midnight + Prism Rim) */
+  /* Deep Obsidian */
   [data-theme="obsidian"] {
-    --bg-main: #020306;
-    --bg-mesh: radial-gradient(110% 70% at 15% 5%, rgba(59, 130, 246, 0.2) 0%, transparent 52%),
-               radial-gradient(95% 65% at 88% 92%, rgba(168, 85, 247, 0.18) 0%, transparent 52%),
-               linear-gradient(160deg, #010204 0%, #070912 60%, #020305 100%);
-    --text-main: #F4F6FA;
-    --surface-grad: linear-gradient(145deg, rgba(20, 25, 42, 0.82) 0%, rgba(10, 12, 20, 0.9) 60%, rgba(6, 7, 12, 0.94) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(22, 27, 44, 0.65) 0%, rgba(11, 13, 22, 0.78) 100%);
-    --chrome-bg: rgba(4, 5, 10, 0.86);
-    --border-rim: rgba(148, 163, 184, 0.22);
-    --border-rim-hover: rgba(147, 197, 253, 0.45);
-    --card-shadow: 0 26px 60px -18px rgba(0, 0, 0, 0.96), inset 0 1px 0 rgba(255, 255, 255, 0.16);
-    --card-shadow-hover: 0 34px 76px -16px rgba(0, 0, 0, 0.98), 0 14px 34px -10px rgba(59, 130, 246, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.3);
+    --bg-main: #04050A;
+    --bg-mesh: radial-gradient(110% 70% at 14% 4%, rgba(76, 141, 249, 0.18) 0%, transparent 54%),
+               radial-gradient(95% 65% at 90% 94%, rgba(166, 124, 240, 0.16) 0%, transparent 54%),
+               linear-gradient(160deg, #03040A 0%, #080A12 62%, #05060B 100%);
+    --text-main: #EAF0F9;
+    --text-dim: #97A3B6;
+    --surface-grad: linear-gradient(148deg, rgba(24, 29, 44, 0.82) 0%, rgba(13, 16, 25, 0.9) 62%, rgba(8, 10, 17, 0.94) 100%);
+    --surface-subtle-grad: linear-gradient(148deg, rgba(26, 31, 47, 0.64) 0%, rgba(14, 17, 26, 0.8) 100%);
+    --chrome-bg: rgba(5, 6, 12, 0.88);
+    --border-rim: rgba(148, 163, 184, 0.2);
+    --border-rim-hover: rgba(147, 197, 253, 0.42);
+    --card-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.96), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    --card-shadow-hover: 0 32px 72px -16px rgba(0, 0, 0, 0.98), 0 12px 30px -10px rgba(76, 141, 249, 0.26), inset 0 1px 1px rgba(255, 255, 255, 0.28);
     --btn-primary-bg: linear-gradient(135deg, #EFF6FF 0%, #CBD5E1 100%);
-    --btn-primary-fg: #030712;
-    --btn-primary-glow: 0 14px 30px -8px rgba(147, 197, 253, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.9);
-    --orb-1: rgba(59, 130, 246, 0.28);
-    --orb-2: rgba(168, 85, 247, 0.24);
-    --accent-ring: rgba(96, 165, 250, 0.5);
+    --btn-primary-fg: #04060C;
+    --btn-primary-glow: 0 12px 26px -10px rgba(147, 197, 253, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    --orb-1: rgba(76, 141, 249, 0.24);
+    --orb-2: rgba(166, 124, 240, 0.2);
+    --accent-ring: rgba(96, 165, 250, 0.46);
+    --accent-solid: #7DB0FF;
   }
 
-  /* Emerald Aurora (Bioluminescent Forest Teal) */
+  /* Emerald Aurora */
   [data-theme="emerald"] {
-    --bg-main: #041713;
-    --bg-mesh: radial-gradient(110% 75% at 12% 8%, rgba(16, 185, 129, 0.26) 0%, transparent 55%),
-               radial-gradient(100% 70% at 88% 92%, rgba(34, 211, 238, 0.2) 0%, transparent 55%),
-               linear-gradient(155deg, #031511 0%, #072A22 52%, #041915 100%);
-    --text-main: #EAF9F2;
-    --surface-grad: linear-gradient(145deg, rgba(16, 62, 50, 0.72) 0%, rgba(8, 36, 29, 0.84) 60%, rgba(5, 25, 20, 0.9) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(18, 66, 54, 0.56) 0%, rgba(9, 39, 32, 0.72) 100%);
-    --chrome-bg: rgba(4, 24, 19, 0.84);
-    --border-rim: rgba(110, 231, 183, 0.22);
-    --border-rim-hover: rgba(167, 243, 208, 0.45);
-    --card-shadow: 0 24px 56px -18px rgba(0, 12, 9, 0.92), inset 0 1px 0 rgba(167, 243, 208, 0.22);
-    --card-shadow-hover: 0 32px 72px -16px rgba(0, 12, 9, 0.96), 0 14px 34px -10px rgba(16, 185, 129, 0.3), inset 0 1px 1px rgba(209, 250, 229, 0.34);
-    --btn-primary-bg: linear-gradient(135deg, #D1FAE5 0%, #6EE7B7 100%);
-    --btn-primary-fg: #022C22;
-    --btn-primary-glow: 0 14px 30px -8px rgba(52, 211, 153, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.85);
-    --orb-1: rgba(16, 185, 129, 0.3);
-    --orb-2: rgba(34, 211, 238, 0.24);
-    --accent-ring: rgba(52, 211, 153, 0.5);
+    --bg-main: #051713;
+    --bg-mesh: radial-gradient(110% 75% at 10% 6%, rgba(47, 191, 154, 0.22) 0%, transparent 56%),
+               radial-gradient(100% 70% at 90% 94%, rgba(56, 207, 224, 0.16) 0%, transparent 56%),
+               linear-gradient(156deg, #041612 0%, #092A22 54%, #051A15 100%);
+    --text-main: #E9F9F2;
+    --text-dim: #91BBAA;
+    --surface-grad: linear-gradient(148deg, rgba(18, 64, 52, 0.78) 0%, rgba(10, 40, 33, 0.88) 62%, rgba(6, 27, 22, 0.92) 100%);
+    --surface-subtle-grad: linear-gradient(148deg, rgba(20, 70, 57, 0.6) 0%, rgba(10, 43, 35, 0.78) 100%);
+    --chrome-bg: rgba(5, 25, 20, 0.86);
+    --border-rim: rgba(110, 231, 183, 0.2);
+    --border-rim-hover: rgba(167, 243, 208, 0.42);
+    --card-shadow: 0 22px 52px -18px rgba(0, 12, 9, 0.9), inset 0 1px 0 rgba(167, 243, 208, 0.2);
+    --card-shadow-hover: 0 30px 68px -16px rgba(0, 12, 9, 0.94), 0 12px 30px -10px rgba(47, 191, 154, 0.28), inset 0 1px 1px rgba(209, 250, 229, 0.3);
+    --btn-primary-bg: linear-gradient(135deg, #DDFBEE 0%, #86E6C4 100%);
+    --btn-primary-fg: #04251C;
+    --btn-primary-glow: 0 12px 26px -10px rgba(52, 211, 153, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    --orb-1: rgba(47, 191, 154, 0.26);
+    --orb-2: rgba(56, 207, 224, 0.2);
+    --accent-ring: rgba(52, 211, 153, 0.46);
+    --accent-solid: #6EE7BF;
   }
 
-  /* Solar Amber (Burnished Bronze & Warm Gold) */
+  /* Solar Amber */
   [data-theme="amber"] {
-    --bg-main: #160E07;
-    --bg-mesh: radial-gradient(110% 75% at 14% 6%, rgba(245, 158, 11, 0.25) 0%, transparent 55%),
-               radial-gradient(95% 70% at 90% 92%, rgba(251, 113, 133, 0.18) 0%, transparent 55%),
-               linear-gradient(155deg, #150D06 0%, #2B190B 52%, #180E07 100%);
-    --text-main: #FFF7EB;
-    --surface-grad: linear-gradient(145deg, rgba(66, 39, 17, 0.74) 0%, rgba(36, 22, 10, 0.86) 60%, rgba(24, 14, 7, 0.92) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(72, 43, 19, 0.58) 0%, rgba(40, 24, 11, 0.74) 100%);
-    --chrome-bg: rgba(24, 15, 8, 0.84);
-    --border-rim: rgba(253, 211, 140, 0.22);
-    --border-rim-hover: rgba(253, 230, 138, 0.45);
-    --card-shadow: 0 24px 56px -18px rgba(10, 5, 1, 0.92), inset 0 1px 0 rgba(253, 230, 138, 0.22);
-    --card-shadow-hover: 0 32px 72px -16px rgba(10, 5, 1, 0.96), 0 14px 34px -10px rgba(245, 158, 11, 0.3), inset 0 1px 1px rgba(254, 243, 199, 0.35);
-    --btn-primary-bg: linear-gradient(135deg, #FEF3C7 0%, #FCD34D 100%);
-    --btn-primary-fg: #271303;
-    --btn-primary-glow: 0 14px 30px -8px rgba(251, 191, 36, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.85);
-    --orb-1: rgba(245, 158, 11, 0.28);
-    --orb-2: rgba(251, 146, 60, 0.22);
-    --accent-ring: rgba(251, 191, 36, 0.5);
+    --bg-main: #140E07;
+    --bg-mesh: radial-gradient(110% 75% at 12% 4%, rgba(240, 169, 60, 0.22) 0%, transparent 56%),
+               radial-gradient(95% 70% at 92% 94%, rgba(232, 119, 107, 0.16) 0%, transparent 56%),
+               linear-gradient(156deg, #140D06 0%, #2A1B0C 54%, #170F08 100%);
+    --text-main: #FFF6E9;
+    --text-dim: #C0A98C;
+    --surface-grad: linear-gradient(148deg, rgba(66, 42, 19, 0.78) 0%, rgba(38, 25, 12, 0.88) 62%, rgba(26, 17, 9, 0.92) 100%);
+    --surface-subtle-grad: linear-gradient(148deg, rgba(72, 46, 21, 0.6) 0%, rgba(42, 27, 13, 0.78) 100%);
+    --chrome-bg: rgba(26, 17, 9, 0.86);
+    --border-rim: rgba(253, 211, 140, 0.2);
+    --border-rim-hover: rgba(253, 230, 138, 0.42);
+    --card-shadow: 0 22px 52px -18px rgba(10, 5, 1, 0.9), inset 0 1px 0 rgba(253, 230, 138, 0.2);
+    --card-shadow-hover: 0 30px 68px -16px rgba(10, 5, 1, 0.94), 0 12px 30px -10px rgba(240, 169, 60, 0.28), inset 0 1px 1px rgba(254, 243, 199, 0.32);
+    --btn-primary-bg: linear-gradient(135deg, #FEF3C7 0%, #F5C34F 100%);
+    --btn-primary-fg: #29160A;
+    --btn-primary-glow: 0 12px 26px -10px rgba(251, 191, 36, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    --orb-1: rgba(240, 169, 60, 0.24);
+    --orb-2: rgba(232, 119, 107, 0.2);
+    --accent-ring: rgba(251, 191, 36, 0.46);
+    --accent-solid: #F6C453;
   }
 
   /* =========================================================
-     2. FLASHCARD AURA PRESETS (Matches 3D Flashcards Deck)
+     2. FLASHCARD AURA PRESETS
+     Auras tint the chosen core theme with a soft glow and a
+     card wash. They never replace the theme canvas, so every
+     theme + aura pair stays readable.
      ========================================================= */
 
-  /* Sapphire Study (Maths Cobalt & Indigo) - Dark Base */
+  html[data-aura="sapphire"] {
+    --aura-glow: radial-gradient(78% 58% at 10% -4%, rgba(56, 189, 248, 0.18), transparent 62%),
+                 radial-gradient(72% 62% at 96% 100%, rgba(99, 102, 241, 0.2), transparent 64%);
+    --aura-card-tint: linear-gradient(152deg, rgba(56, 189, 248, 0.09) 0%, rgba(99, 102, 241, 0.05) 100%);
+    --orb-1: rgba(56, 189, 248, 0.26);
+    --orb-2: rgba(99, 102, 241, 0.24);
+    --accent-ring: rgba(147, 197, 253, 0.46);
+    --accent-solid: #67C8FA;
+  }
   html.dark[data-aura="sapphire"] {
-    --bg-main: #0B1638;
-    --bg-mesh: radial-gradient(110% 75% at 10% 6%, rgba(56, 189, 248, 0.28) 0%, transparent 55%),
-               radial-gradient(100% 75% at 92% 94%, rgba(99, 102, 241, 0.28) 0%, transparent 55%),
-               linear-gradient(145deg, #0B1638 0%, #162B6B 52%, #0D1A42 100%);
-    --surface-grad: linear-gradient(145deg, rgba(37, 99, 235, 0.42) 0%, rgba(30, 58, 138, 0.68) 55%, rgba(15, 34, 92, 0.84) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(37, 99, 235, 0.28) 0%, rgba(23, 45, 110, 0.58) 100%);
-    --chrome-bg: rgba(11, 21, 54, 0.82);
-    --border-rim: rgba(147, 197, 253, 0.32);
-    --border-rim-hover: rgba(186, 230, 253, 0.56);
-    --card-shadow-hover: 0 34px 74px -16px rgba(2, 6, 23, 0.92), 0 14px 36px -10px rgba(56, 189, 248, 0.34), inset 0 1px 1px rgba(255, 255, 255, 0.38);
-    --btn-primary-bg: linear-gradient(135deg, #EFF6FF 0%, #BFDBFE 100%);
-    --btn-primary-fg: #0B1942;
-    --orb-1: rgba(56, 189, 248, 0.32);
-    --orb-2: rgba(129, 140, 248, 0.3);
+    --border-rim: rgba(147, 197, 253, 0.24);
+    --border-rim-hover: rgba(186, 230, 253, 0.5);
   }
   html:not(.dark)[data-aura="sapphire"] {
-    --bg-main: #EAF1FF;
-    --bg-mesh: radial-gradient(110% 75% at 8% 5%, rgba(56, 189, 248, 0.26) 0%, transparent 55%),
-               radial-gradient(95% 75% at 92% 95%, rgba(99, 102, 241, 0.22) 0%, transparent 55%),
-               linear-gradient(150deg, #F3F7FF 0%, #E7F0FF 55%, #DFEBFF 100%);
-    --surface-grad: linear-gradient(145deg, rgba(255, 255, 255, 0.92) 0%, rgba(232, 242, 255, 0.84) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(255, 255, 255, 0.78) 0%, rgba(226, 238, 255, 0.72) 100%);
-    --chrome-bg: rgba(242, 247, 255, 0.86);
-    --border-rim: rgba(37, 99, 235, 0.2);
-    --border-rim-hover: rgba(37, 99, 235, 0.42);
-    --btn-primary-bg: linear-gradient(135deg, #1D4ED8 0%, #1E3A8A 100%);
-    --btn-primary-fg: #FFFFFF;
-    --orb-1: rgba(59, 130, 246, 0.24);
-    --orb-2: rgba(99, 102, 241, 0.2);
+    --border-rim: rgba(37, 99, 235, 0.16);
+    --border-rim-hover: rgba(37, 99, 235, 0.38);
   }
 
-  /* Teal Horizon (Science Teal & Cyan) */
+  html[data-aura="teal"] {
+    --aura-glow: radial-gradient(78% 58% at 10% -4%, rgba(45, 212, 191, 0.18), transparent 62%),
+                 radial-gradient(72% 62% at 96% 100%, rgba(34, 211, 238, 0.18), transparent 64%);
+    --aura-card-tint: linear-gradient(152deg, rgba(20, 184, 166, 0.09) 0%, rgba(34, 211, 238, 0.05) 100%);
+    --orb-1: rgba(45, 212, 191, 0.26);
+    --orb-2: rgba(34, 211, 238, 0.22);
+    --accent-ring: rgba(153, 246, 228, 0.46);
+    --accent-solid: #5FE3CB;
+  }
   html.dark[data-aura="teal"] {
-    --bg-main: #06252A;
-    --bg-mesh: radial-gradient(110% 75% at 10% 6%, rgba(45, 212, 191, 0.28) 0%, transparent 55%),
-               radial-gradient(100% 75% at 92% 94%, rgba(34, 211, 238, 0.25) 0%, transparent 55%),
-               linear-gradient(145deg, #06252A 0%, #0A3E45 52%, #052026 100%);
-    --surface-grad: linear-gradient(145deg, rgba(13, 148, 136, 0.42) 0%, rgba(15, 118, 110, 0.66) 55%, rgba(8, 51, 68, 0.84) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(13, 148, 136, 0.28) 0%, rgba(12, 74, 86, 0.6) 100%);
-    --chrome-bg: rgba(6, 33, 38, 0.82);
-    --border-rim: rgba(153, 246, 228, 0.3);
-    --border-rim-hover: rgba(165, 243, 252, 0.56);
-    --card-shadow-hover: 0 34px 74px -16px rgba(2, 18, 22, 0.92), 0 14px 36px -10px rgba(45, 212, 191, 0.34), inset 0 1px 1px rgba(255, 255, 255, 0.38);
-    --btn-primary-bg: linear-gradient(135deg, #ECFEFF 0%, #99F6E4 100%);
-    --btn-primary-fg: #042F2E;
-    --orb-1: rgba(45, 212, 191, 0.32);
-    --orb-2: rgba(34, 211, 238, 0.26);
+    --border-rim: rgba(153, 246, 228, 0.24);
+    --border-rim-hover: rgba(165, 243, 252, 0.5);
   }
   html:not(.dark)[data-aura="teal"] {
-    --bg-main: #E7F7F5;
-    --bg-mesh: radial-gradient(110% 75% at 8% 5%, rgba(20, 184, 166, 0.24) 0%, transparent 55%),
-               radial-gradient(95% 75% at 92% 95%, rgba(6, 182, 212, 0.2) 0%, transparent 55%),
-               linear-gradient(150deg, #F0FDFB 0%, #E3F7F4 55%, #D8F3EF 100%);
-    --surface-grad: linear-gradient(145deg, rgba(255, 255, 255, 0.92) 0%, rgba(226, 250, 246, 0.84) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(255, 255, 255, 0.78) 0%, rgba(220, 247, 242, 0.72) 100%);
-    --chrome-bg: rgba(240, 252, 250, 0.86);
-    --border-rim: rgba(13, 148, 136, 0.2);
-    --border-rim-hover: rgba(13, 148, 136, 0.42);
-    --btn-primary-bg: linear-gradient(135deg, #0F766E 0%, #115E59 100%);
-    --btn-primary-fg: #FFFFFF;
-    --orb-1: rgba(20, 184, 166, 0.24);
-    --orb-2: rgba(6, 182, 212, 0.2);
+    --border-rim: rgba(13, 148, 136, 0.16);
+    --border-rim-hover: rgba(13, 148, 136, 0.38);
   }
 
-  /* Amber Scholar (SST Burnt Gold & Warm Honey) */
+  html[data-aura="amber"] {
+    --aura-glow: radial-gradient(78% 58% at 10% -4%, rgba(251, 191, 36, 0.18), transparent 62%),
+                 radial-gradient(72% 62% at 96% 100%, rgba(249, 115, 22, 0.18), transparent 64%);
+    --aura-card-tint: linear-gradient(152deg, rgba(224, 154, 43, 0.1) 0%, rgba(249, 115, 22, 0.05) 100%);
+    --orb-1: rgba(251, 191, 36, 0.24);
+    --orb-2: rgba(249, 115, 22, 0.2);
+    --accent-ring: rgba(253, 230, 138, 0.46);
+    --accent-solid: #F3C05A;
+  }
   html.dark[data-aura="amber"] {
-    --bg-main: #2A1506;
-    --bg-mesh: radial-gradient(110% 75% at 10% 6%, rgba(251, 191, 36, 0.3) 0%, transparent 55%),
-               radial-gradient(100% 75% at 92% 94%, rgba(249, 115, 22, 0.25) 0%, transparent 55%),
-               linear-gradient(145deg, #2B1506 0%, #48240A 52%, #241105 100%);
-    --surface-grad: linear-gradient(145deg, rgba(217, 119, 6, 0.42) 0%, rgba(146, 64, 14, 0.68) 55%, rgba(69, 26, 3, 0.86) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(180, 83, 9, 0.32) 0%, rgba(92, 40, 8, 0.62) 100%);
-    --chrome-bg: rgba(38, 19, 6, 0.84);
-    --border-rim: rgba(253, 230, 138, 0.3);
-    --border-rim-hover: rgba(254, 240, 138, 0.56);
-    --card-shadow-hover: 0 34px 74px -16px rgba(18, 8, 2, 0.94), 0 14px 36px -10px rgba(245, 158, 11, 0.34), inset 0 1px 1px rgba(255, 255, 255, 0.38);
-    --btn-primary-bg: linear-gradient(135deg, #FFFBEB 0%, #FDE68A 100%);
-    --btn-primary-fg: #3B1803;
-    --orb-1: rgba(251, 191, 36, 0.32);
-    --orb-2: rgba(249, 115, 22, 0.26);
+    --border-rim: rgba(253, 230, 138, 0.24);
+    --border-rim-hover: rgba(254, 240, 138, 0.5);
   }
   html:not(.dark)[data-aura="amber"] {
-    --bg-main: #FDF3E2;
-    --bg-mesh: radial-gradient(110% 75% at 8% 5%, rgba(245, 158, 11, 0.26) 0%, transparent 55%),
-               radial-gradient(95% 75% at 92% 95%, rgba(251, 146, 60, 0.22) 0%, transparent 55%),
-               linear-gradient(150deg, #FFF9EE 0%, #FCEFD9 55%, #F8E5C5 100%);
-    --surface-grad: linear-gradient(145deg, rgba(255, 255, 255, 0.94) 0%, rgba(254, 243, 220, 0.86) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(255, 255, 255, 0.8) 0%, rgba(253, 238, 210, 0.72) 100%);
-    --chrome-bg: rgba(255, 249, 237, 0.88);
-    --border-rim: rgba(180, 83, 9, 0.2);
-    --border-rim-hover: rgba(180, 83, 9, 0.42);
-    --btn-primary-bg: linear-gradient(135deg, #B45309 0%, #78350F 100%);
-    --btn-primary-fg: #FFFFFF;
-    --orb-1: rgba(245, 158, 11, 0.26);
-    --orb-2: rgba(249, 115, 22, 0.2);
+    --border-rim: rgba(180, 83, 9, 0.16);
+    --border-rim-hover: rgba(180, 83, 9, 0.38);
   }
 
-  /* Violet Muse (English Royal Violet & Fuchsia) */
+  html[data-aura="violet"] {
+    --aura-glow: radial-gradient(78% 58% at 10% -4%, rgba(232, 121, 249, 0.16), transparent 62%),
+                 radial-gradient(72% 62% at 96% 100%, rgba(139, 92, 246, 0.22), transparent 64%);
+    --aura-card-tint: linear-gradient(152deg, rgba(139, 92, 246, 0.1) 0%, rgba(232, 121, 249, 0.05) 100%);
+    --orb-1: rgba(232, 121, 249, 0.22);
+    --orb-2: rgba(139, 92, 246, 0.26);
+    --accent-ring: rgba(221, 214, 254, 0.46);
+    --accent-solid: #C4A6FB;
+  }
   html.dark[data-aura="violet"] {
-    --bg-main: #1F0D3D;
-    --bg-mesh: radial-gradient(110% 75% at 10% 6%, rgba(232, 121, 249, 0.26) 0%, transparent 55%),
-               radial-gradient(100% 75% at 92% 94%, rgba(139, 92, 246, 0.3) 0%, transparent 55%),
-               linear-gradient(145deg, #1E0D3B 0%, #38186A 52%, #190B31 100%);
-    --surface-grad: linear-gradient(145deg, rgba(124, 58, 237, 0.44) 0%, rgba(91, 33, 182, 0.68) 55%, rgba(59, 7, 100, 0.86) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(109, 40, 217, 0.32) 0%, rgba(67, 19, 130, 0.62) 100%);
-    --chrome-bg: rgba(28, 11, 56, 0.82);
-    --border-rim: rgba(221, 214, 254, 0.3);
-    --border-rim-hover: rgba(245, 208, 254, 0.56);
-    --card-shadow-hover: 0 34px 74px -16px rgba(15, 4, 32, 0.94), 0 14px 36px -10px rgba(167, 139, 250, 0.34), inset 0 1px 1px rgba(255, 255, 255, 0.38);
-    --btn-primary-bg: linear-gradient(135deg, #FAF5FF 0%, #E9D5FF 100%);
-    --btn-primary-fg: #2E1065;
-    --orb-1: rgba(232, 121, 249, 0.28);
-    --orb-2: rgba(139, 92, 246, 0.3);
+    --border-rim: rgba(221, 214, 254, 0.24);
+    --border-rim-hover: rgba(245, 208, 254, 0.5);
   }
   html:not(.dark)[data-aura="violet"] {
-    --bg-main: #F3ECFF;
-    --bg-mesh: radial-gradient(110% 75% at 8% 5%, rgba(192, 132, 252, 0.26) 0%, transparent 55%),
-               radial-gradient(95% 75% at 92% 95%, rgba(167, 139, 250, 0.22) 0%, transparent 55%),
-               linear-gradient(150deg, #FAF6FF 0%, #EFE5FF 55%, #E6D7FF 100%);
-    --surface-grad: linear-gradient(145deg, rgba(255, 255, 255, 0.93) 0%, rgba(242, 232, 255, 0.85) 100%);
-    --surface-subtle-grad: linear-gradient(145deg, rgba(255, 255, 255, 0.78) 0%, rgba(237, 226, 255, 0.72) 100%);
-    --chrome-bg: rgba(249, 244, 255, 0.86);
-    --border-rim: rgba(109, 40, 217, 0.2);
-    --border-rim-hover: rgba(109, 40, 217, 0.42);
-    --btn-primary-bg: linear-gradient(135deg, #6D28D9 0%, #4C1D95 100%);
-    --btn-primary-fg: #FFFFFF;
-    --orb-1: rgba(168, 85, 247, 0.24);
-    --orb-2: rgba(139, 92, 246, 0.22);
+    --border-rim: rgba(109, 40, 217, 0.16);
+    --border-rim-hover: rgba(109, 40, 217, 0.38);
   }
 
   body {
-    background-color: var(--bg-main, #070910);
-    background-image: var(--bg-mesh);
+    background-color: var(--bg-main, #0A0B10);
+    background-image: var(--aura-glow, none), var(--bg-mesh);
     background-attachment: fixed;
-    color: var(--text-main, #F2EEE7);
+    color: var(--text-main, #F3EFE7);
     transition: background-color 420ms ease, color 280ms ease;
   }
 
@@ -338,8 +299,8 @@
   .glass-surface {
     position: relative;
     border-radius: 1.25rem;
-    border: 1px solid var(--border-rim, rgba(226, 218, 203, 0.16));
-    background-image: var(--surface-grad);
+    border: 1px solid var(--border-rim, rgba(233, 226, 212, 0.16));
+    background-image: var(--aura-card-tint, none), var(--surface-grad);
     backdrop-filter: blur(24px) saturate(130%);
     -webkit-backdrop-filter: blur(24px) saturate(130%);
     box-shadow: var(--card-shadow);
@@ -359,7 +320,7 @@
   html:not([data-fx="minimal"]) button.glass-surface:hover,
   html:not([data-fx="minimal"]) a.glass-surface:hover,
   html:not([data-fx="minimal"]) .luminous-card:hover {
-    border-color: var(--border-rim-hover, rgba(226, 218, 203, 0.36));
+    border-color: var(--border-rim-hover, rgba(233, 226, 212, 0.34));
     box-shadow: var(--card-shadow-hover, var(--card-shadow));
     transform: perspective(1200px) translate3d(0, -3px, 8px) rotateX(1.2deg);
   }
@@ -377,8 +338,8 @@
 
   .glass-surface-subtle {
     border-radius: 0.9rem;
-    border: 1px solid var(--border-rim, rgba(226, 218, 203, 0.14));
-    background-image: var(--surface-subtle-grad);
+    border: 1px solid var(--border-rim, rgba(233, 226, 212, 0.14));
+    background-image: var(--aura-card-tint, none), var(--surface-subtle-grad);
     backdrop-filter: blur(18px) saturate(120%);
     -webkit-backdrop-filter: blur(18px) saturate(120%);
     box-shadow: 0 12px 28px -14px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.14);
@@ -393,20 +354,19 @@
   }
 
   .glass-chrome {
-    border-color: var(--border-rim, rgba(226, 218, 203, 0.14));
-    background-color: var(--chrome-bg, rgba(10, 12, 20, 0.82));
+    border-color: var(--border-rim, rgba(233, 226, 212, 0.14));
+    background-color: var(--chrome-bg, rgba(10, 11, 17, 0.84));
     backdrop-filter: blur(24px) saturate(140%);
     -webkit-backdrop-filter: blur(24px) saturate(140%);
     box-shadow: 0 16px 42px -18px rgba(0, 0, 0, 0.35);
     transition: background-color 350ms ease, border-color 300ms ease;
   }
 
-  /* 3D Elevated Tactile Hero Card (Timer, Progress Disc, Active Goal) */
   .surface-3d-elevated {
     position: relative;
     border-radius: 1.5rem;
     border: 1px solid var(--border-rim-hover, rgba(255, 255, 255, 0.24));
-    background-image: var(--surface-grad);
+    background-image: var(--aura-card-tint, none), var(--surface-grad);
     backdrop-filter: blur(26px) saturate(140%);
     -webkit-backdrop-filter: blur(26px) saturate(140%);
     box-shadow: var(--card-shadow-hover, var(--card-shadow));
@@ -435,7 +395,7 @@
   .stone-btn-ghost {
     @apply inline-flex items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-xs font-medium transition-all duration-150 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40;
     border: 1px solid var(--border-rim);
-    background-image: var(--surface-subtle-grad);
+    background-image: var(--aura-card-tint, none), var(--surface-subtle-grad);
     color: var(--text-main);
     box-shadow: 0 8px 20px -12px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.14);
   }
@@ -447,12 +407,12 @@
 
   /* Ambient Orbs */
   .ambient-orb-1 {
-    background-color: var(--orb-1, rgba(99, 102, 241, 0.24));
+    background-color: var(--orb-1, rgba(99, 102, 241, 0.22));
     transition: background-color 650ms ease;
   }
 
   .ambient-orb-2 {
-    background-color: var(--orb-2, rgba(217, 198, 165, 0.18));
+    background-color: var(--orb-2, rgba(227, 199, 154, 0.16));
     transition: background-color 650ms ease;
   }
 
@@ -464,7 +424,7 @@
     animation: orbFloatReverse 22s ease-in-out infinite;
   }
 
-  /* Luminous Subject Accent Tints (Matches Morning Flashcard Subject Deck) */
+  /* Subject Accent Tints (matches the morning flashcard deck) */
   .subject-aura-maths {
     background-image: linear-gradient(145deg, rgba(37, 99, 235, 0.14) 0%, rgba(30, 58, 138, 0.08) 100%), var(--surface-grad);
   }

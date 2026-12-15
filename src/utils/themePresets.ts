@@ -39,110 +39,118 @@ export interface SoundPackMeta {
   subtitle: string;
 }
 
+/**
+ * Balanced core palettes. Each set keeps canvas / card / ink close in hue so
+ * text stays readable and the glass layers do not fight each other.
+ */
 export const CORE_THEMES: ThemeMeta[] = [
   {
     id: 'dark',
     name: 'Obsidian Dark',
-    subtitle: 'Midnight slate & champagne glass',
+    subtitle: 'Ink slate, indigo glow, warm ivory ink',
     isLight: false,
     swatches: {
-      canvas: '#080A10',
-      card: '#161B26',
+      canvas: '#0A0B10',
+      card: '#151721',
       orb1: '#6366F1',
-      orb2: '#C7B8A1',
-      accent: '#E2DACB',
+      orb2: '#E3C79A',
+      accent: '#F1EADF',
     },
   },
   {
     id: 'light',
     name: 'Stone Light',
-    subtitle: 'Sunlit gallery glass & warm ink',
+    subtitle: 'Warm paper, honey and sky accents',
     isLight: true,
     swatches: {
-      canvas: '#F3EFE6',
+      canvas: '#F2EDE3',
       card: '#FFFFFF',
-      orb1: '#F59E0B',
-      orb2: '#38BDF8',
-      accent: '#1E293B',
+      orb1: '#F0A63C',
+      orb2: '#6BA8D6',
+      accent: '#23211D',
     },
   },
   {
     id: 'obsidian',
     name: 'Deep Obsidian',
-    subtitle: 'OLED pitch black & prism rim',
+    subtitle: 'OLED black with cobalt and ice rim',
     isLight: false,
     swatches: {
-      canvas: '#020306',
-      card: '#0D111A',
-      orb1: '#3B82F6',
-      orb2: '#A855F7',
-      accent: '#E2E8F0',
+      canvas: '#04050A',
+      card: '#0E1119',
+      orb1: '#4C8DF9',
+      orb2: '#A67CF0',
+      accent: '#E6EDF8',
     },
   },
   {
     id: 'emerald',
     name: 'Emerald Aurora',
-    subtitle: 'Deep forest teal & mint glow',
+    subtitle: 'Deep forest, jade light, soft mint ink',
     isLight: false,
     swatches: {
-      canvas: '#041713',
-      card: '#0B2B23',
-      orb1: '#10B981',
-      orb2: '#22D3EE',
-      accent: '#A7F3D0',
+      canvas: '#051713',
+      card: '#0D2B24',
+      orb1: '#2FBF9A',
+      orb2: '#38CFE0',
+      accent: '#DFF7EE',
     },
   },
   {
     id: 'amber',
     name: 'Solar Amber',
-    subtitle: 'Burnished bronze & sunset glow',
+    subtitle: 'Burnt umber, brass glow, warm cream',
     isLight: false,
     swatches: {
-      canvas: '#150D06',
-      card: '#27170B',
-      orb1: '#F59E0B',
-      orb2: '#FB7185',
-      accent: '#FDE68A',
+      canvas: '#140E07',
+      card: '#25180D',
+      orb1: '#F0A93C',
+      orb2: '#E8776B',
+      accent: '#FFF1D6',
     },
   },
 ];
 
+/**
+ * Flashcard aura presets. They tint the current core theme instead of
+ * replacing it, so any theme + aura combination stays readable.
+ */
 export const AURA_PRESETS: AuraPresetMeta[] = [
   {
     id: 'none',
-    name: 'Base Theme',
-    subtitle: 'Pure selected theme palette',
-    swatches: ['#64748B', '#94A3B8', '#CBD5E1'],
+    name: 'No Aura',
+    subtitle: 'Core theme only',
+    swatches: ['#8A8F98', '#A8AEB8', '#C9CED6'],
   },
   {
     id: 'sapphire',
     name: 'Sapphire Study',
-    subtitle: 'Maths deck cobalt & sky orbs',
-    swatches: ['#1D4ED8', '#2563EB', '#38BDF8'],
+    subtitle: 'Maths cobalt and sky',
+    swatches: ['#1D4ED8', '#3B82F6', '#56CCF2'],
   },
   {
     id: 'teal',
     name: 'Teal Horizon',
-    subtitle: 'Science deck teal & cyan glow',
-    swatches: ['#0D9488', '#0891B2', '#2DD4BF'],
+    subtitle: 'Science jade and cyan',
+    swatches: ['#0F766E', '#14B8A6', '#5EEAD4'],
   },
   {
     id: 'amber',
     name: 'Amber Scholar',
-    subtitle: 'SST deck warm gold & bronze',
-    swatches: ['#D97706', '#B45309', '#FBBF24'],
+    subtitle: 'SST brass and honey',
+    swatches: ['#B45309', '#E09A2B', '#FBD38D'],
   },
   {
     id: 'violet',
     name: 'Violet Muse',
-    subtitle: 'English deck royal violet & plum',
-    swatches: ['#7C3AED', '#6D28D9', '#E879F9'],
+    subtitle: 'English plum and orchid',
+    swatches: ['#6D28D9', '#8B5CF6', '#E19BF6'],
   },
   {
     id: 'subject',
     name: 'Subject Aura',
-    subtitle: 'Shifts dynamically per active subject',
-    swatches: ['#2563EB', '#0D9488', '#7C3AED'],
+    subtitle: 'Follows the active subject',
+    swatches: ['#3B82F6', '#14B8A6', '#8B5CF6'],
   },
 ];
 
@@ -150,17 +158,17 @@ export const EFFECT_LEVELS: EffectLevelMeta[] = [
   {
     id: 'luminous',
     name: 'Luminous 3D',
-    subtitle: '3D tilt, ambient orbs & sheen',
+    subtitle: 'Tilt, flowing orbs and sheen',
   },
   {
     id: 'balanced',
     name: 'Soft Glass',
-    subtitle: 'Gentle depth & subtle orbs',
+    subtitle: 'Gentle depth and still orbs',
   },
   {
     id: 'minimal',
     name: 'Calm',
-    subtitle: 'Static surfaces, zero tilt',
+    subtitle: 'Flat surfaces, no motion',
   },
 ];
 
@@ -168,27 +176,27 @@ export const SOUND_PACKS: SoundPackMeta[] = [
   {
     id: 'auto',
     name: 'Match Theme',
-    subtitle: 'Adapts automatically to theme & aura',
+    subtitle: 'Adapts to theme and aura',
   },
   {
     id: 'crystal',
     name: 'Crystal Glass',
-    subtitle: 'Pure harmonic bells & silky flips',
+    subtitle: 'Pure harmonic bells',
   },
   {
     id: 'warm',
     name: 'Warm Rhodes',
-    subtitle: 'Mellow fifths & analog resonance',
+    subtitle: 'Mellow analog fifths',
   },
   {
     id: 'organic',
     name: 'Bamboo & Wood',
-    subtitle: 'Soft pentatonic marimba plucks',
+    subtitle: 'Soft pentatonic plucks',
   },
   {
     id: 'crisp',
     name: 'Tactile Minimal',
-    subtitle: 'Clean studio clicks & brisk chimes',
+    subtitle: 'Clean clicks and chimes',
   },
 ];
 
@@ -218,5 +226,5 @@ export function getThemeLabel(theme: ThemeId): string {
 }
 
 export function getAuraLabel(preset: AuraPresetId): string {
-  return AURA_PRESETS.find((a) => a.id === preset)?.name ?? 'Base Theme';
+  return AURA_PRESETS.find((a) => a.id === preset)?.name ?? 'No Aura';
 }

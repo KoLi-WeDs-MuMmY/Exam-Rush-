@@ -49,69 +49,69 @@ interface SubjectCardPalette {
 const SUBJECT_PALETTES: Record<SubjectId, SubjectCardPalette> = {
   maths: {
     backdropGradient:
-      'from-[#0E1E4A]/92 via-[#172A63]/90 to-[#112352]/94',
-    orbPrimary: 'bg-sky-400/28',
-    orbSecondary: 'bg-indigo-400/28',
-    frontGradient: 'from-[#1D4ED8] via-[#2563EB] to-[#1E3A8A]',
-    backGradient: 'from-[#1E3A8A] via-[#1D4ED8] to-[#0F2A6B]',
-    stackBg: 'bg-[#1E40AF]',
-    badgeBg: 'bg-white/18 text-white border-white/25',
-    borderTint: 'border-sky-200/35',
+      'from-[#0A1128] via-[#12224C] to-[#0B1530]',
+    orbPrimary: 'bg-sky-400/18',
+    orbSecondary: 'bg-indigo-400/18',
+    frontGradient: 'from-[#2F5AD6] via-[#2447B8] to-[#172C74]',
+    backGradient: 'from-[#1B347E] via-[#2447B8] to-[#101F55]',
+    stackBg: 'bg-[#1B347E]',
+    badgeBg: 'bg-white/14 text-white border-white/22',
+    borderTint: 'border-sky-200/28',
   },
   science: {
     backdropGradient:
-      'from-[#072B30]/92 via-[#0A3E45]/90 to-[#06262C]/94',
-    orbPrimary: 'bg-teal-400/30',
-    orbSecondary: 'bg-cyan-400/25',
-    frontGradient: 'from-[#0D9488] via-[#0F766E] to-[#115E59]',
-    backGradient: 'from-[#115E59] via-[#0E7490] to-[#083344]',
-    stackBg: 'bg-[#0F766E]',
-    badgeBg: 'bg-white/18 text-white border-white/25',
-    borderTint: 'border-teal-200/35',
+      'from-[#04191C] via-[#082B30] to-[#051B1E]',
+    orbPrimary: 'bg-teal-400/18',
+    orbSecondary: 'bg-cyan-400/16',
+    frontGradient: 'from-[#12897D] via-[#0F6F66] to-[#0A4A45]',
+    backGradient: 'from-[#0A4A45] via-[#0F6F66] to-[#06302D]',
+    stackBg: 'bg-[#0A4A45]',
+    badgeBg: 'bg-white/14 text-white border-white/22',
+    borderTint: 'border-teal-200/28',
   },
   sst: {
     backdropGradient:
-      'from-[#3B1E08]/92 via-[#4E2A0B]/90 to-[#2D1606]/94',
-    orbPrimary: 'bg-amber-400/30',
-    orbSecondary: 'bg-orange-400/25',
-    frontGradient: 'from-[#D97706] via-[#B45309] to-[#78350F]',
-    backGradient: 'from-[#92400E] via-[#B45309] to-[#451A03]',
-    stackBg: 'bg-[#B45309]',
-    badgeBg: 'bg-white/18 text-white border-white/25',
-    borderTint: 'border-amber-200/35',
+      'from-[#20120A] via-[#2F1C0D] to-[#190E07]',
+    orbPrimary: 'bg-amber-400/18',
+    orbSecondary: 'bg-orange-400/16',
+    frontGradient: 'from-[#B87814] via-[#94570D] to-[#6B3C07]',
+    backGradient: 'from-[#6B3C07] via-[#94570D] to-[#472505]',
+    stackBg: 'bg-[#6B3C07]',
+    badgeBg: 'bg-white/14 text-white border-white/22',
+    borderTint: 'border-amber-200/28',
   },
   english: {
     backdropGradient:
-      'from-[#28124B]/92 via-[#3B1B6E]/90 to-[#1E0E3B]/94',
-    orbPrimary: 'bg-fuchsia-400/28',
-    orbSecondary: 'bg-violet-400/28',
-    frontGradient: 'from-[#7C3AED] via-[#6D28D9] to-[#4C1D95]',
-    backGradient: 'from-[#5B21B6] via-[#6D28D9] to-[#3B0764]',
-    stackBg: 'bg-[#6D28D9]',
-    badgeBg: 'bg-white/18 text-white border-white/25',
-    borderTint: 'border-violet-200/35',
+      'from-[#190D2E] via-[#261343] to-[#130A24]',
+    orbPrimary: 'bg-fuchsia-400/16',
+    orbSecondary: 'bg-violet-400/18',
+    frontGradient: 'from-[#6D3BC9] via-[#572BA5] to-[#3A1A70]',
+    backGradient: 'from-[#3A1A70] via-[#572BA5] to-[#25104A]',
+    stackBg: 'bg-[#3A1A70]',
+    badgeBg: 'bg-white/14 text-white border-white/22',
+    borderTint: 'border-violet-200/28',
   },
   kannada: {
     backdropGradient:
-      'from-[#0C2E1B]/92 via-[#124227]/90 to-[#092415]/94',
-    orbPrimary: 'bg-emerald-400/28',
-    orbSecondary: 'bg-lime-300/22',
-    frontGradient: 'from-[#059669] via-[#047857] to-[#064E3B]',
-    backGradient: 'from-[#065F46] via-[#047857] to-[#022C22]',
-    stackBg: 'bg-[#047857]',
-    badgeBg: 'bg-white/18 text-white border-white/25',
-    borderTint: 'border-emerald-200/35',
+      'from-[#08190F] via-[#0C2618] to-[#06130B]',
+    orbPrimary: 'bg-emerald-400/16',
+    orbSecondary: 'bg-lime-300/14',
+    frontGradient: 'from-[#128261] via-[#0C6449] to-[#073F2E]',
+    backGradient: 'from-[#073F2E] via-[#0C6449] to-[#04281D]',
+    stackBg: 'bg-[#073F2E]',
+    badgeBg: 'bg-white/14 text-white border-white/22',
+    borderTint: 'border-emerald-200/28',
   },
   computer: {
     backdropGradient:
-      'from-[#112432]/92 via-[#183446]/90 to-[#0C1C26]/94',
-    orbPrimary: 'bg-cyan-400/25',
-    orbSecondary: 'bg-emerald-400/20',
-    frontGradient: 'from-[#0284C7] via-[#0369A1] to-[#0C4A6E]',
-    backGradient: 'from-[#0369A1] via-[#075985] to-[#082F49]',
-    stackBg: 'bg-[#0369A1]',
-    badgeBg: 'bg-white/18 text-white border-white/25',
-    borderTint: 'border-cyan-200/35',
+      'from-[#071620] via-[#0B2230] to-[#05121A]',
+    orbPrimary: 'bg-cyan-400/16',
+    orbSecondary: 'bg-emerald-400/14',
+    frontGradient: 'from-[#137AA6] via-[#0F5F84] to-[#0A425D]',
+    backGradient: 'from-[#0A425D] via-[#0F5F84] to-[#062A3B]',
+    stackBg: 'bg-[#0A425D]',
+    badgeBg: 'bg-white/14 text-white border-white/22',
+    borderTint: 'border-cyan-200/28',
   },
 };
 
@@ -317,7 +317,7 @@ export const MorningFlashcardsGateModal: React.FC<MorningFlashcardsGateModalProp
       role="dialog"
       aria-modal="true"
       aria-labelledby="morning-flashcards-title"
-      className={`fixed inset-0 z-[95] flex flex-col justify-between overflow-y-auto bg-gradient-to-br ${palette.backdropGradient} px-4 py-5 text-white backdrop-blur-2xl transition-colors duration-700 sm:px-6 sm:py-7`}
+      className={`fixed inset-0 z-[95] flex flex-col justify-between overflow-y-auto bg-gradient-to-br ${palette.backdropGradient} px-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-[max(1.25rem,env(safe-area-inset-top))] text-white backdrop-blur-2xl transition-colors duration-700 sm:px-6 sm:py-7`}
     >
       {/* Dynamic Luminous Ambient Glow Orbs */}
       <div

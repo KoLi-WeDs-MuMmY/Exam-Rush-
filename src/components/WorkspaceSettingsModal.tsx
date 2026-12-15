@@ -138,59 +138,87 @@ export const WorkspaceSettingsModal: React.FC<WorkspaceSettingsModalProps> = ({
         </div>
 
         {/* Visual Themes Studio (5 Core Themes) */}
-        <div className="glass-surface-subtle p-3.5 space-y-2.5">
-          <div className="flex items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#181715] dark:text-[#F5F1EA]">
-              <Palette className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Workspace Theme</span>
-            </span>
-            <span className="font-mono text-[11px] text-[#6B6254] dark:text-[#BFB4A0]">
+        <div className="space-y-2.5">
+          <div className="flex items-end justify-between gap-2 px-0.5">
+            <div className="min-w-0">
+              <p className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--text-main)]">
+                <Palette className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Workspace Theme</span>
+              </p>
+              <p className="mt-0.5 text-[11px] text-[var(--text-dim)]">
+                Sets the canvas, cards and ink colour.
+              </p>
+            </div>
+            <span className="shrink-0 rounded-full border border-[var(--border-rim)] px-2.5 py-1 font-mono text-[10px] font-semibold text-[var(--text-dim)]">
               {CORE_THEMES.find((t) => t.id === state.theme)?.name ?? 'Obsidian Dark'}
             </span>
           </div>
 
-          <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+          <div className="grid grid-cols-2 gap-2">
             {CORE_THEMES.map((t) => {
               const active = state.theme === t.id;
               return (
                 <button
                   key={t.id}
                   type="button"
+                  aria-pressed={active}
                   onClick={() => setTheme(t.id)}
-                  className={`flex min-h-[48px] items-center justify-between gap-2.5 rounded-xl border px-3 py-2 text-left transition-all cursor-pointer ${
+                  className={`group relative overflow-hidden rounded-2xl border text-left transition-all duration-200 cursor-pointer active:scale-[0.985] ${
                     active
-                      ? 'border-[#181715] bg-[#181715]/8 dark:border-[#E2DACB]/55 dark:bg-white/10 shadow-sm'
-                      : 'border-[#1E1C19]/10 hover:border-[#1E1C19]/25 dark:border-white/10 dark:hover:border-white/25'
+                      ? 'border-[var(--border-rim-hover)] shadow-[0_0_0_2px_var(--accent-ring)]'
+                      : 'border-[var(--border-rim)] hover:border-[var(--border-rim-hover)]'
                   }`}
                 >
-                  <div className="flex min-w-0 items-center gap-2.5">
+                  <span
+                    aria-hidden="true"
+                    className="relative block h-[62px] w-full overflow-hidden border-b border-black/10"
+                    style={{
+                      background: `radial-gradient(120% 120% at 12% 0%, ${t.swatches.orb1}55 0%, transparent 58%), radial-gradient(110% 110% at 92% 100%, ${t.swatches.orb2}44 0%, transparent 60%), linear-gradient(150deg, ${t.swatches.canvas} 0%, ${t.swatches.card} 100%)`,
+                    }}
+                  >
                     <span
-                      aria-hidden="true"
-                      className="relative flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-white/25 shadow-inner"
-                      style={{
-                        background: `radial-gradient(circle at 20% 20%, ${t.swatches.orb1}, transparent 65%), radial-gradient(circle at 80% 80%, ${t.swatches.orb2}, transparent 65%), ${t.swatches.canvas}`,
-                      }}
+                      className="absolute inset-x-2.5 top-3 h-[26px] rounded-md border border-white/20"
+                      style={{ backgroundColor: `${t.swatches.card}D9` }}
                     >
                       <span
-                        className="h-2.5 w-2.5 rounded-full border border-white/40"
-                        style={{ backgroundColor: t.swatches.accent }}
+                        className="absolute left-1.5 top-1.5 h-1.5 w-8 rounded-full"
+                        style={{ backgroundColor: `${t.swatches.accent}CC` }}
+                      />
+                      <span
+                        className="absolute left-1.5 top-[13px] h-1 w-12 rounded-full opacity-60"
+                        style={{ backgroundColor: `${t.swatches.accent}99` }}
                       />
                     </span>
-                    <div className="min-w-0">
-                      <p className="truncate text-xs font-semibold text-[#181715] dark:text-[#F5F1EA]">
-                        {t.name}
-                      </p>
-                      <p className="truncate text-[10px] text-[#6B6254] dark:text-[#9D9384]">
-                        {t.subtitle}
-                      </p>
-                    </div>
-                  </div>
-                  {active && (
-                    <Check
-                      className="h-3.5 w-3.5 shrink-0 text-[#181715] dark:text-[#F5F1EA]"
-                      aria-hidden="true"
+                    <span
+                      className="absolute bottom-2.5 right-2.5 h-4 w-4 rounded-full border border-white/50 shadow-sm"
+                      style={{ backgroundColor: t.swatches.orb1 }}
                     />
-                  )}
+                    <span
+                      className="absolute bottom-3.5 right-6 h-2.5 w-2.5 rounded-full border border-white/40"
+                      style={{ backgroundColor: t.swatches.orb2 }}
+                    />
+                  </span>
+
+                  <span className="flex items-start justify-between gap-1.5 px-2.5 py-2">
+                    <span className="min-w-0">
+                      <span
+                        className="block truncate text-[11.5px] font-semibold text-[var(--text-main)]"
+                      >
+                        {t.name}
+                      </span>
+                      <span className="mt-0.5 block text-[10px] leading-snug text-[var(--text-dim)]">
+                        {t.isLight ? 'Light' : 'Dark'} · {t.subtitle}
+                      </span>
+                    </span>
+                    {active && (
+                      <span
+                        aria-hidden="true"
+                        className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[var(--accent-solid)] text-black"
+                      >
+                        <Check className="h-3 w-3" strokeWidth={3} />
+                      </span>
+                    )}
+                  </span>
                 </button>
               );
             })}
@@ -198,50 +226,66 @@ export const WorkspaceSettingsModal: React.FC<WorkspaceSettingsModalProps> = ({
         </div>
 
         {/* Flashcard Aura Presets */}
-        <div className="glass-surface-subtle p-3.5 space-y-2.5">
-          <div className="flex items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#181715] dark:text-[#F5F1EA]">
-              <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Flashcard Aura Preset</span>
-            </span>
-            <span className="font-mono text-[11px] text-[#6B6254] dark:text-[#BFB4A0]">
-              {AURA_PRESETS.find((a) => a.id === auraPreset)?.name ?? 'Base Theme'}
+        <div className="space-y-2.5">
+          <div className="flex items-end justify-between gap-2 px-0.5">
+            <div className="min-w-0">
+              <p className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--text-main)]">
+                <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Flashcard Aura</span>
+              </p>
+              <p className="mt-0.5 text-[11px] text-[var(--text-dim)]">
+                Tints the theme. Your theme stays underneath.
+              </p>
+            </div>
+            <span className="shrink-0 rounded-full border border-[var(--border-rim)] px-2.5 py-1 font-mono text-[10px] font-semibold text-[var(--text-dim)]">
+              {AURA_PRESETS.find((a) => a.id === auraPreset)?.name ?? 'No Aura'}
             </span>
           </div>
 
-          <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-3">
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
             {AURA_PRESETS.map((preset) => {
               const active = auraPreset === preset.id;
+              const isNone = preset.id === 'none';
               return (
                 <button
                   key={preset.id}
                   type="button"
+                  aria-pressed={active}
                   onClick={() => setAuraPreset(preset.id)}
                   title={preset.subtitle}
-                  className={`flex min-h-[46px] flex-col justify-between rounded-xl border px-2.5 py-2 text-left transition-all cursor-pointer ${
+                  className={`overflow-hidden rounded-2xl border text-left transition-all duration-200 cursor-pointer active:scale-[0.985] ${
                     active
-                      ? 'border-[#181715] bg-[#181715]/8 dark:border-[#E2DACB]/55 dark:bg-white/12 shadow-sm'
-                      : 'border-[#1E1C19]/10 hover:border-[#1E1C19]/25 dark:border-white/10 dark:hover:border-white/25'
+                      ? 'border-[var(--border-rim-hover)] shadow-[0_0_0_2px_var(--accent-ring)]'
+                      : 'border-[var(--border-rim)] hover:border-[var(--border-rim-hover)]'
                   }`}
                 >
-                  <div className="flex w-full items-center justify-between gap-1.5">
-                    <span
-                      aria-hidden="true"
-                      className="h-2.5 w-8 rounded-full border border-white/25"
-                      style={{
-                        background: `linear-gradient(90deg, ${preset.swatches[0]}, ${preset.swatches[1]}, ${preset.swatches[2]})`,
-                      }}
-                    />
+                  <span
+                    aria-hidden="true"
+                    className="block h-8 w-full border-b border-black/10"
+                    style={{
+                      background: isNone
+                        ? 'repeating-linear-gradient(135deg, rgba(148, 163, 184, 0.28) 0 5px, rgba(148, 163, 184, 0.08) 5px 12px)'
+                        : `radial-gradient(90% 140% at 12% 0%, ${preset.swatches[0]}D9 0%, transparent 62%), radial-gradient(90% 140% at 90% 100%, ${preset.swatches[2]}CC 0%, transparent 64%), linear-gradient(95deg, ${preset.swatches[0]}, ${preset.swatches[1]}, ${preset.swatches[2]})`,
+                    }}
+                  />
+                  <span className="flex items-start justify-between gap-1 px-2.5 py-2">
+                    <span className="min-w-0">
+                      <span className="block truncate text-[11.5px] font-semibold text-[var(--text-main)]">
+                        {preset.name}
+                      </span>
+                      <span className="mt-0.5 block truncate text-[10px] text-[var(--text-dim)]">
+                        {preset.subtitle}
+                      </span>
+                    </span>
                     {active && (
-                      <Check
-                        className="h-3 w-3 shrink-0 text-[#181715] dark:text-[#F5F1EA]"
+                      <span
                         aria-hidden="true"
-                      />
+                        className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[var(--accent-solid)] text-black"
+                      >
+                        <Check className="h-3 w-3" strokeWidth={3} />
+                      </span>
                     )}
-                  </div>
-                  <p className="mt-1 truncate text-[11px] font-semibold text-[#181715] dark:text-[#F5F1EA]">
-                    {preset.name}
-                  </p>
+                  </span>
                 </button>
               );
             })}

@@ -160,10 +160,10 @@ export const TopNav: React.FC<TopNavProps> = ({
         </div>
       </header>
 
-      {/* 6.67" Phone Bottom Thumb Navigation (compact frosted glass <= 58px) */}
+      {/* 6.67" Phone Bottom Thumb Navigation (compact frosted glass <= 60px) */}
       <nav
         aria-label="Mobile navigation"
-        className="glass-chrome fixed inset-x-0 bottom-0 z-30 flex md:hidden h-[58px] items-center justify-around border-t px-1.5 pb-[env(safe-area-inset-bottom)]"
+        className="glass-chrome fixed inset-x-0 bottom-0 z-30 flex h-[60px] items-stretch justify-around gap-0.5 border-t px-1.5 pb-[env(safe-area-inset-bottom)] md:hidden"
       >
         {NAV_ITEMS.map((item) => {
           const Icon = item.icon;
@@ -172,14 +172,26 @@ export const TopNav: React.FC<TopNavProps> = ({
             <button
               key={item.id}
               type="button"
+              aria-current={isActive ? 'page' : undefined}
               onClick={() => handleNavClick(item.id)}
-              className={`flex min-h-[44px] flex-1 flex-col items-center justify-center gap-0.5 rounded-xl px-1 text-[10px] font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+              className={`relative flex min-h-[46px] flex-1 flex-col items-center justify-center gap-1 rounded-2xl px-1 text-[10px] font-semibold transition-all duration-200 whitespace-nowrap shrink-0 cursor-pointer active:scale-[0.94] ${
                 isActive
-                  ? 'bg-[#181715]/8 text-[#181715] dark:bg-[#DCD3C4]/12 dark:text-[#F5F1EA]'
-                  : 'text-[#6B6254] dark:text-[#9D9384]'
+                  ? 'bg-[var(--text-main)]/10 text-[var(--text-main)] shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]'
+                  : 'text-[var(--text-dim)]'
               }`}
             >
-              <Icon className="h-4 w-4" aria-hidden="true" />
+              {isActive && (
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-x-3 top-0 h-[2.5px] rounded-full bg-[var(--accent-solid)]"
+                />
+              )}
+              <Icon
+                className={`transition-transform duration-200 ${
+                  isActive ? 'h-[18px] w-[18px] scale-105' : 'h-4 w-4'
+                }`}
+                aria-hidden="true"
+              />
               <span className="truncate">{item.mobileLabel}</span>
             </button>
           );

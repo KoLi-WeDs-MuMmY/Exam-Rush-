@@ -5,6 +5,7 @@
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AlertCircle, Flame, RotateCcw, X } from 'lucide-react';
+import { useHardwareBack } from './hooks/useHardwareBack';
 import { AiMentorDrawer } from './components/AiMentorDrawer';
 import { BackupModal } from './components/BackupModal';
 import { ChapterGuideModal } from './components/ChapterGuideModal';
@@ -95,7 +96,10 @@ const CommandWorkspace: React.FC = () => {
     () => !isMorningRevisionDoneForDate(realTodayDate)
   );
   const [morningReplayOpen, setMorningReplayOpen] = useState<boolean>(false);
+  const [exitHintVisible, setExitHintVisible] = useState(false);
   const runningDailyRef = useRef(false);
+  const lastBackPressRef = useRef(0);
+  const exitHintTimerRef = useRef<number | null>(null);
 
   // Re-lock automatically if realTodayDate rolls past midnight while app is open
   useEffect(() => {
@@ -532,6 +536,98 @@ const CommandWorkspace: React.FC = () => {
     return () => window.clearTimeout(t);
   }, [timer.isRunning, realTodayDate]);
 
+  // Mobile back button: close the top layer first, then walk back to Today.
+  // At the home screen the first press only warns, so the app never closes
+  // on a single accidental swipe.
+  const handleHardwareBack = useCallback((): boolean => {
+    if (activeExamSession) {
+      return true;
+    }
+    if (morningReplayOpen) {
+      setMorningReplayOpen(false);
+      return true;
+    }
+    if (morningGateOpen) {
+      return true;
+    }
+    if (backupOpen) {
+      setBackupOpen(false);
+      return true;
+    }
+    if (settingsOpen) {
+      setSettingsOpen(false);
+      return true;
+    }
+    if (searchOpen) {
+      setSearchOpen(false);
+      return true;
+    }
+    if (mentorOpen) {
+      setMentorOpen(false);
+      return true;
+    }
+    if (pdfPreviewChapterId) {
+      setPdfPreviewChapterId(null);
+      return true;
+    }
+    if (modalChapterId) {
+      setModalChapterId(null);
+      return true;
+    }
+    if (practiceChapterId) {
+      setPracticeChapterId(null);
+      return true;
+    }
+    if (aiChapterId) {
+      setAiChapterId(null);
+      return true;
+    }
+    if (activeTab !== 'today') {
+      setActiveTab('today');
+      setHomeSubView('hub');
+      return true;
+    }
+    if (homeSubView !== 'hub') {
+      setHomeSubView('hub');
+      return true;
+    }
+
+    const now = Date.now();
+    if (now - lastBackPressRef.current < 2200) {
+      if (exitHintTimerRef.current) window.clearTimeout(exitHintTimerRef.current);
+      setExitHintVisible(false);
+      return false;
+    }
+    lastBackPressRef.current = now;
+    soundEngine.play('tap');
+    setExitHintVisible(true);
+    if (exitHintTimerRef.current) window.clearTimeout(exitHintTimerRef.current);
+    exitHintTimerRef.current = window.setTimeout(() => setExitHintVisible(false), 2200);
+    return true;
+  }, [
+    activeExamSession,
+    morningReplayOpen,
+    morningGateOpen,
+    backupOpen,
+    settingsOpen,
+    searchOpen,
+    mentorOpen,
+    pdfPreviewChapterId,
+    modalChapterId,
+    practiceChapterId,
+    aiChapterId,
+    activeTab,
+    homeSubView,
+  ]);
+
+  useHardwareBack(handleHardwareBack);
+
+  useEffect(() => {
+    return () => {
+      if (exitHintTimerRef.current) window.clearTimeout(exitHintTimerRef.current);
+    };
+  }, []);
+
   const handleSelectTab = (tab: NavTab) => {
     setActiveTab(tab);
     if (tab === 'today') {
@@ -771,6 +867,18 @@ const CommandWorkspace: React.FC = () => {
           }}
           onCloseReplay={() => setMorningReplayOpen(false)}
         />
+
+        {exitHintVisible && (
+          <div
+            role="status"
+            className="pointer-events-none fixed inset-x-0 bottom-[74px] z-[60] flex justify-center px-4 md:bottom-8"
+          >
+            <div className="glass-surface flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold text-[var(--text-main)] shadow-lg">
+              <RotateCcw className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span>Press back again to close</span>
+            </div>
+          </div>
+        )}
 
         <OfflineIndicator />
       </div>
