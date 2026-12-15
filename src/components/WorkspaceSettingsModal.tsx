@@ -124,7 +124,7 @@ export const WorkspaceSettingsModal: React.FC<WorkspaceSettingsModalProps> = ({
               Workspace Controls &amp; Theme Studio
             </h2>
             <p className="text-[11px] text-[#6B6254] dark:text-[#9D9384]">
-              3D themes, Flashcard Aura presets, soundscapes &amp; sync
+4 themes, flashcard auras, soundscapes &amp; sync
             </p>
           </div>
           <button
@@ -137,7 +137,7 @@ export const WorkspaceSettingsModal: React.FC<WorkspaceSettingsModalProps> = ({
           </button>
         </div>
 
-        {/* Visual Themes Studio (5 Core Themes) */}
+        {/* Workspace Theme Studio (4 Core Themes) */}
         <div className="space-y-2.5">
           <div className="flex items-end justify-between gap-2 px-0.5">
             <div className="min-w-0">
@@ -150,7 +150,7 @@ export const WorkspaceSettingsModal: React.FC<WorkspaceSettingsModalProps> = ({
               </p>
             </div>
             <span className="shrink-0 rounded-full border border-[var(--border-rim)] px-2.5 py-1 font-mono text-[10px] font-semibold text-[var(--text-dim)]">
-              {CORE_THEMES.find((t) => t.id === state.theme)?.name ?? 'Obsidian Dark'}
+              {CORE_THEMES.find((t) => t.id === state.theme)?.name ?? 'Grok Bot'}
             </span>
           </div>
 
@@ -225,20 +225,20 @@ export const WorkspaceSettingsModal: React.FC<WorkspaceSettingsModalProps> = ({
           </div>
         </div>
 
-        {/* Flashcard Aura Presets */}
+        {/* Flashcard Theme Presets (cards only) */}
         <div className="space-y-2.5">
           <div className="flex items-end justify-between gap-2 px-0.5">
             <div className="min-w-0">
               <p className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--text-main)]">
                 <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>Flashcard Aura</span>
+                <span>Flashcard Theme</span>
               </p>
               <p className="mt-0.5 text-[11px] text-[var(--text-dim)]">
-                Tints the theme. Your theme stays underneath.
+                Changes the flashcard colours only. The workspace window keeps its theme.
               </p>
             </div>
             <span className="shrink-0 rounded-full border border-[var(--border-rim)] px-2.5 py-1 font-mono text-[10px] font-semibold text-[var(--text-dim)]">
-              {AURA_PRESETS.find((a) => a.id === auraPreset)?.name ?? 'No Aura'}
+              {AURA_PRESETS.find((a) => a.id === auraPreset)?.name ?? 'Card Clean'}
             </span>
           </div>
 

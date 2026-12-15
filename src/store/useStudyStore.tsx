@@ -67,7 +67,11 @@ import {
   ROADMAP_START_DATE,
 } from '../utils/scheduleGenerator';
 import { soundEngine } from '../utils/soundEngine';
-import { resolveEffectiveAura } from '../utils/themePresets';
+import {
+  isLightTheme,
+  normalizeThemeId,
+  resolveEffectiveAura,
+} from '../utils/themePresets';
 
 const STORAGE_KEY = 'cbse10_command_center_v1';
 const PENDING_SYNC_KEY = 'cbse10_pending_sync_v1';
@@ -81,23 +85,19 @@ const AURA_STORAGE_KEY = 'cbse10_aura_preset_v1';
 const EFFECT_STORAGE_KEY = 'cbse10_effect_level_v1';
 const MENTOR_GOALS_STORAGE_KEY = 'cbse10_mentor_goals_v1';
 
-const VALID_THEMES: ThemeId[] = ['dark', 'light', 'obsidian', 'emerald', 'amber'];
+const VALID_THEMES: ThemeId[] = ['grok', 'claude', 'gemini', 'liquid'];
 const VALID_AURAS: AuraPresetId[] = ['none', 'sapphire', 'teal', 'amber', 'violet', 'subject'];
 const VALID_EFFECTS: EffectLevel[] = ['luminous', 'balanced', 'minimal'];
 
 function loadSavedTheme(fallback?: unknown): ThemeId {
   try {
     const stored = localStorage.getItem(THEME_STORAGE_KEY);
-    if (stored && VALID_THEMES.includes(stored as ThemeId)) {
-      return stored as ThemeId;
-    }
+    const normalized = normalizeThemeId(stored);
+    if (normalized) return normalized;
   } catch {
     // Ignore storage read issues
   }
-  if (typeof fallback === 'string' && VALID_THEMES.includes(fallback as ThemeId)) {
-    return fallback as ThemeId;
-  }
-  return 'dark';
+  return normalizeThemeId(fallback) ?? 'grok';
 }
 
 function loadSavedAuraPreset(): AuraPresetId {
@@ -243,7 +243,7 @@ function buildInitialChapterProgress(): Record<string, ChapterProgress> {
 export function createInitialState(): AppState {
   return {
     version: 1,
-    theme: 'dark',
+    theme: 'grok',
     activeDate: getInitialActiveDate(),
     chapterProgress: buildInitialChapterProgress(),
     schedule: generateInitialSchedule(),
@@ -701,18 +701,15 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({
     }
   }, [state]);
 
-  // Apply theme class, data-theme, data-aura, data-fx, and tune soundEngine
+  // Apply theme class, data-theme and data-fx. Flashcard auras are applied by
+  // the flashcard components only, so they never repaint the workspace.
   useEffect(() => {
     const root = document.documentElement;
     const resolvedAura = resolveEffectiveAura(auraPreset, activeAuraSubject);
     root.setAttribute('data-theme', state.theme);
     root.setAttribute('data-fx', effectLevel);
-    if (resolvedAura === 'none') {
-      root.removeAttribute('data-aura');
-    } else {
-      root.setAttribute('data-aura', resolvedAura);
-    }
-    if (state.theme === 'light') {
+    root.removeAttribute('data-aura');
+    if (isLightTheme(state.theme)) {
       root.classList.remove('dark');
     } else {
       root.classList.add('dark');
@@ -858,21 +855,20 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({
             hasUnsyncedLocal = false;
           }
 
-          const mergedRaw = hydrateAppStateFromCloud(
+          const rawMerged = hydrateAppStateFromCloud(
             stateRef.current,
             cloud.studyState,
             cloud.mistakes,
             cloud.mockTests,
             hasUnsyncedLocal
           );
+          const mergedRaw: AppState = {
+            ...rawMerged,
+            theme: normalizeThemeId(rawMerged.theme) ?? rawMerged.theme,
+          };
 
           const liveToday = getInitialActiveDate();
-          const localTheme = stateRef.current.theme;
-          const preservedTheme: AppState['theme'] =
-            mergedRaw.theme === 'dark' &&
-            (localTheme === 'obsidian' || localTheme === 'emerald' || localTheme === 'amber')
-              ? localTheme
-              : mergedRaw.theme;
+          const preservedTheme: AppState['theme'] = mergedRaw.theme;
 
           const merged: AppState = {
             ...mergedRaw,
@@ -1011,7 +1007,7 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({
   const toggleTheme = () => {
     markOfflineChange();
     setState((prev) => {
-      const themes: ThemeId[] = ['dark', 'light', 'obsidian', 'emerald', 'amber'];
+      const themes: ThemeId[] = ['grok', 'claude', 'gemini', 'liquid'];
       const nextTheme = themes[(themes.indexOf(prev.theme) + 1) % themes.length];
       const resolvedAura = resolveEffectiveAura(auraPreset, activeAuraSubject);
       soundEngine.setThemeContext(nextTheme, resolvedAura);

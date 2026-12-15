@@ -67,7 +67,7 @@ class TactileSoundEngine {
   private keyBurstTimestamps: number[] = [];
   private muted: boolean;
   private soundPack: SoundPackId;
-  private activeTheme: ThemeId = 'dark';
+  private activeTheme: ThemeId = 'grok';
   private activeAura: AuraPresetId = 'none';
 
   constructor() {
@@ -170,103 +170,48 @@ class TactileSoundEngine {
       };
     }
 
-    // Auto profile tuned smoothly to active Flashcard Aura or Core Theme
-    if (this.activeAura === 'sapphire') {
-      return {
-        rootFactor: 1.09,
-        wavePrimary: 'sine',
-        waveHarmonic: 'sine',
-        harmonicRatio: 2.0,
-        harmonicMix: 0.32,
-        decayScale: 1.12,
-        filterHz: 3600,
-      };
-    }
-    if (this.activeAura === 'teal') {
-      return {
-        rootFactor: 1.03,
-        wavePrimary: 'sine',
-        waveHarmonic: 'triangle',
-        harmonicRatio: 1.5,
-        harmonicMix: 0.28,
-        decayScale: 1.16,
-        filterHz: 2700,
-      };
-    }
-    if (this.activeAura === 'amber') {
-      return {
-        rootFactor: 0.9,
-        wavePrimary: 'triangle',
-        waveHarmonic: 'sine',
-        harmonicRatio: 1.5,
-        harmonicMix: 0.3,
-        decayScale: 1.2,
-        filterHz: 1950,
-      };
-    }
-    if (this.activeAura === 'violet') {
-      return {
-        rootFactor: 1.18,
-        wavePrimary: 'sine',
-        waveHarmonic: 'sine',
-        harmonicRatio: 2.0,
-        harmonicMix: 0.35,
-        decayScale: 1.22,
-        filterHz: 3500,
-      };
-    }
-
+    // Auto profile: a bright, consonant voice per workspace theme
     switch (this.activeTheme) {
-      case 'light':
+      case 'claude':
         return {
-          rootFactor: 1.14,
+          rootFactor: 1.06,
+          wavePrimary: 'triangle',
+          waveHarmonic: 'sine',
+          harmonicRatio: 2.0,
+          harmonicMix: 0.26,
+          decayScale: 0.96,
+          filterHz: 4200,
+        };
+      case 'gemini':
+        return {
+          rootFactor: 1.12,
           wavePrimary: 'sine',
           waveHarmonic: 'triangle',
           harmonicRatio: 2.0,
-          harmonicMix: 0.2,
-          decayScale: 0.8,
-          filterHz: 3200,
+          harmonicMix: 0.24,
+          decayScale: 0.9,
+          filterHz: 4600,
         };
-      case 'obsidian':
+      case 'liquid':
         return {
-          rootFactor: 0.94,
+          rootFactor: 1.04,
           wavePrimary: 'sine',
           waveHarmonic: 'sine',
           harmonicRatio: 2.5,
-          harmonicMix: 0.28,
-          decayScale: 1.18,
-          filterHz: 3300,
+          harmonicMix: 0.34,
+          decayScale: 1.24,
+          filterHz: 4400,
         };
-      case 'emerald':
-        return {
-          rootFactor: 1.06,
-          wavePrimary: 'sine',
-          waveHarmonic: 'triangle',
-          harmonicRatio: 1.5,
-          harmonicMix: 0.26,
-          decayScale: 1.14,
-          filterHz: 2250,
-        };
-      case 'amber':
-        return {
-          rootFactor: 0.89,
-          wavePrimary: 'triangle',
-          waveHarmonic: 'sine',
-          harmonicRatio: 1.5,
-          harmonicMix: 0.3,
-          decayScale: 1.2,
-          filterHz: 1850,
-        };
-      case 'dark':
+      case 'grok':
       default:
         return {
           rootFactor: 1.0,
           wavePrimary: 'sine',
-          waveHarmonic: 'sine',
+          waveHarmonic: 'triangle',
           harmonicRatio: 2.0,
-          harmonicMix: 0.26,
-          decayScale: 1.05,
-          filterHz: 2900,
+          harmonicMix: 0.28,
+          decayScale: 0.95,
+          filterHz: 4000,
         };
     }
   }
@@ -366,21 +311,22 @@ class TactileSoundEngine {
     const d = (sec: number) => Math.max(0.025, sec * profile.decayScale);
 
     if (kind === 'tap') {
+      // Bright, rounded click that reads as a soft wooden tick
       this.scheduleTone(
         ctx,
         {
           type: profile.wavePrimary,
-          freqStart: f(440),
-          freqEnd: f(250),
-          gainPeak: 0.068,
+          freqStart: f(784),
+          freqEnd: f(660),
+          gainPeak: 0.055,
           startOffset: 0,
-          durationSec: Math.min(0.065, d(0.048)),
+          durationSec: Math.min(0.07, d(0.05)),
           t0,
           filterHz: profile.filterHz,
         },
         profile
       );
-      this.activeUntilPerfMs = nowPerf + 55;
+      this.activeUntilPerfMs = nowPerf + 60;
       return;
     }
 
@@ -625,22 +571,36 @@ class TactileSoundEngine {
     }
 
     if (kind === 'error') {
+      // Gentle two-note notice. No dark descending tone.
       this.scheduleTone(
         ctx,
         {
-          type: 'triangle',
-          freqStart: f(210),
-          freqEnd: f(138),
-          gainPeak: 0.068,
+          type: profile.wavePrimary,
+          freqStart: f(523.25),
+          freqEnd: f(523.25),
+          gainPeak: 0.05,
           startOffset: 0,
-          durationSec: 0.13,
+          durationSec: d(0.1),
           t0,
-          filterHz: Math.min(1800, profile.filterHz),
+          filterHz: profile.filterHz,
         },
-        profile,
-        false
+        profile
       );
-      this.activeUntilPerfMs = nowPerf + 140;
+      this.scheduleTone(
+        ctx,
+        {
+          type: profile.wavePrimary,
+          freqStart: f(440),
+          freqEnd: f(415.3),
+          gainPeak: 0.046,
+          startOffset: 0.11,
+          durationSec: d(0.18),
+          t0,
+          filterHz: profile.filterHz,
+        },
+        profile
+      );
+      this.activeUntilPerfMs = nowPerf + 320;
     }
   }
 

@@ -27,6 +27,7 @@ import {
 } from '../utils/morningFlashcards';
 import { formatReadableDate } from '../utils/scheduleGenerator';
 import { soundEngine } from '../utils/soundEngine';
+import { getFlashAuraClass } from '../utils/themePresets';
 
 interface MorningFlashcardsGateModalProps {
   isOpen: boolean;
@@ -121,7 +122,14 @@ export const MorningFlashcardsGateModal: React.FC<MorningFlashcardsGateModalProp
   onCompleted,
   onCloseReplay,
 }) => {
-  const { state, realTodayDate, wrongQuestions } = useStudyStore();
+  const {
+    state,
+    realTodayDate,
+    wrongQuestions,
+    auraPreset,
+    activeAuraSubject,
+  } = useStudyStore();
+  const auraClass = getFlashAuraClass(auraPreset, activeAuraSubject);
 
   const [loading, setLoading] = useState(true);
   const [deckTitle, setDeckTitle] = useState('Previous Days AI Active Recall');
@@ -483,8 +491,10 @@ export const MorningFlashcardsGateModal: React.FC<MorningFlashcardsGateModalProp
                   >
                     {/* FRONT FACE (Question / Active Recall Prompt) */}
                     <div
-                      className={`flashcard-face col-start-1 row-start-1 flex flex-col justify-between rounded-3xl border ${palette.borderTint} bg-gradient-to-br ${palette.frontGradient} p-6 text-white shadow-[0_28px_70px_-16px_rgba(0,0,0,0.65),inset_0_1px_1px_rgba(255,255,255,0.4)] sm:p-8`}
+                      className={`${auraClass} flashcard-face col-start-1 row-start-1 flex flex-col justify-between rounded-3xl border border-[var(--flash-rim,rgba(255,255,255,0.3))] bg-gradient-to-br ${palette.frontGradient} p-6 text-white shadow-[0_30px_74px_-18px_rgba(0,0,0,0.68),inset_0_1px_1px_rgba(255,255,255,0.4)] sm:p-8`}
                     >
+                      <span aria-hidden="true" className="flashcard-aura-wash" />
+                      <span aria-hidden="true" className="flashcard-aura-sheen" />
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <span
                           className={`inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-1 text-[11px] font-semibold ${palette.badgeBg}`}
@@ -494,14 +504,14 @@ export const MorningFlashcardsGateModal: React.FC<MorningFlashcardsGateModalProp
                             {subjName} · {activeCard.sourceLabel}
                           </span>
                         </span>
-                        <span className="font-mono text-[11px] font-medium text-white/80 tabular-nums">
+                        <span className="font-mono text-[11px] font-medium text-white/80 tabular-nums flashcard-aura-accent">
                           {queue.length} left
                           {activeSrs ? ` · Int ${activeSrs.intervalDays}d` : ''}
                         </span>
                       </div>
 
                       <div className="my-auto py-4">
-                        <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-white/75">
+                        <p className="flashcard-aura-accent font-mono text-[11px] font-semibold uppercase tracking-wider">
                           {activeCard.chapterName}
                         </p>
                         <h2 className="font-display mt-2 text-lg font-bold leading-snug text-white sm:text-2xl text-balance">
@@ -520,8 +530,10 @@ export const MorningFlashcardsGateModal: React.FC<MorningFlashcardsGateModalProp
 
                     {/* BACK FACE (Board Model Answer + Examiner Trap) */}
                     <div
-                      className={`flashcard-face flashcard-face-back col-start-1 row-start-1 flex flex-col justify-between rounded-3xl border ${palette.borderTint} bg-gradient-to-br ${palette.backGradient} p-6 text-white shadow-[0_28px_70px_-16px_rgba(0,0,0,0.65),inset_0_1px_1px_rgba(255,255,255,0.4)] sm:p-8`}
+                      className={`${auraClass} flashcard-face flashcard-face-back col-start-1 row-start-1 flex flex-col justify-between rounded-3xl border border-[var(--flash-rim,rgba(255,255,255,0.3))] bg-gradient-to-br ${palette.backGradient} p-6 text-white shadow-[0_30px_74px_-18px_rgba(0,0,0,0.68),inset_0_1px_1px_rgba(255,255,255,0.4)] sm:p-8`}
                     >
+                      <span aria-hidden="true" className="flashcard-aura-wash" />
+                      <span aria-hidden="true" className="flashcard-aura-sheen" />
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <span
                           className={`inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-1 text-[11px] font-semibold ${palette.badgeBg}`}

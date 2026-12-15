@@ -41,7 +41,11 @@ function getAiClient(): GoogleGenAI | null {
   });
 }
 
-const HIGH_QUOTA_MODEL_POOL = ['gemini-4-hydrogen', 'gemini-3.5-flash-lite'] as const;
+const HIGH_QUOTA_MODEL_POOL = [
+  'gemini-4-hydrogen',
+  'gemini-3.5-flash-lite',
+  'gemini-flash-latest',
+] as const;
 const MODEL_COOLDOWN_MS = 25_000;
 const MODEL_ATTEMPT_TIMEOUT_MS = 42_000;
 
@@ -62,6 +66,7 @@ const modelTelemetry = new Map<string, ModelTelemetryEntry>();
 
 function resolveModel(choice?: string): string {
   if (choice === 'gemini-3.5-flash-lite') return 'gemini-3.5-flash-lite';
+  if (choice === 'gemini-flash-latest') return 'gemini-flash-latest';
   return 'gemini-4-hydrogen';
 }
 
@@ -2517,6 +2522,30 @@ async function startServer() {
       ? await fetchYouTubeVideoContext(videoId)
       : { title: '', authorName: '', topics: [], descriptionSnippet: '' };
 
+    // Timeline handed over by the notes stage. Quizzes always follow the notes.
+    const rawTimeline = Array.isArray(req.body?.timeline) ? req.body.timeline : [];
+    const timelinePoints: Array<{ seconds: number; topic: string }> = rawTimeline
+      .slice(0, 10)
+      .map((raw: unknown) => {
+        const label = clampInput(raw, 140);
+        if (!label) return null;
+        const match = label.match(/^(\d{1,2}:\d{2}(?::\d{2})?)\s*(.*)$/);
+        const seconds = match ? parseTimestampToSeconds(match[1]) : 0;
+        const topic = (match ? match[2] : label).trim();
+        return topic ? { seconds, topic } : null;
+      })
+      .filter(
+        (p: { seconds: number; topic: string } | null): p is { seconds: number; topic: string } =>
+          p !== null
+      )
+      .sort((a: { seconds: number }, b: { seconds: number }) => a.seconds - b.seconds);
+
+    const notesTimelineLines = timelinePoints
+      .map((p: { seconds: number; topic: string }) => `- ${p.seconds}s: ${p.topic}`)
+      .join('\n');
+
+    const notesDigest = clampInput(req.body?.notesDigest, 2400);
+
     const meaningfulTopics = ytContext.topics.filter((t) => t.seconds >= 20);
     const hasYouTubeTopics = meaningfulTopics.length >= 2;
 
@@ -2532,13 +2561,21 @@ async function startServer() {
       ytContext.title ? `YouTube Video Title: "${ytContext.title}"` : '',
       ytContext.authorName ? `Channel: ${ytContext.authorName}` : '',
       durationSeconds > 0 ? `Video Duration: ${durationSeconds} seconds` : '',
+      notesTimelineLines
+        ? `Lecture Timeline From The Student's Notes (authoritative):\n${notesTimelineLines}\nPlace every checkpoint on one of these timestamps.`
+        : '',
+      notesDigest ? `Chapter notes already generated for this lecture:\n${notesDigest}` : '',
       topicHintLines
         ? `Extracted YouTube Topic Timestamps:\n${topicHintLines}\nAlign checkpoints to real topic transitions from these timestamps.`
-        : `No YouTube chapter timestamps were found. Segment "${chapterName}" into 3 natural progressive topic transitions at roughly 25%, 52%, and 78% through the lecture.`,
+        : '',
+      !notesTimelineLines && !topicHintLines
+        ? `No YouTube chapter timestamps were found. Segment "${chapterName}" into 3 natural progressive topic transitions at roughly 25%, 52%, and 78% through the lecture.`
+        : '',
       `Rules:`,
       `- Return exactly 3 checkpoints ordered chronologically.`,
       `- Each checkpoint needs: id, topicTitle (concise 3-7 words), triggerPercent (integer between 15 and 92), optional triggerSeconds (positive integer if aligned to extracted timestamp, else 0), and 2 crisp CBSE Class 10 MCQs in questions.`,
       `- Each MCQ needs: id, questionText, options (exact array of 4 concise choices), correctIndex (0..3), and a 1-2 line board-exam explanation.`,
+      `- The player pauses the video at triggerSeconds and blocks playback until the quiz is answered, so keep triggers inside the lecture.`,
     ]
       .filter(Boolean)
       .join('\n\n');
@@ -2597,8 +2634,16 @@ async function startServer() {
           ? Math.max(12, Math.min(92, Math.round(pctRaw)))
           : fallbackPercents[cpIdx % fallbackPercents.length];
         const secsRaw = Number(cp?.triggerSeconds);
+        const timelineMatch =
+          timelinePoints.length > 0
+            ? timelinePoints[Math.min(cpIdx, timelinePoints.length - 1)]
+            : null;
         const triggerSeconds =
-          Number.isFinite(secsRaw) && secsRaw > 10 ? Math.round(secsRaw) : undefined;
+          Number.isFinite(secsRaw) && secsRaw > 10
+            ? Math.round(secsRaw)
+            : timelineMatch && timelineMatch.seconds > 10
+            ? timelineMatch.seconds
+            : undefined;
         const qs = Array.isArray(cp?.questions) ? cp.questions : [];
         return {
           id: clampInput(cp?.id, 40) || `cp-${cpIdx + 1}-${Date.now()}`,

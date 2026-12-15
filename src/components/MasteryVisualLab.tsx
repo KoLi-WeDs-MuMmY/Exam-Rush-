@@ -23,6 +23,10 @@ import {
 } from '../data/visualRevisionData';
 import { ScienceDiagramSpec, SstMapLocation, SubjectId } from '../types/study';
 import { soundEngine } from '../utils/soundEngine';
+import {
+  getFlashAuraClass,
+  readAuraPresetFromStorage,
+} from '../utils/themePresets';
 import { MarkdownText } from './MarkdownText';
 
 type VisualTab = 'cheatsheets' | 'formulas' | 'diagrams' | 'maps';
@@ -120,6 +124,7 @@ const DiagramBackdropSvg: React.FC<{ kind: ScienceDiagramSpec['svgKind'] }> = ({
 
 export const MasteryVisualLab: React.FC = () => {
   const [activeTab, setActiveTab] = useState<VisualTab>('cheatsheets');
+  const auraClass = getFlashAuraClass(readAuraPresetFromStorage());
 
   // Cheat-Sheet Vault state
   const [cheatSubjectFilter, setCheatSubjectFilter] = useState<'all' | SubjectId>('all');
@@ -406,8 +411,10 @@ export const MasteryVisualLab: React.FC = () => {
               soundEngine.play('tap');
               setFlipped((v) => !v);
             }}
-            className="glass-surface-subtle flex min-h-[240px] w-full flex-col items-center justify-center p-6 text-center transition-all hover:border-[#181715]/30 dark:hover:border-[#DCD3C4]/35 cursor-pointer"
+            className={`${auraClass} flashcard-glass glass-surface-subtle flex min-h-[240px] w-full flex-col items-center justify-center p-6 text-center transition-all hover:border-[#181715]/30 dark:hover:border-[#DCD3C4]/35 cursor-pointer`}
           >
+            <span aria-hidden="true" className="flashcard-aura-wash" />
+            <span aria-hidden="true" className="flashcard-aura-sheen" />
             <p className="text-[11px] font-medium uppercase tracking-wider text-[#6B6254] dark:text-[#9D9384]">
               {currentCard.chapterName} · Tap Card to Flip
             </p>

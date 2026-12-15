@@ -17,6 +17,7 @@ import { useStudyStore } from '../store/useStudyStore';
 import { EnglishGrammarPillar, ExamSessionQuestion, SubjectId } from '../types/study';
 import { loadAllVideoWeaknesses } from '../utils/aiChapterNotes';
 import { sampleBankMcqs } from '../utils/questionBankLoader';
+import { getFlashAuraClass } from '../utils/themePresets';
 import { soundEngine } from '../utils/soundEngine';
 import { MarkdownText } from './MarkdownText';
 
@@ -79,7 +80,10 @@ export const WeakTopicDrillPanel: React.FC = () => {
     wrongQuestions,
     englishProfile,
     startExamSession,
+    auraPreset,
+    activeAuraSubject,
   } = useStudyStore();
+  const auraClass = getFlashAuraClass(auraPreset, activeAuraSubject);
 
   const [memory, setMemory] = useState<DrillMemoryState>(() => loadDrillMemory());
   const [cardIdx, setCardIdx] = useState(0);
@@ -428,8 +432,10 @@ export const WeakTopicDrillPanel: React.FC = () => {
             >
               {/* Front Face */}
               <div
-                className={`flashcard-face surface-3d-elevated subject-aura-${activeCard.subjectId} col-start-1 row-start-1 flex flex-col justify-between gap-4 p-5`}
+                className={`${auraClass} flashcard-glass flashcard-face surface-3d-elevated subject-aura-${activeCard.subjectId} col-start-1 row-start-1 flex flex-col justify-between gap-4 p-5`}
               >
+                <span aria-hidden="true" className="flashcard-aura-wash" />
+                <span aria-hidden="true" className="flashcard-aura-sheen" />
                 <div className="flex items-center justify-between gap-2 text-xs">
                   <span className={`font-semibold ${SUBJECT_MAP[activeCard.subjectId].accentColor}`}>
                     {SUBJECT_MAP[activeCard.subjectId].name} · {activeCard.title}
@@ -461,8 +467,10 @@ export const WeakTopicDrillPanel: React.FC = () => {
 
               {/* Back Face */}
               <div
-                className={`flashcard-face flashcard-face-back surface-3d-elevated subject-aura-${activeCard.subjectId} col-start-1 row-start-1 flex flex-col justify-between gap-4 p-5`}
+                className={`${auraClass} flashcard-glass flashcard-face flashcard-face-back surface-3d-elevated subject-aura-${activeCard.subjectId} col-start-1 row-start-1 flex flex-col justify-between gap-4 p-5`}
               >
+                <span aria-hidden="true" className="flashcard-aura-wash" />
+                <span aria-hidden="true" className="flashcard-aura-sheen" />
                 <div className="flex items-center justify-between gap-2 text-xs">
                   <span className={`font-semibold ${SUBJECT_MAP[activeCard.subjectId].accentColor}`}>
                     {SUBJECT_MAP[activeCard.subjectId].name} · {activeCard.title}

@@ -35,6 +35,7 @@ import {
   ScheduleBlock,
 } from './types/study';
 import { subscribeVideoTimestampJump } from './utils/aiChapterNotes';
+import { queueTargets, resolveTargetsFromBlocks } from './utils/aiPrepPipeline';
 import { findBestMatchingChapter } from './utils/chapterMatcher';
 import {
   buildLocalFallbackAudit,
@@ -250,6 +251,35 @@ const CommandWorkspace: React.FC = () => {
     [realTodayDate, state.chapterProgress, updateChapterVideoUrl]
   );
 
+  // AI mentor goals run the full pipeline: notes, then timeline, then quizzes.
+  const prepGoalsForBlocks = useCallback(
+    (created: ScheduleBlock[]) => {
+      if (!created.length) return;
+      queueTargets(
+        resolveTargetsFromBlocks(created, (chapterId) => state.chapterProgress[chapterId]?.videoUrl)
+      );
+    },
+    [state.chapterProgress]
+  );
+
+  // Default plan: only the goals scheduled for today get notes and quizzes.
+  const preppedDayRef = useRef<string | null>(null);
+  useEffect(() => {
+    const day = state.activeDate;
+    if (preppedDayRef.current === day) return;
+    const todayBlocks = state.schedule.filter(
+      (blk) => blk.date === day && blk.kind !== 'mock' && blk.chapterId
+    );
+    if (todayBlocks.length === 0) return;
+    preppedDayRef.current = day;
+    queueTargets(
+      resolveTargetsFromBlocks(
+        todayBlocks.slice(0, 4),
+        (chapterId) => state.chapterProgress[chapterId]?.videoUrl
+      )
+    );
+  }, [state.activeDate, state.schedule, state.chapterProgress]);
+
   const handleApplyMentorAction = useCallback(
     (action: MentorAction) => {
       if (action.type === 'mark_block_done' && action.blockId) {
@@ -287,6 +317,7 @@ const CommandWorkspace: React.FC = () => {
             label: action.label,
           });
           autoAttachVideosForBlocks(created);
+          prepGoalsForBlocks(created);
         }
       } else if (action.type === 'plan_balanced_blocks') {
         if (action.plannedBlocks && action.plannedBlocks.length > 0) {
@@ -303,6 +334,7 @@ const CommandWorkspace: React.FC = () => {
                 action.targetDate || state.activeDate
               );
           autoAttachVideosForBlocks(created);
+          prepGoalsForBlocks(created);
         } else {
           const matched = findBestMatchingChapter(
             action.chapterId || action.title || action.label,
@@ -326,6 +358,7 @@ const CommandWorkspace: React.FC = () => {
             videoSliceLabel: action.videoSliceLabel,
           });
           autoAttachVideosForBlocks([created]);
+          prepGoalsForBlocks([created]);
         }
       } else if (action.type === 'add_today_goal') {
         const matched = findBestMatchingChapter(
@@ -387,6 +420,7 @@ const CommandWorkspace: React.FC = () => {
       updateScheduleBlockDuration,
       rebalancePlan,
       autoAttachVideosForBlocks,
+      prepGoalsForBlocks,
     ]
   );
 

@@ -36,7 +36,7 @@ interface ShiftedBlockDelta {
 
 export interface CloudStudyStateDoc {
   uid: string;
-  theme: 'dark' | 'light' | 'obsidian' | 'emerald' | 'amber';
+  theme: 'grok' | 'claude' | 'gemini' | 'liquid' | 'dark' | 'light';
   activeDate: string;
   rebalanceCount: number;
   lastRebalanceSummary: string;
@@ -127,7 +127,7 @@ export function buildStudyStateFields(uid: string, state: AppState) {
 
   return {
     uid,
-    theme: state.theme === 'light' ? 'light' : 'dark',
+    theme: state.theme,
     activeDate: /^\d{4}-\d{2}-\d{2}$/.test(state.activeDate)
       ? state.activeDate
       : '2026-12-14',
@@ -318,7 +318,7 @@ export function hydrateAppStateFromCloud(
 
   return {
     ...baseLocal,
-    theme: cloudDoc.theme ?? baseLocal.theme,
+    theme: baseLocal.theme,
     activeDate: (() => {
       const candidate = cloudDoc.activeDate ?? baseLocal.activeDate;
       if (candidate < ROADMAP_START_DATE) return ROADMAP_START_DATE;

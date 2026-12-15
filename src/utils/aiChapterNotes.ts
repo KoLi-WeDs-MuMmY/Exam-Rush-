@@ -294,7 +294,12 @@ export function loadCachedVideoQuiz(
   videoId: string
 ): VideoQuizPayload | null {
   const map = readJsonMap<VideoQuizPayload>(VIDEO_QUIZ_CACHE_KEY);
-  return map[`${chapterId}::${videoId}`] ?? null;
+  return (
+    map[`${chapterId}::${videoId}`] ??
+    // Quizzes built by the goal prep pipeline before a video was attached
+    map[`${chapterId}::chapter-${chapterId}`] ??
+    null
+  );
 }
 
 export function saveCachedVideoQuiz(

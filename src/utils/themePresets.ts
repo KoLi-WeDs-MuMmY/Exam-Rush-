@@ -40,115 +40,102 @@ export interface SoundPackMeta {
 }
 
 /**
- * Balanced core palettes. Each set keeps canvas / card / ink close in hue so
- * text stays readable and the glass layers do not fight each other.
+ * Four workspace themes modelled on the assistant looks the student asked for.
+ * Each palette keeps canvas, card and ink in one family for readable glass.
  */
 export const CORE_THEMES: ThemeMeta[] = [
   {
-    id: 'dark',
-    name: 'Obsidian Dark',
-    subtitle: 'Ink slate, indigo glow, warm ivory ink',
+    id: 'grok',
+    name: 'Grok Bot',
+    subtitle: 'Near-black canvas, crisp white ink',
     isLight: false,
     swatches: {
-      canvas: '#0A0B10',
-      card: '#151721',
-      orb1: '#6366F1',
-      orb2: '#E3C79A',
-      accent: '#F1EADF',
+      canvas: '#0A0A0B',
+      card: '#15161A',
+      orb1: '#E9E9EC',
+      orb2: '#8C96A5',
+      accent: '#F4F4F5',
     },
   },
   {
-    id: 'light',
-    name: 'Stone Light',
-    subtitle: 'Warm paper, honey and sky accents',
+    id: 'claude',
+    name: 'Claude',
+    subtitle: 'Warm paper and terracotta',
     isLight: true,
     swatches: {
-      canvas: '#F2EDE3',
+      canvas: '#F4EFE6',
+      card: '#FDFAF4',
+      orb1: '#C15F3C',
+      orb2: '#7F8AC8',
+      accent: '#221F1B',
+    },
+  },
+  {
+    id: 'gemini',
+    name: 'Gemini',
+    subtitle: 'Cool white with blue and violet',
+    isLight: true,
+    swatches: {
+      canvas: '#F4F6FC',
       card: '#FFFFFF',
-      orb1: '#F0A63C',
-      orb2: '#6BA8D6',
-      accent: '#23211D',
+      orb1: '#4285F4',
+      orb2: '#9B72CB',
+      accent: '#191B22',
     },
   },
   {
-    id: 'obsidian',
-    name: 'Deep Obsidian',
-    subtitle: 'OLED black with cobalt and ice rim',
+    id: 'liquid',
+    name: 'Liquid Glass',
+    subtitle: 'Deep blue glass with ice light',
     isLight: false,
     swatches: {
-      canvas: '#04050A',
-      card: '#0E1119',
-      orb1: '#4C8DF9',
-      orb2: '#A67CF0',
-      accent: '#E6EDF8',
-    },
-  },
-  {
-    id: 'emerald',
-    name: 'Emerald Aurora',
-    subtitle: 'Deep forest, jade light, soft mint ink',
-    isLight: false,
-    swatches: {
-      canvas: '#051713',
-      card: '#0D2B24',
-      orb1: '#2FBF9A',
-      orb2: '#38CFE0',
-      accent: '#DFF7EE',
-    },
-  },
-  {
-    id: 'amber',
-    name: 'Solar Amber',
-    subtitle: 'Burnt umber, brass glow, warm cream',
-    isLight: false,
-    swatches: {
-      canvas: '#140E07',
-      card: '#25180D',
-      orb1: '#F0A93C',
-      orb2: '#E8776B',
-      accent: '#FFF1D6',
+      canvas: '#070C16',
+      card: '#16233A',
+      orb1: '#A5C8FF',
+      orb2: '#7FE3FF',
+      accent: '#EAF2FF',
     },
   },
 ];
 
 /**
- * Flashcard aura presets. They tint the current core theme instead of
- * replacing it, so any theme + aura combination stays readable.
+ * Flashcard aura presets. They tint only the flashcard card faces, so the
+ * workspace window keeps its own theme colours.
  */
 export const AURA_PRESETS: AuraPresetMeta[] = [
   {
     id: 'none',
-    name: 'No Aura',
-    subtitle: 'Core theme only',
+    name: 'Card Clean',
+    subtitle: 'No added tint',
     swatches: ['#8A8F98', '#A8AEB8', '#C9CED6'],
   },
   {
     id: 'sapphire',
-    name: 'Sapphire Study',
-    subtitle: 'Maths cobalt and sky',
+    name: 'Cobalt Recall',
+    subtitle: 'Maths blue and sky',
     swatches: ['#1D4ED8', '#3B82F6', '#56CCF2'],
   },
   {
     id: 'teal',
-    name: 'Teal Horizon',
+    name: 'Jade Recall',
     subtitle: 'Science jade and cyan',
     swatches: ['#0F766E', '#14B8A6', '#5EEAD4'],
   },
   {
     id: 'amber',
-    name: 'Amber Scholar',
+    name: 'Amber Recall',
     subtitle: 'SST brass and honey',
     swatches: ['#B45309', '#E09A2B', '#FBD38D'],
   },
   {
     id: 'violet',
-    name: 'Violet Muse',
+    name: 'Orchid Recall',
     subtitle: 'English plum and orchid',
     swatches: ['#6D28D9', '#8B5CF6', '#E19BF6'],
   },
   {
     id: 'subject',
-    name: 'Subject Aura',
+    name: 'Subject Tint',
     subtitle: 'Follows the active subject',
     swatches: ['#3B82F6', '#14B8A6', '#8B5CF6'],
   },
@@ -176,7 +163,7 @@ export const SOUND_PACKS: SoundPackMeta[] = [
   {
     id: 'auto',
     name: 'Match Theme',
-    subtitle: 'Adapts to theme and aura',
+    subtitle: 'Adapts to the active theme',
   },
   {
     id: 'crystal',
@@ -200,6 +187,25 @@ export const SOUND_PACKS: SoundPackMeta[] = [
   },
 ];
 
+/** Themes saved by older builds, mapped to the closest new palette. */
+const LEGACY_THEME_MAP: Record<string, ThemeId> = {
+  dark: 'grok',
+  obsidian: 'liquid',
+  light: 'claude',
+  emerald: 'gemini',
+  amber: 'claude',
+};
+
+export function normalizeThemeId(raw: unknown): ThemeId | null {
+  if (typeof raw !== 'string') return null;
+  if (CORE_THEMES.some((t) => t.id === raw)) return raw as ThemeId;
+  return LEGACY_THEME_MAP[raw] ?? null;
+}
+
+export function isLightTheme(theme: ThemeId): boolean {
+  return CORE_THEMES.find((t) => t.id === theme)?.isLight ?? false;
+}
+
 export function resolveEffectiveAura(
   preset: AuraPresetId,
   activeSubjectId?: SubjectId | null
@@ -221,10 +227,28 @@ export function resolveEffectiveAura(
   }
 }
 
+export function getFlashAuraClass(
+  preset: AuraPresetId,
+  activeSubjectId?: SubjectId | null
+): string {
+  return `flash-aura-${resolveEffectiveAura(preset, activeSubjectId)}`;
+}
+
+/** Reads the saved flashcard aura. Used by cards outside the study store. */
+export function readAuraPresetFromStorage(): AuraPresetId {
+  try {
+    const raw = localStorage.getItem('cbse10_aura_preset_v1');
+    if (raw && AURA_PRESETS.some((a) => a.id === raw)) return raw as AuraPresetId;
+  } catch {
+    // Ignore storage errors
+  }
+  return 'none';
+}
+
 export function getThemeLabel(theme: ThemeId): string {
-  return CORE_THEMES.find((t) => t.id === theme)?.name ?? 'Obsidian Dark';
+  return CORE_THEMES.find((t) => t.id === theme)?.name ?? 'Grok Bot';
 }
 
 export function getAuraLabel(preset: AuraPresetId): string {
-  return AURA_PRESETS.find((a) => a.id === preset)?.name ?? 'No Aura';
+  return AURA_PRESETS.find((a) => a.id === preset)?.name ?? 'Card Clean';
 }

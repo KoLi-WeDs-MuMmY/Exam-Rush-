@@ -3,6 +3,8 @@ import {
   AlertCircle,
   CheckCircle2,
   Loader2,
+  Maximize2,
+  Minimize2,
   Play,
   RefreshCw,
   Sparkles,
@@ -14,6 +16,7 @@ import { SubjectId } from '../types/study';
 import {
   clearPendingVideoTimestampJump,
   getPendingVideoTimestampJump,
+  loadAiChapterNotes,
   loadCachedVideoQuiz,
   recordVideoWeakness,
   saveCachedVideoQuiz,
@@ -88,6 +91,38 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
   const [activeCheckpoint, setActiveCheckpoint] = useState<VideoCheckpoint | null>(null);
   const [answersByQId, setAnswersByQId] = useState<Record<string, number>>({});
 
+  // Focus Lecture mode: one clean screen with the video and the blocking quiz
+  const [isFullscreen, setIsFullscreen] = useState(false);
+  const wrapperRef = useRef<HTMLDivElement | null>(null);
+
+  const toggleFocusMode = useCallback(async () => {
+    soundEngine.play('tap');
+    if (!isFullscreen) {
+      try {
+        await wrapperRef.current?.requestFullscreen?.();
+      } catch {
+        // Fall back to the in-page focus layout
+      }
+      setIsFullscreen(true);
+      return;
+    }
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+    } catch {
+      // Ignore exit errors
+    }
+    setIsFullscreen(false);
+  }, [isFullscreen]);
+
+  // Keep the layout in sync when the OS or browser leaves fullscreen
+  useEffect(() => {
+    const onChange = () => {
+      if (!document.fullscreenElement) setIsFullscreen(false);
+    };
+    document.addEventListener('fullscreenchange', onChange);
+    return () => document.removeEventListener('fullscreenchange', onChange);
+  }, []);
+
   // Subscribe to timestamp jump events from Saved Notes / PDF Modal
   useEffect(() => {
     const handleJump = (req: { chapterId?: string; videoId?: string; seconds: number }) => {
@@ -137,6 +172,11 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
             chapterName,
             videoId,
             durationSeconds: knownDuration,
+            // Quizzes run after the notes, so hand over the saved notes timeline
+            timeline: (loadAiChapterNotes(chapterId)?.timestampMarkers ?? []).map(
+              (m) => `${m.timeLabel} ${m.topic}`.trim()
+            ),
+            notesDigest: (loadAiChapterNotes(chapterId)?.notes ?? '').slice(0, 4000),
           }),
         });
         const data = (await resp.json()) as {
@@ -382,10 +422,40 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
   const completedCount = Object.keys(completedIds).length;
 
   return (
-    <div className="mt-3 space-y-3">
+    <div
+      ref={wrapperRef}
+      className={
+        isFullscreen
+          ? 'fixed inset-0 z-[88] flex h-full w-full flex-col gap-2 overflow-y-auto bg-[#04060A] px-3 pb-[max(1rem,env(safe-area-inset-bottom))] pt-[max(1rem,env(safe-area-inset-top))]'
+          : 'mt-3 space-y-3'
+      }
+    >
+      {isFullscreen && (
+        <div className="flex items-center justify-between gap-2 pb-1">
+          <div className="min-w-0">
+            <p className="font-mono text-[10px] uppercase tracking-wider text-white/55">
+              Focus Lecture
+            </p>
+            <p className="truncate text-xs font-semibold text-white">{chapterName}</p>
+          </div>
+          <button
+            type="button"
+            onClick={() => void toggleFocusMode()}
+            className="inline-flex min-h-[38px] items-center gap-1.5 rounded-xl border border-white/25 bg-white/10 px-3 text-xs font-semibold text-white hover:bg-white/20 cursor-pointer"
+          >
+            <Minimize2 className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>Exit</span>
+          </button>
+        </div>
+      )}
+
       {/* Video Container */}
-      <div className="overflow-hidden rounded-xl border border-[#1E1C19]/15 bg-black shadow-[0_14px_34px_-12px_rgba(0,0,0,0.85)] dark:border-[#DCD3C4]/18">
-        <div className={`aspect-video w-full ${maxHeightClass}`}>
+      <div
+        className={`relative overflow-hidden rounded-xl border border-[#1E1C19]/15 bg-black shadow-[0_14px_34px_-12px_rgba(0,0,0,0.85)] dark:border-[#DCD3C4]/18 ${
+          isFullscreen ? 'shrink-0 border-white/15' : ''
+        }`}
+      >
+        <div className={`aspect-video w-full ${isFullscreen ? 'max-h-none' : maxHeightClass}`}>
           {ytApiFailed ? (
             <iframe
               title={`${chapterName} YouTube study video`}
@@ -398,10 +468,114 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
             <div ref={containerRef} className="h-full w-full" />
           )}
         </div>
+
+        {/* Blocking quiz layer: the lecture cannot be touched until it is answered */}
+        {activeCheckpoint && (
+          <div
+            className={
+              isFullscreen
+                ? 'fixed inset-0 z-[95] flex flex-col bg-[#04060A]'
+                : 'absolute inset-0 z-20 flex flex-col bg-black/92 backdrop-blur-sm'
+            }
+          >
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/12 px-3 py-2">
+              <div className="min-w-0">
+                <p className="font-mono text-[9px] uppercase tracking-wider text-white/55">
+                  Lecture Paused · Checkpoint Quiz
+                </p>
+                <h4 className="truncate font-display text-xs font-bold text-white sm:text-sm">
+                  {activeCheckpoint.topicTitle}
+                </h4>
+              </div>
+              <span className="rounded-full border border-white/20 bg-white/10 px-2 py-0.5 font-mono text-[10px] text-white/75">
+                {Object.keys(answersByQId).length}/{activeCheckpoint.questions.length} answered
+              </span>
+            </div>
+
+            <div className="flex-1 space-y-2.5 overflow-y-auto px-3 py-3">
+              {activeCheckpoint.questions.map((q, qIdx) => {
+                const selected = answersByQId[q.id];
+                const answered = selected !== undefined;
+                return (
+                  <div
+                    key={q.id}
+                    className="rounded-xl border border-white/12 bg-white/[0.06] p-3 space-y-2"
+                  >
+                    <p className="text-xs font-semibold text-white sm:text-sm">
+                      Q{qIdx + 1}. {q.questionText}
+                    </p>
+                    <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+                      {q.options.map((opt, oIdx) => {
+                        const isSelected = selected === oIdx;
+                        const isCorrect = oIdx === q.correctIndex;
+                        let btnStyle =
+                          'border-white/18 bg-white/[0.06] text-white hover:bg-white/[0.12]';
+                        if (answered) {
+                          if (isCorrect) {
+                            btnStyle =
+                              'border-emerald-400 bg-emerald-500/25 text-emerald-50 font-semibold';
+                          } else if (isSelected) {
+                            btnStyle = 'border-rose-400 bg-rose-500/25 text-rose-50';
+                          } else {
+                            btnStyle = 'border-white/10 opacity-50 text-white';
+                          }
+                        }
+                        return (
+                          <button
+                            key={oIdx}
+                            type="button"
+                            disabled={answered}
+                            onClick={() => handleSelectOption(activeCheckpoint, qIdx, oIdx)}
+                            className={`rounded-lg border px-2.5 py-2 text-left text-[11px] transition-colors cursor-pointer disabled:cursor-default ${btnStyle}`}
+                          >
+                            <span className="mr-1.5 font-mono font-bold">
+                              {['A', 'B', 'C', 'D'][oIdx]}.
+                            </span>
+                            <span>{opt}</span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                    {answered && (
+                      <p className="rounded-lg bg-white/10 px-2.5 py-1.5 text-[11px] leading-snug text-white/85">
+                        <strong className="text-white">
+                          {selected === q.correctIndex ? 'Correct · ' : 'Weakness Logged · '}
+                        </strong>
+                        {q.explanation}
+                      </p>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+
+            <div className="border-t border-white/12 px-3 py-2.5">
+              <button
+                type="button"
+                disabled={!activeAllAnswered}
+                onClick={handleResumeVideo}
+                className="flex min-h-[42px] w-full items-center justify-center gap-2 rounded-xl bg-white text-xs font-bold text-black transition-opacity disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
+              >
+                <Play className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>
+                  {activeAllAnswered
+                    ? 'Resume Lecture'
+                    : 'Answer every question to unlock the lecture'}
+                </span>
+              </button>
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Topic Transition Checkpoints Bar */}
-      <div className="glass-surface-subtle p-3 space-y-2.5">
+      <div
+        className={
+          isFullscreen
+            ? 'shrink-0 rounded-xl border border-white/12 bg-white/[0.06] p-3 space-y-2.5'
+            : 'glass-surface-subtle p-3 space-y-2.5'
+        }
+      >
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="min-w-0">
             <div className="flex items-center gap-1.5 text-xs font-semibold text-[#181715] dark:text-[#F3EFE7]">
@@ -422,6 +596,19 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
           </div>
 
           <div className="flex items-center gap-1.5 shrink-0">
+            <button
+              type="button"
+              onClick={() => void toggleFocusMode()}
+              aria-label={isFullscreen ? 'Exit focus lecture' : 'Open focus lecture'}
+              className="stone-btn-ghost min-h-[32px] px-2.5 py-1 text-[11px] cursor-pointer"
+            >
+              {isFullscreen ? (
+                <Minimize2 className="h-3 w-3" aria-hidden="true" />
+              ) : (
+                <Maximize2 className="h-3 w-3" aria-hidden="true" />
+              )}
+              <span>{isFullscreen ? 'Exit' : 'Focus'}</span>
+            </button>
             <button
               type="button"
               disabled={loadingQuiz}
@@ -509,122 +696,6 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
           </div>
         )}
       </div>
-
-      {/* Active In-Video Topic Transition Checkpoint Quiz Panel */}
-      {activeCheckpoint && (
-        <div className="glass-surface p-4 space-y-3.5 border-2 border-[#181715]/25 dark:border-[#DCD3C4]/30">
-          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#1E1C19]/10 pb-2.5 dark:border-[#DCD3C4]/12">
-            <div>
-              <p className="font-mono text-[10px] uppercase tracking-wider text-[#6B6254] dark:text-[#9D9384]">
-                Topic Transition Check-In · Video Paused
-              </p>
-              <h4 className="font-display text-sm font-bold text-[#181715] dark:text-[#F5F1EA]">
-                {activeCheckpoint.topicTitle}
-              </h4>
-            </div>
-            <button
-              type="button"
-              onClick={handleResumeVideo}
-              className="stone-btn-ghost min-h-[34px] px-3 py-1 text-xs cursor-pointer"
-            >
-              <Play className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>{activeAllAnswered ? 'Continue Video' : 'Skip & Resume'}</span>
-            </button>
-          </div>
-
-          <div className="space-y-3">
-            {activeCheckpoint.questions.map((q, qIdx) => {
-              const selected = answersByQId[q.id];
-              const answered = selected !== undefined;
-
-              return (
-                <div
-                  key={q.id}
-                  className="glass-surface-subtle p-3 space-y-2.5"
-                >
-                  <p className="text-xs sm:text-sm font-semibold text-[#181715] dark:text-[#F3EFE7]">
-                    Q{qIdx + 1}. {q.questionText}
-                  </p>
-                  <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
-                    {q.options.map((opt, oIdx) => {
-                      const isSelected = selected === oIdx;
-                      const isCorrect = oIdx === q.correctIndex;
-                      let btnStyle =
-                        'border-[#1E1C19]/15 bg-[#FAF8F4]/60 text-[#181715] hover:bg-[#EDE8DF] dark:border-[#DCD3C4]/15 dark:bg-[#141312] dark:text-[#EDE8DF]';
-                      if (answered) {
-                        if (isCorrect) {
-                          btnStyle =
-                            'border-emerald-600 bg-emerald-500/15 text-emerald-900 dark:text-emerald-200 font-semibold';
-                        } else if (isSelected) {
-                          btnStyle =
-                            'border-rose-600 bg-rose-500/15 text-rose-900 dark:text-rose-200';
-                        } else {
-                          btnStyle =
-                            'border-[#1E1C19]/10 opacity-55 dark:border-[#DCD3C4]/10';
-                        }
-                      }
-
-                      return (
-                        <button
-                          key={oIdx}
-                          type="button"
-                          disabled={answered}
-                          onClick={() => handleSelectOption(activeCheckpoint, qIdx, oIdx)}
-                          className={`rounded-xl border px-3 py-2 text-left text-xs transition-colors cursor-pointer disabled:cursor-default ${btnStyle}`}
-                        >
-                          <span className="font-mono font-bold mr-1.5">
-                            {['A', 'B', 'C', 'D'][oIdx]}.
-                          </span>
-                          <span>{opt}</span>
-                        </button>
-                      );
-                    })}
-                  </div>
-
-                  {answered && (
-                    <div className="rounded-lg bg-[#181715]/5 px-3 py-2 text-xs text-[#4B453B] dark:bg-[#DCD3C4]/8 dark:text-[#CEC5B6]">
-                      <strong className="text-[#181715] dark:text-[#F3EFE7]">
-                        {selected === q.correctIndex ? 'Correct · ' : 'Weakness Logged · '}
-                      </strong>
-                      {q.explanation}
-                    </div>
-                  )}
-                </div>
-              );
-            })}
-          </div>
-
-          {activeAllAnswered && (
-            <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-              <span className="text-xs text-[#6B6254] dark:text-[#9D9384]">
-                {completedCount >= checkpoints.length
-                  ? 'All lecture checkpoints done! Ready to build custom AI revision notes.'
-                  : 'Checkpoint saved. Missed answers are logged to your Wrong-Question Vault.'}
-              </span>
-              <div className="flex items-center gap-2">
-                {onOpenRevisionNotes && (
-                  <button
-                    type="button"
-                    onClick={onOpenRevisionNotes}
-                    className="stone-btn-ghost min-h-[38px] px-3 text-xs cursor-pointer"
-                  >
-                    <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>Generate AI Notes</span>
-                  </button>
-                )}
-                <button
-                  type="button"
-                  onClick={handleResumeVideo}
-                  className="stone-btn-primary min-h-[38px] px-4 text-xs cursor-pointer"
-                >
-                  <Play className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Resume Video</span>
-                </button>
-              </div>
-            </div>
-          )}
-        </div>
-      )}
     </div>
   );
 };

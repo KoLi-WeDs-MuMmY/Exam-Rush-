@@ -166,7 +166,7 @@ export interface PomodoroSettings {
   breakMinutes: number;
 }
 
-export type ThemeId = 'dark' | 'light' | 'obsidian' | 'emerald' | 'amber';
+export type ThemeId = 'grok' | 'claude' | 'gemini' | 'liquid';
 export type AuraPresetId = 'none' | 'sapphire' | 'teal' | 'amber' | 'violet' | 'subject';
 export type EffectLevel = 'luminous' | 'balanced' | 'minimal';
 export type SoundPackId = 'auto' | 'crystal' | 'warm' | 'organic' | 'crisp';
