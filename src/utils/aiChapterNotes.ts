@@ -7,6 +7,7 @@ import {
   VideoNotesLogEntry,
   VideoTimestampMarker,
 } from '../types/study';
+import { formatFormulaSymbols } from './mathFormat';
 
 export interface VideoCheckpointQuestion {
   id: string;
@@ -46,6 +47,27 @@ export interface VideoQuizWeakness {
   recordedAt: string;
 }
 
+export interface AiChapterNotesPart {
+  id: string;
+  partNumber: number;
+  title: string;
+  notes: string;
+  aiAdditions?: string;
+  generatedAt: string;
+  modelUsed: string;
+  videoId?: string;
+  videoTitle?: string;
+  videoAuthor?: string;
+  videoTopics?: string[];
+  timestampMarkers?: VideoTimestampMarker[];
+  sliceLabel?: string;
+  sliceStartSec?: number;
+  sliceEndSec?: number;
+  goalId?: string;
+  goalTitle?: string;
+  weaknessCount?: number;
+}
+
 export interface AiChapterNotesEntry {
   chapterId: string;
   notes: string;
@@ -59,6 +81,8 @@ export interface AiChapterNotesEntry {
   timestampMarkers?: VideoTimestampMarker[];
   videoInspected?: boolean;
   weaknessCount: number;
+  /** Saved as Part 1, Part 2 ... n in the Mastery Notes Directory. */
+  parts?: AiChapterNotesPart[];
 }
 
 export interface VideoSeekRequest {
@@ -177,24 +201,116 @@ export function extractTimestampMarkersFromTopics(
 
 export function loadAiChapterNotes(chapterId: string): AiChapterNotesEntry | null {
   const map = readJsonMap<AiChapterNotesEntry>(NOTES_STORAGE_KEY);
-  return map[chapterId] ?? null;
+  const entry = map[chapterId];
+  if (!entry) return null;
+  return ensureEntryParts(entry);
 }
 
-export function saveAiChapterNotes(entry: AiChapterNotesEntry): void {
-  const map = readJsonMap<AiChapterNotesEntry>(NOTES_STORAGE_KEY);
-  map[entry.chapterId] = entry;
-  writeJsonMap(NOTES_STORAGE_KEY, map);
+/** Older single-note entries are upgraded into a one-part list. */
+export function ensureEntryParts(entry: AiChapterNotesEntry): AiChapterNotesEntry {
+  if (entry.parts && entry.parts.length > 0) {
+    return {
+      ...entry,
+      parts: entry.parts.map((p, idx) => ({ ...p, partNumber: idx + 1 })),
+    };
+  }
+  if (!entry.notes?.trim()) {
+    return { ...entry, parts: entry.parts ?? [] };
+  }
+  const part: AiChapterNotesPart = {
+    id: `${entry.chapterId}-part-1`,
+    partNumber: 1,
+    title: entry.videoTitle ? `Part 1 · ${entry.videoTitle.slice(0, 60)}` : 'Part 1',
+    notes: entry.notes,
+    aiAdditions: entry.aiAdditions,
+    generatedAt: entry.generatedAt,
+    modelUsed: entry.modelUsed,
+    videoId: entry.videoId,
+    videoTitle: entry.videoTitle,
+    videoAuthor: entry.videoAuthor,
+    videoTopics: entry.videoTopics,
+    timestampMarkers: entry.timestampMarkers,
+    weaknessCount: entry.weaknessCount,
+  };
+  return { ...entry, parts: [part] };
+}
 
-  if (entry.videoId) {
+function rebuildEntryFromParts(
+  chapterId: string,
+  parts: AiChapterNotesPart[],
+  base?: Partial<AiChapterNotesEntry>
+): AiChapterNotesEntry {
+  const ordered = [...parts]
+    .sort((a, b) => a.generatedAt.localeCompare(b.generatedAt))
+    .map((p, idx) => ({ ...p, partNumber: idx + 1 }));
+  const latest = ordered[ordered.length - 1];
+  const combinedNotes = ordered
+    .map((p) => {
+      const header = `## ${p.title}`;
+      return `${header}\n\n${formatFormulaSymbols(p.notes)}`;
+    })
+    .join('\n\n---\n\n');
+  const markersMap = new Map<string, VideoTimestampMarker>();
+  for (const p of ordered) {
+    for (const m of p.timestampMarkers ?? []) {
+      markersMap.set(`${m.seconds}-${m.topic}`, m);
+    }
+  }
+  const markers = Array.from(markersMap.values()).sort((a, b) => a.seconds - b.seconds);
+  return {
+    chapterId,
+    notes: combinedNotes,
+    aiAdditions: ordered
+      .map((p) => (p.aiAdditions ? `**${p.title}**\n${formatFormulaSymbols(p.aiAdditions)}` : ''))
+      .filter(Boolean)
+      .join('\n\n'),
+    generatedAt: latest.generatedAt,
+    modelUsed: latest.modelUsed,
+    videoId: latest.videoId,
+    videoTitle: latest.videoTitle,
+    videoAuthor: latest.videoAuthor,
+    videoTopics: latest.videoTopics,
+    timestampMarkers: markers,
+    videoInspected: base?.videoInspected ?? true,
+    weaknessCount: base?.weaknessCount ?? latest.weaknessCount ?? 0,
+    parts: ordered,
+  };
+}
+
+/** Saves an existing entry as-is (parts are preserved). */
+export function saveAiChapterNotes(entry: AiChapterNotesEntry): void {
+  const normalized = ensureEntryParts({
+    ...entry,
+    notes: formatFormulaSymbols(entry.notes),
+    aiAdditions: entry.aiAdditions ? formatFormulaSymbols(entry.aiAdditions) : undefined,
+    parts: entry.parts?.map((p) => ({
+      ...p,
+      notes: formatFormulaSymbols(p.notes),
+      aiAdditions: p.aiAdditions ? formatFormulaSymbols(p.aiAdditions) : undefined,
+    })),
+  });
+  const rebuilt =
+    normalized.parts && normalized.parts.length > 1
+      ? rebuildEntryFromParts(normalized.chapterId, normalized.parts, normalized)
+      : normalized;
+  const map = readJsonMap<AiChapterNotesEntry>(NOTES_STORAGE_KEY);
+  map[rebuilt.chapterId] = rebuilt;
+  writeJsonMap(NOTES_STORAGE_KEY, map);
+  const writtenEntry = rebuilt;
+  void writtenEntry;
+
+  if (rebuilt.videoId) {
     const logMap = readJsonMap<VideoNotesLogEntry>(VIDEO_NOTES_LOG_KEY);
-    logMap[entry.videoId] = {
-      videoId: entry.videoId,
-      chapterId: entry.chapterId,
-      videoTitle: entry.videoTitle || `YouTube Lecture (${entry.videoId})`,
-      videoAuthor: entry.videoAuthor,
-      generatedAt: entry.generatedAt,
-      modelUsed: entry.modelUsed,
-      hasTimestampMarkers: Boolean(entry.timestampMarkers && entry.timestampMarkers.length > 0),
+    logMap[rebuilt.videoId] = {
+      videoId: rebuilt.videoId,
+      chapterId: rebuilt.chapterId,
+      videoTitle: rebuilt.videoTitle || `YouTube Lecture (${rebuilt.videoId})`,
+      videoAuthor: rebuilt.videoAuthor,
+      generatedAt: rebuilt.generatedAt,
+      modelUsed: rebuilt.modelUsed,
+      hasTimestampMarkers: Boolean(
+        rebuilt.timestampMarkers && rebuilt.timestampMarkers.length > 0
+      ),
     };
     writeJsonMap(VIDEO_NOTES_LOG_KEY, logMap);
   }
@@ -203,7 +319,106 @@ export function saveAiChapterNotes(entry: AiChapterNotesEntry): void {
 }
 
 export function loadAllAiChapterNotesMap(): Record<string, AiChapterNotesEntry> {
-  return readJsonMap<AiChapterNotesEntry>(NOTES_STORAGE_KEY);
+  const map = readJsonMap<AiChapterNotesEntry>(NOTES_STORAGE_KEY);
+  for (const key of Object.keys(map)) {
+    map[key] = ensureEntryParts(map[key]);
+  }
+  return map;
+}
+
+/** Checks whether a goal (goalId + watch window) already has its own saved notes part. */
+export function hasNotesPartForGoal(
+  chapterId: string,
+  goalId: string | undefined,
+  sliceLabel: string | undefined
+): boolean {
+  const entry = loadAiChapterNotes(chapterId);
+  if (!entry?.parts?.length) return false;
+  return entry.parts.some((p) => {
+    if (goalId && p.goalId === goalId) return true;
+    if (!goalId && sliceLabel && p.sliceLabel === sliceLabel) return true;
+    return false;
+  });
+}
+
+export interface AiNotesSyncPayload {
+  notesMap: Record<string, AiChapterNotesEntry>;
+  weaknessesMap: Record<string, VideoQuizWeakness[]>;
+  quizCache: Record<string, VideoQuizPayload>;
+}
+
+/** Full local snapshot of AI notes, weaknesses and timed quizzes for account backup. */
+export function exportAiNotesSyncPayload(): AiNotesSyncPayload {
+  return {
+    notesMap: loadAllAiChapterNotesMap(),
+    weaknessesMap: readJsonMap<VideoQuizWeakness[]>(WEAKNESS_STORAGE_KEY),
+    quizCache: readJsonMap<VideoQuizPayload>(VIDEO_QUIZ_CACHE_KEY),
+  };
+}
+
+/** Merges cloud AI notes with local ones without losing any part. Returns true when local changed. */
+export function mergeAiNotesFromCloud(cloud: Partial<AiNotesSyncPayload> | null): boolean {
+  if (!cloud) return false;
+  let changed = false;
+
+  const localNotes = loadAllAiChapterNotesMap();
+  const cloudNotes = cloud.notesMap ?? {};
+  const mergedNotes: Record<string, AiChapterNotesEntry> = { ...localNotes };
+  for (const [chapterId, cloudEntryRaw] of Object.entries(cloudNotes)) {
+    if (!cloudEntryRaw) continue;
+    const cloudEntry = ensureEntryParts(cloudEntryRaw);
+    const localEntry = localNotes[chapterId];
+    if (!localEntry) {
+      mergedNotes[chapterId] = cloudEntry;
+      changed = true;
+      continue;
+    }
+    const byId = new Map<string, AiChapterNotesPart>();
+    for (const p of localEntry.parts ?? []) byId.set(p.id, p);
+    for (const p of cloudEntry.parts ?? []) {
+      const existing = byId.get(p.id);
+      if (!existing || p.generatedAt > existing.generatedAt) {
+        byId.set(p.id, p);
+        changed = true;
+      }
+    }
+    const tmp: AiChapterNotesEntry = { ...localEntry, parts: Array.from(byId.values()) };
+    mergedNotes[chapterId] = rebuildEntryFromParts(chapterId, tmp.parts ?? [], tmp);
+  }
+  if (changed) {
+    writeJsonMap(NOTES_STORAGE_KEY, mergedNotes);
+  }
+
+  const localWeak = readJsonMap<VideoQuizWeakness[]>(WEAKNESS_STORAGE_KEY);
+  const mergedWeak: Record<string, VideoQuizWeakness[]> = { ...localWeak };
+  for (const [chapterId, list] of Object.entries(cloud.weaknessesMap ?? {})) {
+    if (!Array.isArray(list)) continue;
+    const current = Array.isArray(mergedWeak[chapterId]) ? mergedWeak[chapterId] : [];
+    const seen = new Set(current.map((w) => `${w.id}`));
+    const extra = list.filter((w) => w && !seen.has(`${w.id}`));
+    if (extra.length > 0) {
+      mergedWeak[chapterId] = [...extra, ...current].slice(0, 30);
+      changed = true;
+    }
+  }
+  if (changed) writeJsonMap(WEAKNESS_STORAGE_KEY, mergedWeak);
+
+  const localQuiz = readJsonMap<VideoQuizPayload>(VIDEO_QUIZ_CACHE_KEY);
+  let quizChanged = false;
+  const mergedQuiz: Record<string, VideoQuizPayload> = { ...localQuiz };
+  for (const [key, payload] of Object.entries(cloud.quizCache ?? {})) {
+    if (payload && !mergedQuiz[key]) {
+      mergedQuiz[key] = payload;
+      quizChanged = true;
+    }
+  }
+  if (quizChanged) {
+    writeJsonMap(VIDEO_QUIZ_CACHE_KEY, mergedQuiz);
+    changed = true;
+  }
+
+  if (changed) emitNotesUpdated();
+  return changed;
 }
 
 export function loadVideoNotesLogMap(): Record<string, VideoNotesLogEntry> {
@@ -289,13 +504,22 @@ export function clearVideoWeaknesses(chapterId: string): void {
   emitNotesUpdated();
 }
 
+function quizCacheKey(chapterId: string, videoId: string, sliceKey?: string): string {
+  return sliceKey ? `${chapterId}::${videoId}::${sliceKey}` : `${chapterId}::${videoId}`;
+}
+
 export function loadCachedVideoQuiz(
   chapterId: string,
-  videoId: string
+  videoId: string,
+  sliceKey?: string
 ): VideoQuizPayload | null {
   const map = readJsonMap<VideoQuizPayload>(VIDEO_QUIZ_CACHE_KEY);
+  if (sliceKey) {
+    const sliced = map[quizCacheKey(chapterId, videoId, sliceKey)];
+    if (sliced) return sliced;
+  }
   return (
-    map[`${chapterId}::${videoId}`] ??
+    map[quizCacheKey(chapterId, videoId)] ??
     // Quizzes built by the goal prep pipeline before a video was attached
     map[`${chapterId}::chapter-${chapterId}`] ??
     null
@@ -304,12 +528,13 @@ export function loadCachedVideoQuiz(
 
 export function saveCachedVideoQuiz(
   chapterId: string,
-  payload: VideoQuizPayload
+  payload: VideoQuizPayload,
+  sliceKey?: string
 ): void {
   const map = readJsonMap<VideoQuizPayload>(VIDEO_QUIZ_CACHE_KEY);
-  const key = `${chapterId}::${payload.videoId}`;
+  const key = quizCacheKey(chapterId, payload.videoId, sliceKey);
   const keys = Object.keys(map);
-  if (keys.length > 24) {
+  if (keys.length > 40) {
     delete map[keys[0]];
   }
   map[key] = payload;
@@ -348,11 +573,19 @@ export async function generateChapterNotesFromApi(params: {
   existingNotes: string;
   videoId?: string | null;
   modelChoice?: AiModelChoice;
+  /** Goal watch window. Notes only cover the content inside this window. */
+  sliceStartSec?: number;
+  sliceEndSec?: number | null;
+  sliceLabel?: string;
+  goalId?: string;
+  goalTitle?: string;
 }): Promise<AiChapterNotesEntry> {
   const weaknesses = loadVideoWeaknesses(params.chapterId);
   const cachedVideoQuiz = params.videoId
     ? loadCachedVideoQuiz(params.chapterId, params.videoId)
     : null;
+  const previousEntry = loadAiChapterNotes(params.chapterId);
+  const nextPartNumber = (previousEntry?.parts?.length ?? 0) + 1;
 
   const resp = await fetch('/api/ai/chapter-notes', {
     method: 'POST',
@@ -369,6 +602,11 @@ export async function generateChapterNotesFromApi(params: {
       videoWeaknesses: weaknesses,
       ncertContext: buildChapterNcertContext(params.chapterId),
       modelChoice: params.modelChoice ?? 'lite',
+      sliceStartSec: params.sliceStartSec ?? 0,
+      sliceEndSec: params.sliceEndSec ?? 0,
+      sliceLabel: params.sliceLabel ?? '',
+      partNumber: nextPartNumber,
+      goalTitle: params.goalTitle ?? '',
     }),
   });
 
@@ -401,20 +639,59 @@ export async function generateChapterNotesFromApi(params: {
       ? data.timestampMarkers
       : extractTimestampMarkersFromTopics(rawTopics);
 
-  const entry: AiChapterNotesEntry = {
-    chapterId: params.chapterId,
-    notes: data.notes,
-    aiAdditions: data.aiAdditions || undefined,
-    generatedAt: data.generatedAt || new Date().toISOString(),
+  const generatedAt = data.generatedAt || new Date().toISOString();
+  const generatedNotes = formatFormulaSymbols(data.notes);
+  const generatedAdditions = data.aiAdditions
+    ? formatFormulaSymbols(data.aiAdditions)
+    : undefined;
+
+  const titleSuffix = params.sliceLabel
+    ? ` · ${params.sliceLabel}`
+    : data.videoMeta?.title
+    ? ` · ${data.videoMeta.title.slice(0, 50)}`
+    : '';
+  const partTitle = `Part ${nextPartNumber}${titleSuffix}`;
+
+  const part: AiChapterNotesPart = {
+    id: `${params.chapterId}-part-${nextPartNumber}-${Date.now()}`,
+    partNumber: nextPartNumber,
+    title: partTitle,
+    notes: generatedNotes,
+    aiAdditions: generatedAdditions,
+    generatedAt,
     modelUsed: data.modelUsed || 'gemini-3.5-flash-lite',
     videoId: data.videoMeta?.videoId || params.videoId || undefined,
     videoTitle: data.videoMeta?.title || cachedVideoQuiz?.videoTitle || undefined,
     videoAuthor: data.videoMeta?.authorName || cachedVideoQuiz?.authorName || undefined,
     videoTopics: rawTopics,
     timestampMarkers: derivedMarkers,
-    videoInspected: Boolean(data.videoInspected),
+    sliceLabel: params.sliceLabel || undefined,
+    sliceStartSec: params.sliceStartSec,
+    sliceEndSec: params.sliceEndSec ?? undefined,
+    goalId: params.goalId,
+    goalTitle: params.goalTitle,
     weaknessCount: weaknesses.length,
   };
+
+  // Replace an existing part for the same goal, otherwise add the next Part n.
+  const existingParts = previousEntry?.parts ?? [];
+  const sameGoalIdx = existingParts.findIndex(
+    (p) =>
+      (params.goalId && p.goalId === params.goalId) ||
+      (!params.goalId &&
+        params.sliceLabel &&
+        p.sliceLabel === params.sliceLabel &&
+        (p.videoId ?? '') === (part.videoId ?? ''))
+  );
+  const nextParts =
+    sameGoalIdx >= 0
+      ? existingParts.map((p, i) => (i === sameGoalIdx ? { ...part, partNumber: p.partNumber } : p))
+      : [...existingParts, part];
+
+  const entry = rebuildEntryFromParts(params.chapterId, nextParts, {
+    videoInspected: Boolean(data.videoInspected),
+    weaknessCount: weaknesses.length,
+  });
   saveAiChapterNotes(entry);
   return entry;
 }

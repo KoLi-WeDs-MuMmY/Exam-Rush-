@@ -191,6 +191,32 @@ service cloud.firestore {
       allow delete: if false;
     }
 
+    // Collection: /users/{userId}/aiNotes/main (AI notes parts, video weaknesses, timed quiz cache)
+    function isValidAiNotes(data, userId) {
+      return data.keys().hasAll(['uid', 'payload', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'payload', 'createdAt', 'updatedAt'])
+        && data.uid is string && data.uid.size() <= 128 && data.uid == userId && data.uid == request.auth.uid
+        && data.payload is string && data.payload.size() <= 900000
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /users/{userId}/aiNotes/{docId} {
+      allow get: if isValidId(userId) && docId == 'main' && isOwner(userId);
+      allow list: if false;
+      allow create: if isValidId(userId) && docId == 'main' && isOwner(userId)
+        && isValidAiNotes(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId) && docId == 'main' && isOwner(userId)
+        && isValidAiNotes(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['payload', 'updatedAt']);
+      allow delete: if false;
+    }
+
     // Collection: /users/{userId}/mistakes/{mistakeId}
     match /users/{userId}/mistakes/{mistakeId} {
       allow get: if isValidId(userId) && isValidId(mistakeId) && isOwner(userId);

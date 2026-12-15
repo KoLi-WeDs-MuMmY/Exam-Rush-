@@ -83,6 +83,7 @@ export const ChapterMatrixView: React.FC<ChapterMatrixViewProps> = ({
   const [aiNotesMap, setAiNotesMap] = useState(() => loadAllAiChapterNotesMap());
   const [notesFilter, setNotesFilter] = useState<'all' | 'video' | SubjectId>('all');
   const [notesSearch, setNotesSearch] = useState('');
+  const [openNoteFolders, setOpenNoteFolders] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     const refresh = () => setAiNotesMap(loadAllAiChapterNotesMap());
@@ -318,8 +319,13 @@ export const ChapterMatrixView: React.FC<ChapterMatrixViewProps> = ({
     });
   };
 
-  // SUB-SCREEN -1: SAVED NOTES HUB
+  // SUB-SCREEN -1: NOTES DIRECTORY (chapter folders -> Part 1, Part 2 ... n)
   if (subScreen === 'notes') {
+    const totalPartsCount = Object.values(aiNotesMap).reduce(
+      (sum, entry) => sum + (entry.parts?.length ?? (entry.notes?.trim() ? 1 : 0)),
+      0
+    );
+
     return (
       <div className="space-y-4">
         <div className="flex items-center justify-between gap-3">
@@ -337,10 +343,10 @@ export const ChapterMatrixView: React.FC<ChapterMatrixViewProps> = ({
 
           <div className="min-w-0 text-right">
             <h1 className="font-display truncate text-base font-bold text-[#181715] dark:text-[#F5F1EA] sm:text-lg">
-              Saved Notes Hub
+              Notes Directory
             </h1>
             <p className="font-mono text-[11px] text-[#6B6254] dark:text-[#9D9384] tabular-nums">
-              {totalSavedNotesCount} saved chapter &amp; video PDF sheets
+              {totalSavedNotesCount} chapters · {totalPartsCount} saved parts (Part 1, 2...) 
             </p>
           </div>
         </div>
@@ -394,30 +400,55 @@ export const ChapterMatrixView: React.FC<ChapterMatrixViewProps> = ({
         {savedNotesEntries.length === 0 ? (
           <section className="glass-surface p-8 text-center space-y-2">
             <p className="font-display text-sm font-semibold text-[#181715] dark:text-[#F5F1EA]">
-              No saved AI PDF notes yet matching this filter
+              No saved AI notes yet matching this filter
             </p>
             <p className="text-xs leading-relaxed text-[#6B6254] dark:text-[#9D9384]">
-              Open any goal with an attached YouTube lecture or tap <strong>Create PDF Notes</strong> in a chapter to auto-generate and store video-derived PDF notes here.
+              Open any Today Goal with a video. The AI notes for that goal are saved here as Part 1, Part 2, and so on.
             </p>
           </section>
         ) : (
           <div className="space-y-3">
             {savedNotesEntries.map(({ entry, chapter }) => {
-              const subj = SUBJECT_MAP[chapter.subjectId];
               const prog = state.chapterProgress[chapter.id];
-              const snippet = entry.notes
-                .replace(/#{1,4}\s+/g, '')
-                .replace(/\n+/g, ' ')
-                .trim()
-                .slice(0, 220);
+              const parts =
+                entry.parts && entry.parts.length > 0
+                  ? entry.parts
+                  : [
+                      {
+                        id: `${chapter.id}-part-1`,
+                        partNumber: 1,
+                        title: 'Part 1',
+                        notes: entry.notes,
+                        generatedAt: entry.generatedAt,
+                        modelUsed: entry.modelUsed,
+                        videoId: entry.videoId,
+                        videoTitle: entry.videoTitle,
+                        videoAuthor: entry.videoAuthor,
+                        timestampMarkers: entry.timestampMarkers,
+                      },
+                    ];
+              const isOpen = openNoteFolders[chapter.id] ?? true;
 
               return (
-                <article key={chapter.id} className={`glass-surface luminous-card subject-aura-${chapter.subjectId} p-4 space-y-3`}>
-                  <div className="flex flex-wrap items-start justify-between gap-2">
+                <article
+                  key={chapter.id}
+                  className={`glass-surface luminous-card float-3d p-4 space-y-3`}
+                >
+                  <button
+                    type="button"
+                    onClick={() => {
+                      soundEngine.play('tap');
+                      setOpenNoteFolders((prev) => ({
+                        ...prev,
+                        [chapter.id]: !(prev[chapter.id] ?? true),
+                      }));
+                    }}
+                    className="flex w-full items-start justify-between gap-2 text-left cursor-pointer"
+                  >
                     <div className="min-w-0 flex-1">
                       <p className="text-[11px] font-medium text-[#6B6254] dark:text-[#9D9384]">
-                        <span className={subj.accentColor}>{subj.name}</span> ·{' '}
-                        {chapter.weightageLabel} · Saved{' '}
+                        {SUBJECT_MAP[chapter.subjectId].name} · {chapter.weightageLabel} ·{' '}
+                        {parts.length} part{parts.length > 1 ? 's' : ''} · Updated{' '}
                         {new Date(entry.generatedAt).toLocaleDateString('en-IN', {
                           day: 'numeric',
                           month: 'short',
@@ -426,110 +457,140 @@ export const ChapterMatrixView: React.FC<ChapterMatrixViewProps> = ({
                       <h2 className="font-display mt-0.5 text-base font-bold text-[#181715] dark:text-[#F5F1EA]">
                         {chapter.name}
                       </h2>
-                      {(entry.videoTitle || entry.videoId) && (
-                        <p className="mt-1 inline-flex items-center gap-1.5 text-xs font-medium text-[#4B453B] dark:text-[#CEC5B6]">
-                          <Video className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                          <span>
-                            {entry.videoTitle || `YouTube Lecture (${entry.videoId})`}
-                            {entry.videoAuthor ? ` · ${entry.videoAuthor}` : ''}
-                          </span>
-                        </p>
-                      )}
                     </div>
+                    <span className="font-mono text-[11px] font-semibold text-[#6B6254] dark:text-[#BFB4A0] shrink-0">
+                      {isOpen ? 'Hide parts' : 'Show parts'}
+                    </span>
+                  </button>
 
-                    <div className="flex flex-wrap items-center gap-1.5 shrink-0">
-                      <button
-                        type="button"
-                        onClick={() => {
-                          soundEngine.play('tap');
-                          requestPdfNotesPreview(chapter.id);
-                        }}
-                        className="stone-btn-ghost min-h-[38px] px-3 text-xs whitespace-nowrap cursor-pointer"
-                      >
-                        <FileText className="h-3.5 w-3.5" aria-hidden="true" />
-                        <span>Preview PDF</span>
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => {
-                          soundEngine.play('progress');
-                          downloadChapterNotesPdf({
-                            chapterId: chapter.id,
-                            progress: prog,
-                            aiNotes: entry,
-                          });
-                        }}
-                        className="stone-btn-primary min-h-[38px] px-3 text-xs whitespace-nowrap cursor-pointer"
-                      >
-                        <Download className="h-3.5 w-3.5" aria-hidden="true" />
-                        <span>Download .pdf</span>
-                      </button>
-                    </div>
-                  </div>
-
-                  {entry.timestampMarkers && entry.timestampMarkers.length > 0 && (
-                    <div className="space-y-1.5">
-                      <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#6B6254] dark:text-[#9D9384]">
-                        Video Timestamp Jumps
-                      </p>
-                      <div className="flex flex-wrap gap-1.5">
-                        {entry.timestampMarkers.map((m) => (
-                          <button
-                            key={m.id}
-                            type="button"
-                            onClick={() => {
-                              soundEngine.play('tap');
-                              requestVideoTimestampJump({
-                                chapterId: chapter.id,
-                                videoId: entry.videoId,
-                                seconds: m.seconds,
-                                topic: m.topic,
-                              });
-                            }}
-                            title={m.takeaway || m.topic}
-                            className="inline-flex min-h-[30px] items-center gap-1 rounded-lg border border-[#1E1C19]/15 bg-[#FAF8F4]/80 px-2.5 py-1 font-mono text-[11px] font-semibold text-[#181715] transition-colors hover:bg-[#181715] hover:text-[#F6F3EC] dark:border-[#DCD3C4]/18 dark:bg-[#141312] dark:text-[#EDE8DF] dark:hover:bg-[#DCD3C4] dark:hover:text-[#0B0B0C] cursor-pointer"
-                          >
-                            <Play className="h-3 w-3 fill-current" aria-hidden="true" />
-                            <span>{m.timeLabel}</span>
-                            <span className="max-w-[160px] truncate font-sans font-medium">
-                              {m.topic}
-                            </span>
-                          </button>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-
-                  {snippet && (
-                    <p className="text-xs leading-relaxed text-[#4B453B] dark:text-[#CEC5B6]">
-                      {snippet}...
-                    </p>
-                  )}
-
-                  <div className="flex flex-wrap items-center gap-2 border-t border-[#1E1C19]/10 pt-2.5 dark:border-[#DCD3C4]/10">
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        soundEngine.play('tap');
+                        requestPdfNotesPreview(chapter.id);
+                      }}
+                      className="stone-btn-ghost min-h-[38px] px-3 text-xs whitespace-nowrap cursor-pointer"
+                    >
+                      <FileText className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Preview PDF</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        soundEngine.play('progress');
+                        downloadChapterNotesPdf({
+                          chapterId: chapter.id,
+                          progress: prog,
+                          aiNotes: entry,
+                        });
+                      }}
+                      className="stone-btn-primary min-h-[38px] px-3 text-xs whitespace-nowrap cursor-pointer"
+                    >
+                      <Download className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Download .pdf (all parts)</span>
+                    </button>
                     <button
                       type="button"
                       onClick={() => {
                         soundEngine.play('tap');
                         onOpenChapterGuide(chapter.id);
                       }}
-                      className="stone-btn-ghost min-h-[34px] px-2.5 text-[11px] cursor-pointer"
+                      className="stone-btn-ghost min-h-[38px] px-3 text-xs whitespace-nowrap cursor-pointer"
                     >
                       <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>Open Chapter Guide</span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        soundEngine.play('tap');
-                        onAskAiChapter(chapter.id);
-                      }}
-                      className="stone-btn-ghost min-h-[34px] px-2.5 text-[11px] cursor-pointer"
-                    >
-                      <MessageSquare className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>Ask AI</span>
+                      <span>Chapter Guide</span>
                     </button>
                   </div>
+
+                  {isOpen && (
+                    <div className="space-y-2.5 border-t border-[#1E1C19]/10 pt-3 dark:border-[#DCD3C4]/10">
+                      {parts.map((part) => {
+                        const snippet = part.notes
+                          .replace(/#{1,4}\s+/g, '')
+                          .replace(/\n+/g, ' ')
+                          .trim()
+                          .slice(0, 220);
+                        return (
+                          <div
+                            key={part.id}
+                            className="glass-surface-subtle p-3 space-y-2"
+                          >
+                            <div className="flex flex-wrap items-start justify-between gap-2">
+                              <div className="min-w-0 flex-1">
+                                <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#6B6254] dark:text-[#9D9384]">
+                                  {part.title}
+                                </p>
+                                <p className="mt-0.5 text-[11px] text-[#5C5447] dark:text-[#BFB4A0]">
+                                  {part.goalTitle ? `${part.goalTitle} · ` : ''}
+                                  Saved{' '}
+                                  {new Date(part.generatedAt).toLocaleString('en-IN', {
+                                    day: 'numeric',
+                                    month: 'short',
+                                    hour: 'numeric',
+                                    minute: '2-digit',
+                                    hour12: true,
+                                  })}
+                                  {part.sliceLabel ? ` · Watch window ${part.sliceLabel}` : ''}
+                                </p>
+                                {(part.videoTitle || part.videoId) && (
+                                  <p className="mt-1 inline-flex items-center gap-1.5 text-[11px] font-medium text-[#4B453B] dark:text-[#CEC5B6]">
+                                    <Video className="h-3 w-3 shrink-0" aria-hidden="true" />
+                                    <span>
+                                      {part.videoTitle || `YouTube Lecture (${part.videoId})`}
+                                    </span>
+                                  </p>
+                                )}
+                              </div>
+                            </div>
+
+                            {part.timestampMarkers && part.timestampMarkers.length > 0 && (
+                              <div className="flex flex-wrap gap-1.5">
+                                {part.timestampMarkers.map((m) => (
+                                  <button
+                                    key={m.id}
+                                    type="button"
+                                    onClick={() => {
+                                      soundEngine.play('tap');
+                                      requestVideoTimestampJump({
+                                        chapterId: chapter.id,
+                                        videoId: part.videoId || entry.videoId,
+                                        seconds: m.seconds,
+                                        topic: m.topic,
+                                      });
+                                    }}
+                                    title={m.takeaway || m.topic}
+                                    className="inline-flex min-h-[28px] items-center gap-1 rounded-lg border border-[#1E1C19]/15 bg-[#FAF8F4]/80 px-2 py-0.5 font-mono text-[10px] font-semibold text-[#181715] transition-colors hover:bg-[#181715] hover:text-[#F6F3EC] dark:border-[#DCD3C4]/18 dark:bg-[#141312] dark:text-[#EDE8DF] dark:hover:bg-[#DCD3C4] dark:hover:text-[#0B0B0C] cursor-pointer"
+                                  >
+                                    <Play className="h-2.5 w-2.5 fill-current" aria-hidden="true" />
+                                    <span>{m.timeLabel}</span>
+                                    <span className="max-w-[150px] truncate font-sans font-medium">
+                                      {m.topic}
+                                    </span>
+                                  </button>
+                                ))}
+                              </div>
+                            )}
+
+                            {snippet && (
+                              <p className="text-xs leading-relaxed text-[#4B453B] dark:text-[#CEC5B6]">
+                                {snippet}...
+                              </p>
+                            )}
+
+                            <details className="group">
+                              <summary className="cursor-pointer list-none text-[11px] font-semibold text-[#181715] underline-offset-2 hover:underline dark:text-[#DCD3C4]">
+                                Read {part.title} notes
+                              </summary>
+                              <div className="mt-2 max-h-[380px] overflow-y-auto rounded-xl border border-[#1E1C19]/10 bg-[#FAF8F4]/70 p-3 text-sm dark:border-[#DCD3C4]/12 dark:bg-[#0B0B0C]/60">
+                                <MarkdownText text={part.notes} />
+                              </div>
+                            </details>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  )}
                 </article>
               );
             })}
@@ -1041,10 +1102,10 @@ export const ChapterMatrixView: React.FC<ChapterMatrixViewProps> = ({
             soundEngine.play('cardDeal');
             setSubScreen('vault');
           }}
-          className="glass-surface luminous-card flex min-h-[92px] items-center justify-between gap-3 p-4 text-left cursor-pointer"
+          className="glass-surface liquid-glass-40 luminous-card float-3d flex min-h-[92px] items-center justify-between gap-3 p-4 text-left cursor-pointer"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-rose-500 to-pink-600 text-white shadow-[0_8px_20px_-6px_rgba(225,29,72,0.55)]">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#181715] text-[#F6F3EC] shadow-[0_10px_24px_-8px_rgba(0,0,0,0.6)] dark:bg-[#DCD3C4] dark:text-[#0B0B0C]">
               <RotateCcw className="h-4 w-4" aria-hidden="true" />
             </span>
             <div className="min-w-0">
@@ -1068,10 +1129,10 @@ export const ChapterMatrixView: React.FC<ChapterMatrixViewProps> = ({
             soundEngine.play('cardDeal');
             setSubScreen('visual');
           }}
-          className="glass-surface luminous-card subject-aura-maths flex min-h-[92px] items-center justify-between gap-3 p-4 text-left cursor-pointer"
+          className="glass-surface luminous-card float-3d flex min-h-[92px] items-center justify-between gap-3 p-4 text-left cursor-pointer"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 text-white shadow-[0_8px_20px_-6px_rgba(37,99,235,0.65)]">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#181715] text-[#F6F3EC] shadow-[0_10px_24px_-8px_rgba(0,0,0,0.6)] dark:bg-[#DCD3C4] dark:text-[#0B0B0C]">
               <Compass className="h-4 w-4" aria-hidden="true" />
             </span>
             <div className="min-w-0">
@@ -1095,10 +1156,10 @@ export const ChapterMatrixView: React.FC<ChapterMatrixViewProps> = ({
             soundEngine.play('cardDeal');
             setSubScreen('drill');
           }}
-          className="glass-surface luminous-card subject-aura-sst flex min-h-[92px] items-center justify-between gap-3 p-4 text-left cursor-pointer"
+          className="glass-surface luminous-card float-3d flex min-h-[92px] items-center justify-between gap-3 p-4 text-left cursor-pointer"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 text-white shadow-[0_8px_20px_-6px_rgba(217,119,6,0.65)]">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#181715] text-[#F6F3EC] shadow-[0_10px_24px_-8px_rgba(0,0,0,0.6)] dark:bg-[#DCD3C4] dark:text-[#0B0B0C]">
               <Target className="h-4 w-4" aria-hidden="true" />
             </span>
             <div className="min-w-0">
@@ -1122,18 +1183,18 @@ export const ChapterMatrixView: React.FC<ChapterMatrixViewProps> = ({
             soundEngine.play('cardDeal');
             setSubScreen('notes');
           }}
-          className="glass-surface luminous-card subject-aura-science flex min-h-[92px] items-center justify-between gap-3 p-4 text-left cursor-pointer"
+          className="glass-surface luminous-card float-3d flex min-h-[92px] items-center justify-between gap-3 p-4 text-left cursor-pointer"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-teal-500 to-emerald-600 text-white shadow-[0_8px_20px_-6px_rgba(13,148,136,0.65)]">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#181715] text-[#F6F3EC] shadow-[0_10px_24px_-8px_rgba(0,0,0,0.6)] dark:bg-[#DCD3C4] dark:text-[#0B0B0C]">
               <FileText className="h-4 w-4" aria-hidden="true" />
             </span>
             <div className="min-w-0">
               <p className="font-display text-sm font-bold text-[#181715] dark:text-[#F5F1EA]">
-                Saved Notes Hub
+                Notes Directory
               </p>
               <p className="truncate text-xs text-[#6B6254] dark:text-[#9D9384]">
-                Video-derived PDFs · Timestamp jumps
+                Chapter folders · Part 1, Part 2...
               </p>
             </div>
           </div>
@@ -1151,7 +1212,7 @@ export const ChapterMatrixView: React.FC<ChapterMatrixViewProps> = ({
             type="button"
             whileTap={{ scale: 0.985 }}
             onClick={() => handleOpenSubject(subj.id)}
-            className={`glass-surface luminous-card subject-aura-${subj.id} flex min-h-[138px] flex-col justify-between p-4 text-left cursor-pointer`}
+            className={`glass-surface liquid-glass-40 luminous-card float-3d-slow flex min-h-[138px] flex-col justify-between p-4 text-left cursor-pointer`}
           >
             <div className="flex items-start justify-between gap-2">
               <div className="min-w-0">

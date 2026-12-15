@@ -45,6 +45,13 @@ interface InteractiveStudyVideoPlayerProps {
   chapterName: string;
   maxHeightClass?: string;
   onOpenRevisionNotes?: () => void;
+  /** Goal watch window: video starts at sliceStartSec and stops at sliceEndSec. */
+  sliceStartSec?: number;
+  sliceEndSec?: number | null;
+  sliceLabel?: string;
+  goalId?: string;
+  /** Called once when the video reaches the end of the goal watch window. */
+  onGoalComplete?: () => void;
 }
 
 function formatSecLabel(sec: number): string {
@@ -65,9 +72,22 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
   chapterName,
   maxHeightClass = 'max-h-[270px]',
   onOpenRevisionNotes,
+  sliceStartSec = 0,
+  sliceEndSec = null,
+  sliceLabel,
+  goalId,
+  onGoalComplete,
 }) => {
   const { state, recordWrongQuestions } = useStudyStore();
   const subjName = SUBJECT_MAP[subjectId]?.name ?? 'CBSE Class 10';
+  const hasSliceEnd = typeof sliceEndSec === 'number' && sliceEndSec > sliceStartSec;
+  const sliceKey = hasSliceEnd
+    ? `${sliceStartSec}-${sliceEndSec}`
+    : sliceStartSec > 0
+    ? `from-${sliceStartSec}`
+    : undefined;
+  const onGoalCompleteRef = useRef(onGoalComplete);
+  onGoalCompleteRef.current = onGoalComplete;
 
   const containerRef = useRef<HTMLDivElement | null>(null);
   const playerRef = useRef<YTPlayerInstance | null>(null);
@@ -78,10 +98,13 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
   const [currentSec, setCurrentSec] = useState(0);
 
   const [quizPayload, setQuizPayload] = useState<VideoQuizPayload | null>(() =>
-    loadCachedVideoQuiz(chapterId, videoId)
+    loadCachedVideoQuiz(chapterId, videoId, sliceKey)
   );
   const [loadingQuiz, setLoadingQuiz] = useState(false);
   const [quizError, setQuizError] = useState<string | null>(null);
+  const [sliceDone, setSliceDone] = useState(false);
+  const sliceDoneRef = useRef(false);
+  const startedRef = useRef(false);
 
   // Track which checkpoints have already been triggered or finished
   const [completedIds, setCompletedIds] = useState<Record<string, 'passed' | 'weak'>>({});
@@ -152,7 +175,7 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
   const fetchCheckpoints = useCallback(
     async (forceRefresh = false, knownDuration = 0) => {
       if (!forceRefresh) {
-        const cached = loadCachedVideoQuiz(chapterId, videoId);
+        const cached = loadCachedVideoQuiz(chapterId, videoId, sliceKey);
         if (cached && cached.checkpoints.length > 0) {
           setQuizPayload(cached);
           return;
@@ -172,10 +195,16 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
             chapterName,
             videoId,
             durationSeconds: knownDuration,
+            sliceStartSec,
+            sliceEndSec: sliceEndSec ?? 0,
+            sliceLabel: sliceLabel ?? '',
             // Quizzes run after the notes, so hand over the saved notes timeline
-            timeline: (loadAiChapterNotes(chapterId)?.timestampMarkers ?? []).map(
-              (m) => `${m.timeLabel} ${m.topic}`.trim()
-            ),
+            timeline: (() => {
+              const markers = loadAiChapterNotes(chapterId)?.parts?.find(
+                (p) => (goalId && p.goalId === goalId) || (sliceLabel && p.sliceLabel === sliceLabel)
+              )?.timestampMarkers ?? loadAiChapterNotes(chapterId)?.timestampMarkers ?? [];
+              return markers.map((m) => `${m.timeLabel} ${m.topic}`.trim());
+            })(),
             notesDigest: (loadAiChapterNotes(chapterId)?.notes ?? '').slice(0, 4000),
           }),
         });
@@ -199,7 +228,7 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
           checkpoints: data.checkpoints,
           modelUsed: data.modelUsed,
         };
-        saveCachedVideoQuiz(chapterId, payload);
+        saveCachedVideoQuiz(chapterId, payload, sliceKey);
         setQuizPayload(payload);
       } catch (err) {
         setQuizError(
@@ -209,20 +238,23 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
         setLoadingQuiz(false);
       }
     },
-    [chapterId, chapterName, subjectId, subjName, videoId]
+    [chapterId, chapterName, subjectId, subjName, videoId, sliceStartSec, sliceEndSec, sliceLabel, sliceKey, goalId]
   );
 
-  // Reset checkpoint progress when video changes & auto-fetch AI topic checkpoints
+  // Reset checkpoint progress when video or goal slice changes & auto-fetch AI topic checkpoints
   useEffect(() => {
     triggeredIdsRef.current = new Set();
+    sliceDoneRef.current = false;
+    startedRef.current = false;
+    setSliceDone(false);
     setCompletedIds({});
     setActiveCheckpoint(null);
     setAnswersByQId({});
     setDurationSec(0);
-    setCurrentSec(0);
-    setQuizPayload(loadCachedVideoQuiz(chapterId, videoId));
+    setCurrentSec(sliceStartSec);
+    setQuizPayload(loadCachedVideoQuiz(chapterId, videoId, sliceKey));
     void fetchCheckpoints(false, 0);
-  }, [chapterId, videoId, fetchCheckpoints]);
+  }, [chapterId, videoId, sliceStartSec, sliceKey, fetchCheckpoints]);
 
   // Mount YouTube IFrame Player API for live playback tracking + auto-pause at topic transitions
   useEffect(() => {
@@ -268,12 +300,26 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
               const dur = player.getDuration?.() ?? 0;
               if (dur > 0) setDurationSec(Math.round(dur));
               if (pendingSeekSecRef.current !== null) {
+                // Explicit timestamp jump from notes / PDF preview wins over the slice start.
                 const seekTarget = pendingSeekSecRef.current;
                 pendingSeekSecRef.current = null;
                 player.seekTo?.(seekTarget, true);
                 player.playVideo?.();
                 setCurrentSec(seekTarget);
                 clearPendingVideoTimestampJump();
+              } else if (sliceStartSec > 0 && !startedRef.current) {
+                // Start the video at the time written in today's goal.
+                startedRef.current = true;
+                player.seekTo?.(sliceStartSec, true);
+                player.playVideo?.();
+                setTimeout(() => {
+                  try {
+                    player.seekTo?.(sliceStartSec, true);
+                  } catch {
+                    // ignore
+                  }
+                }, 350);
+                setCurrentSec(sliceStartSec);
               }
             },
           },
@@ -289,18 +335,53 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
           if (dur > 0) setDurationSec(Math.round(dur));
           if (cur >= 0) setCurrentSec(Math.round(cur));
 
+          // End the video automatically when the goal watch window is finished.
+          if (
+            hasSliceEnd &&
+            sliceEndSec !== null &&
+            cur >= sliceEndSec - 0.4 &&
+            !sliceDoneRef.current
+          ) {
+            sliceDoneRef.current = true;
+            p.pauseVideo?.();
+            try {
+              p.seekTo?.(sliceEndSec, true);
+            } catch {
+              // ignore seek errors near the end
+            }
+            setCurrentSec(Math.round(sliceEndSec));
+            setSliceDone(true);
+            soundEngine.play('milestone');
+            onGoalCompleteRef.current?.();
+            return;
+          }
+
+          if (sliceDoneRef.current) return;
+
           // YT.PlayerState.PLAYING === 1
           if (pState === 1 && dur > 20) {
-            const payload = loadCachedVideoQuiz(chapterId, videoId);
+            const payload = loadCachedVideoQuiz(chapterId, videoId, sliceKey);
             if (!payload?.checkpoints?.length) return;
 
             for (const cp of payload.checkpoints) {
               if (triggeredIdsRef.current.has(cp.id)) continue;
-              const triggerSec =
+              let triggerSec =
                 cp.triggerSeconds && cp.triggerSeconds > 10 && cp.triggerSeconds < dur - 5
                   ? cp.triggerSeconds
                   : Math.max(12, Math.round((cp.triggerPercent / 100) * dur));
+              if (sliceKey) {
+                const minTrigger = sliceStartSec > 0 ? sliceStartSec + 5 : 12;
+                const maxTrigger = hasSliceEnd ? (sliceEndSec as number) - 2 : dur - 5;
+                if (triggerSec < minTrigger || triggerSec > maxTrigger) {
+                  // Keep the quiz inside the watched window if the video timing drifted.
+                  triggerSec = Math.max(
+                    minTrigger,
+                    Math.min(maxTrigger, Math.round(minTrigger + ((cp.triggerPercent / 100) * (maxTrigger - minTrigger))))
+                  );
+                }
+              }
 
+              // Quiz pops up only after the player reaches the exact playback second.
               if (cur >= triggerSec) {
                 triggeredIdsRef.current.add(cp.id);
                 p.pauseVideo?.();
@@ -311,7 +392,7 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
               }
             }
           }
-        }, 800);
+        }, 500);
       } catch {
         if (!cancelled) setYtApiFailed(true);
       }
@@ -330,7 +411,7 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
       }
       playerRef.current = null;
     };
-  }, [chapterId, videoId]);
+  }, [chapterId, videoId, sliceStartSec, sliceEndSec, hasSliceEnd, sliceKey]);
 
   const openCheckpointQuiz = (cp: VideoCheckpoint, seekToCheckpoint = false) => {
     soundEngine.play('tap');
@@ -469,6 +550,47 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
           )}
         </div>
 
+        {/* Goal watch window finished: the video stopped by itself */}
+        {sliceDone && !activeCheckpoint && (
+          <div className="absolute inset-0 z-20 flex flex-col items-center justify-center gap-3 bg-black/80 px-4 text-center backdrop-blur-[40%]">
+            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-white/60">
+              Goal watch window finished
+            </p>
+            <h4 className="font-display text-base font-bold text-white sm:text-lg">
+              {sliceLabel ? `Watched ${sliceLabel}` : 'Goal video completed'}
+            </h4>
+            <p className="max-w-sm text-xs leading-relaxed text-white/70">
+              The video stopped at the end time of this goal. Your notes part is saved in Mastery.
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  soundEngine.play('tap');
+                  sliceDoneRef.current = false;
+                  setSliceDone(false);
+                  playerRef.current?.seekTo?.(sliceStartSec, true);
+                  playerRef.current?.playVideo?.();
+                }}
+                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-xl bg-white px-3.5 text-xs font-bold text-black hover:bg-white/90 cursor-pointer"
+              >
+                <Play className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Watch Again</span>
+              </button>
+              {onOpenRevisionNotes && (
+                <button
+                  type="button"
+                  onClick={onOpenRevisionNotes}
+                  className="inline-flex min-h-[38px] items-center gap-1.5 rounded-xl border border-white/25 bg-white/10 px-3.5 text-xs font-semibold text-white hover:bg-white/20 cursor-pointer"
+                >
+                  <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>Open AI Notes</span>
+                </button>
+              )}
+            </div>
+          </div>
+        )}
+
         {/* Blocking quiz layer: the lecture cannot be touched until it is answered */}
         {activeCheckpoint && (
           <div
@@ -481,7 +603,10 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/12 px-3 py-2">
               <div className="min-w-0">
                 <p className="font-mono text-[9px] uppercase tracking-wider text-white/55">
-                  Lecture Paused · Checkpoint Quiz
+                  Lecture Paused at {formatSecLabel(currentSec)}
+                  {activeCheckpoint.triggerSeconds
+                    ? ` · Quiz set for ${formatSecLabel(activeCheckpoint.triggerSeconds)}`
+                    : ''}
                 </p>
                 <h4 className="truncate font-display text-xs font-bold text-white sm:text-sm">
                   {activeCheckpoint.topicTitle}
@@ -513,9 +638,9 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
                         if (answered) {
                           if (isCorrect) {
                             btnStyle =
-                              'border-emerald-400 bg-emerald-500/25 text-emerald-50 font-semibold';
+                              'border-white bg-white text-black font-semibold';
                           } else if (isSelected) {
-                            btnStyle = 'border-rose-400 bg-rose-500/25 text-rose-50';
+                            btnStyle = 'border-white/60 bg-white/20 text-white line-through';
                           } else {
                             btnStyle = 'border-white/10 opacity-50 text-white';
                           }
@@ -582,8 +707,8 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
               <Target className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               <span>AI Topic Transition Quizzes</span>
               {quizPayload?.hasYouTubeTopics && (
-                <span className="rounded-md bg-emerald-500/15 px-1.5 py-0.5 font-mono text-[10px] text-emerald-700 dark:text-emerald-300">
-                  YT Chapters Synced
+                <span className="rounded-md border border-[#1E1C19]/15 px-1.5 py-0.5 font-mono text-[10px] text-[#4B453B] dark:border-[#DCD3C4]/20 dark:text-[#CEC5B6]">
+                  Timed to video
                 </span>
               )}
             </div>
@@ -637,7 +762,7 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
         </div>
 
         {quizError && (
-          <div className="flex items-center gap-2 rounded-lg border border-rose-500/25 bg-rose-500/10 px-2.5 py-1.5 text-[11px] text-rose-700 dark:text-rose-300">
+          <div className="flex items-center gap-2 rounded-lg border border-[#1E1C19]/20 bg-[#1E1C19]/5 px-2.5 py-1.5 text-[11px] text-[#4B453B] dark:border-[#DCD3C4]/20 dark:bg-[#DCD3C4]/5 dark:text-[#CEC5B6]">
             <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <span>{quizError}</span>
           </div>
@@ -669,9 +794,9 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
                     isOpen
                       ? 'border-[#181715] bg-[#181715] text-[#F6F3EC] dark:border-[#DCD3C4] dark:bg-[#DCD3C4] dark:text-[#0B0B0C]'
                       : status === 'passed'
-                      ? 'border-emerald-600/35 bg-emerald-500/10 text-[#181715] dark:text-[#F3EFE7]'
+                      ? 'border-[#181715]/60 bg-[#181715]/10 text-[#181715] dark:border-[#DCD3C4]/60 dark:bg-[#DCD3C4]/10 dark:text-[#F3EFE7]'
                       : status === 'weak'
-                      ? 'border-amber-500/40 bg-amber-500/10 text-[#181715] dark:text-[#F3EFE7]'
+                      ? 'border-[#181715]/30 bg-[#181715]/5 text-[#181715] dark:border-[#DCD3C4]/30 dark:bg-[#DCD3C4]/5 dark:text-[#F3EFE7]'
                       : 'border-[#1E1C19]/15 bg-[#FAF8F4]/55 text-[#181715] hover:bg-[#EDE8DF] dark:border-[#DCD3C4]/15 dark:bg-[#181715]/65 dark:text-[#EDE8DF]'
                   }`}
                 >
@@ -683,9 +808,9 @@ export const InteractiveStudyVideoPlayer: React.FC<InteractiveStudyVideoPlayerPr
                   </div>
                   <span className="shrink-0">
                     {status === 'passed' ? (
-                      <CheckCircle2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
+                      <CheckCircle2 className="h-4 w-4" />
                     ) : status === 'weak' ? (
-                      <AlertCircle className="h-4 w-4 text-amber-600 dark:text-amber-400" />
+                      <AlertCircle className="h-4 w-4" />
                     ) : (
                       <Play className="h-3.5 w-3.5 opacity-75" />
                     )}

@@ -18,6 +18,7 @@ import {
 } from './server/aiBankStore.ts';
 import { CHAPTER_MAP, SUBJECT_MAP } from './src/data/curriculum.ts';
 import { findBestMatchingChapter, getCurriculumIndexText } from './src/utils/chapterMatcher.ts';
+import { formatFormulaSymbols } from './src/utils/mathFormat.ts';
 import type { BankMcqQuestion, BankPyqQuestion, SubjectId } from './src/types/study.ts';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -1541,19 +1542,29 @@ async function startServer() {
     const videoWeaknesses = Array.isArray(req.body?.videoWeaknesses)
       ? req.body.videoWeaknesses.slice(0, 12)
       : [];
+    const sliceStartSec = Math.max(0, Math.round(Number(req.body?.sliceStartSec) || 0));
+    const sliceEndSec = Math.max(0, Math.round(Number(req.body?.sliceEndSec) || 0));
+    const hasSlice = sliceEndSec > sliceStartSec;
+    const sliceLabel = clampInput(req.body?.sliceLabel, 60);
+    const partNumber = Math.max(1, Math.round(Number(req.body?.partNumber) || 1));
+    const goalTitle = clampInput(req.body?.goalTitle, 140);
 
     const ytContext = videoId
       ? await fetchYouTubeVideoContext(videoId)
       : { title: '', authorName: '', topics: [], descriptionSnippet: '' };
 
     const resolvedVideoTitle = ytContext.title || rawVideoTitle;
+    const inSlice = (seconds: number) =>
+      !hasSlice || (seconds >= sliceStartSec && seconds <= sliceEndSec);
     const mergedVideoTopics = Array.from(
       new Set([
-        ...ytContext.topics.map((t) => {
-          const mins = Math.floor(t.seconds / 60);
-          const secs = t.seconds % 60;
-          return `${mins}:${String(secs).padStart(2, '0')} ${t.label}`;
-        }),
+        ...ytContext.topics
+          .filter((t) => inSlice(t.seconds))
+          .map((t) => {
+            const mins = Math.floor(t.seconds / 60);
+            const secs = t.seconds % 60;
+            return `${mins}:${String(secs).padStart(2, '0')} ${t.label}`;
+          }),
         ...clientVideoTopics,
       ])
     ).slice(0, 16);
@@ -1568,31 +1579,60 @@ async function startServer() {
       .filter(Boolean)
       .join('\n');
 
+    const sliceInstruction = hasSlice
+      ? `WATCH WINDOW RULE (STRICT): The student's daily goal only watches the video from ${formatDurationShort(
+          sliceStartSec
+        )} to ${formatDurationShort(
+          sliceEndSec
+        )}${
+          sliceLabel ? ` (goal slice: "${sliceLabel}")` : ''
+        }. Make notes ONLY for the lecture content inside this ${formatDurationShort(
+          sliceStartSec
+        )}–${formatDurationShort(
+          sliceEndSec
+        )} window. Do NOT cover topics that appear before ${formatDurationShort(
+          sliceStartSec
+        )} or after ${formatDurationShort(
+          sliceEndSec
+        )} in the video. Every timestamp marker must sit between ${sliceStartSec} and ${sliceEndSec} seconds.`
+      : '';
+
     const prompt = [
-      `Create complete, high-yield CBSE Class 10 Board Exam Revision Notes (suitable for PDF study notes) derived from the attached lecture video plus NCERT board additions for "${chapterName}" (${subjectName}).`,
+      `Create detailed CBSE Class 10 Board Exam study notes for "${chapterName}" (${subjectName}). This is saved as Part ${partNumber}${
+        goalTitle ? ` of today's goal "${goalTitle}"` : ''}.`,
+      sliceInstruction,
       ncertContext ? `NCERT & Chapter Syllabus Context:\n${ncertContext}` : '',
       resolvedVideoTitle
         ? `Attached Lecture Video: "${resolvedVideoTitle}"${ytContext.authorName ? ` by ${ytContext.authorName}` : ''}`
         : '',
       mergedVideoTopics.length > 0
-        ? `Lecture Video Sections & Timestamped Topics:\n${mergedVideoTopics.join('\n')}`
+        ? `Lecture Video Sections & Timestamped Topics:${
+            hasSlice ? ' (only use topics inside the watch window)' : ''}\n${mergedVideoTopics.join('\n')}`
         : '',
-      ytContext.descriptionSnippet
+      ytContext.descriptionSnippet && !hasSlice
         ? `Attached Video Lecture Notes & Description Context:\n${ytContext.descriptionSnippet}`
         : '',
       weaknessSummary
-        ? `Student's In-Video Quiz Weaknesses (MUST include a dedicated repair section explaining these clearly):\n${weaknessSummary}`
+        ? `Student's In-Video Quiz Weaknesses (MUST include a short repair section explaining these clearly):\n${weaknessSummary}`
         : '',
       existingNotes ? `Student's Personal Scratch Notes & Keywords to weave in:\n${existingNotes}` : '',
-      `Writing style rules: Write clean readable Unicode math (e.g., x², √, π, θ, °, ×, ÷, →, ≥) instead of raw LaTeX dollar signs or code backticks so it exports cleanly to PDF.`,
+      `Writing style rules (MUST FOLLOW):`,
+      `- Use very simple English. Write short sentences like a friendly teacher. Explain every term in plain words.`,
+      `- Make the notes detailed and complete: define each concept, show the full step-by-step method, give at least one solved example, and list key points to remember.`,
+      `- Structure clearly: short sections with headings, bullet points, numbered steps, and bold key terms.`,
+      `- Math symbols: write clean Unicode symbols such as x², ³, √, π, θ, °, ×, ÷, →, ≥, ≤, ≠. NEVER write caret powers like "2^2" or raw LaTeX such as \\frac, \\sqrt, \\pi or dollar signs. Write 2² instead of 2^2, and write H₂O instead of H_2O.`,
       `Return valid JSON matching the schema with:`,
-      `1. "notesMarkdown": Full Markdown revision notes using sections:\n### 1. Core Concepts & Video Lecture Breakdown\n### 2. Essential Formulas, Equations, Theorems & Key Terms\n### 3. NCERT Focus & Top Board PYQ Patterns\n${
+      `1. "notesMarkdown": Full Markdown notes (use "##" and "###" headings, no Part number repeated) with these sections:\n## What This Video Covers (in simple words)\n## Concept 1: ... (repeat for each concept, each with definition, simple explanation, solved example and board-exam tip)\n## Formulas, Equations & Key Terms (with what each symbol means)\n## NCERT Focus & Board PYQ Patterns\n${
         weaknessSummary
-          ? '### 4. Personalized Weakness Repair (Fixing Your Video Quiz Mistakes)'
-          : '### 4. High-Yield Traps & Common Mistakes to Avoid'
-      }\n### 5. 60-Second Last-Minute Board Revision Checklist`,
-      `2. "aiAdditions": Concise bulleted AI-curated CBSE board additions, examiner marking keywords, and 2-3 expected 3/5-mark twist questions beyond the video.`,
-      `3. "timestampMarkers": Up to 10 key video timestamp markers ({ seconds, timeLabel, topic, takeaway }). Use the exact YouTube timestamps above when available; otherwise estimate realistic lecture timeline markers (0:00, 10:00, 22:00...) matching the video flow.`,
+          ? '## Fix Your Quiz Mistakes'
+          : '## Common Mistakes to Avoid'
+      }\n## Quick Revision Checklist`,
+      `2. "aiAdditions": Short bulleted examiner tips, marking keywords, and 2-3 expected 3/5-mark twist questions beyond the video.`,
+      `3. "timestampMarkers": Up to 10 key video timestamp markers ({ seconds, timeLabel, topic, takeaway })${
+        hasSlice
+          ? ` inside the watched window ${sliceStartSec}–${sliceEndSec} seconds only`
+          : ''
+      }. Use the exact YouTube timestamps above when available; otherwise estimate realistic lecture timeline markers (0:00, 10:00, 22:00...) matching the video flow.`,
     ]
       .filter(Boolean)
       .join('\n\n');
@@ -1603,7 +1643,7 @@ async function startServer() {
         contents: prompt,
         config: {
           systemInstruction:
-            'You are an expert CBSE Class 10 board topper mentor. Synthesize both the attached YouTube video lecture breakdown/notes and NCERT syllabus additions into structured JSON containing crisp Markdown notes, high-yield examiner AI additions, and clickable lecture timestamp markers.',
+            'You are an expert CBSE Class 10 board topper mentor. Write very simple, clear and detailed study notes in JSON. Cover ONLY the lecture content inside the student\'s watch window when one is given. Use Unicode math symbols (2², √, π) and never caret powers like 2^2.',
           responseMimeType: 'application/json',
           responseSchema: {
             type: Type.OBJECT,
@@ -1675,18 +1715,22 @@ async function startServer() {
             : null;
         })
         .filter((x): x is NonNullable<typeof x> => x !== null)
+        .filter((m) => inSlice(m.seconds))
         .slice(0, 12);
 
+      const cleanedNotes = formatFormulaSymbols((parsed.notesMarkdown ?? genResp.text ?? '').trim());
       res.json({
-        notes: (parsed.notesMarkdown ?? genResp.text ?? '').trim() || 'No notes generated.',
-        aiAdditions: clampInput(parsed.aiAdditions, 2500),
-        timestampMarkers: normalizedMarkers.length > 0 ? normalizedMarkers : fallbackMarkers,
+        notes: cleanedNotes || 'No notes generated.',
+        aiAdditions: formatFormulaSymbols(clampInput(parsed.aiAdditions, 2500)),
+        timestampMarkers: normalizedMarkers.length > 0 ? normalizedMarkers : fallbackMarkers.filter((m) => inSlice(m.seconds)),
         generatedAt: new Date().toISOString(),
         modelUsed,
         fallbackSwitched,
         videoInspected: Boolean(
           resolvedVideoTitle || ytContext.descriptionSnippet || mergedVideoTopics.length > 0
         ),
+        partNumber,
+        sliceLabel: sliceLabel || undefined,
         videoMeta: {
           videoId: videoId || undefined,
           title: resolvedVideoTitle,
@@ -2517,6 +2561,12 @@ async function startServer() {
       0,
       Math.min(21600, Math.round(Number(req.body?.durationSeconds) || 0))
     );
+    const qSliceStartSec = Math.max(0, Math.round(Number(req.body?.sliceStartSec) || 0));
+    const qSliceEndSec = Math.max(0, Math.round(Number(req.body?.sliceEndSec) || 0));
+    const qHasSlice = qSliceEndSec > qSliceStartSec;
+    const qSliceLabel = clampInput(req.body?.sliceLabel, 60);
+    const qWindowMin = qSliceStartSec + 15;
+    const qWindowMax = qHasSlice ? Math.max(qWindowMin + 15, qSliceEndSec - 5) : 0;
 
     const ytContext = videoId
       ? await fetchYouTubeVideoContext(videoId)
@@ -2546,7 +2596,11 @@ async function startServer() {
 
     const notesDigest = clampInput(req.body?.notesDigest, 2400);
 
-    const meaningfulTopics = ytContext.topics.filter((t) => t.seconds >= 20);
+    const inQuizSlice = (seconds: number) =>
+      !qHasSlice || (seconds >= qSliceStartSec && seconds <= qSliceEndSec);
+    const meaningfulTopics = ytContext.topics.filter(
+      (t) => t.seconds >= 20 && inQuizSlice(t.seconds)
+    );
     const hasYouTubeTopics = meaningfulTopics.length >= 2;
 
     const topicHintLines = hasYouTubeTopics
@@ -2561,6 +2615,15 @@ async function startServer() {
       ytContext.title ? `YouTube Video Title: "${ytContext.title}"` : '',
       ytContext.authorName ? `Channel: ${ytContext.authorName}` : '',
       durationSeconds > 0 ? `Video Duration: ${durationSeconds} seconds` : '',
+      qHasSlice
+        ? `The student's goal only watches the video from ${formatDurationShort(
+            qSliceStartSec
+          )} to ${formatDurationShort(
+            qSliceEndSec
+          )} (seconds ${qSliceStartSec} to ${qSliceEndSec})${
+            qSliceLabel ? `, slice "${qSliceLabel}"` : ''
+          }. Place ALL checkpoints inside this window, in playback order. triggerSeconds must be between ${qWindowMin} and ${qWindowMax} seconds.`
+        : '',
       notesTimelineLines
         ? `Lecture Timeline From The Student's Notes (authoritative):\n${notesTimelineLines}\nPlace every checkpoint on one of these timestamps.`
         : '',
@@ -2573,9 +2636,10 @@ async function startServer() {
         : '',
       `Rules:`,
       `- Return exactly 3 checkpoints ordered chronologically.`,
-      `- Each checkpoint needs: id, topicTitle (concise 3-7 words), triggerPercent (integer between 15 and 92), optional triggerSeconds (positive integer if aligned to extracted timestamp, else 0), and 2 crisp CBSE Class 10 MCQs in questions.`,
-      `- Each MCQ needs: id, questionText, options (exact array of 4 concise choices), correctIndex (0..3), and a 1-2 line board-exam explanation.`,
-      `- The player pauses the video at triggerSeconds and blocks playback until the quiz is answered, so keep triggers inside the lecture.`,
+      `- Each checkpoint needs: id, topicTitle (concise 3-7 words), triggerPercent (integer between 15 and 92), triggerSeconds (EXACT playback second where the quiz pops up over the video, aligned to the lecture timeline), and 2 crisp CBSE Class 10 MCQs in questions.`,
+      `- Each MCQ needs: id, questionText, options (exact array of 4 concise choices), correctIndex (0..3), and a 1-2 line board-exam explanation. Use simple English.`,
+      `- The player pauses the video exactly at triggerSeconds and shows the quiz over the video, so keep triggers inside the watched window and spaced apart.`,
+      `- Write math with Unicode symbols like 2², √, π, not caret powers like 2^2.`,
     ]
       .filter(Boolean)
       .join('\n\n');
@@ -2638,21 +2702,36 @@ async function startServer() {
           timelinePoints.length > 0
             ? timelinePoints[Math.min(cpIdx, timelinePoints.length - 1)]
             : null;
-        const triggerSeconds =
+        const rawTrigger =
           Number.isFinite(secsRaw) && secsRaw > 10
             ? Math.round(secsRaw)
             : timelineMatch && timelineMatch.seconds > 10
             ? timelineMatch.seconds
             : undefined;
+        const triggerSeconds = qHasSlice
+          ? Math.max(
+              qWindowMin,
+              Math.min(
+                qWindowMax,
+                rawTrigger ??
+                  Math.round(qSliceStartSec + ((cpIdx + 1) / (rawCheckpoints.length + 1)) * (qSliceEndSec - qSliceStartSec))
+              )
+            )
+          : rawTrigger;
         const qs = Array.isArray(cp?.questions) ? cp.questions : [];
         return {
           id: clampInput(cp?.id, 40) || `cp-${cpIdx + 1}-${Date.now()}`,
-          topicTitle: clampInput(cp?.topicTitle, 100) || `Topic Checkpoint ${cpIdx + 1}`,
+          topicTitle:
+            formatFormulaSymbols(clampInput(cp?.topicTitle, 100)) ||
+            `Topic Checkpoint ${cpIdx + 1}`,
           triggerPercent,
           ...(triggerSeconds ? { triggerSeconds } : {}),
           questions: qs.slice(0, 3).map((q: any, qIdx: number) => {
             const opts = Array.isArray(q?.options)
-              ? q.options.map((o: unknown) => clampInput(o, 180)).filter(Boolean).slice(0, 4)
+              ? q.options
+                  .map((o: unknown) => formatFormulaSymbols(clampInput(o, 180)))
+                  .filter(Boolean)
+                  .slice(0, 4)
               : [];
             while (opts.length < 4) {
               opts.push(`Option ${opts.length + 1}`);
@@ -2660,10 +2739,14 @@ async function startServer() {
             const cIdx = Math.max(0, Math.min(3, Math.round(Number(q?.correctIndex) || 0)));
             return {
               id: clampInput(q?.id, 48) || `vq-${cpIdx + 1}-${qIdx + 1}`,
-              questionText: clampInput(q?.questionText, 400) || `Check-in question ${qIdx + 1}`,
+              questionText:
+                formatFormulaSymbols(clampInput(q?.questionText, 400)) ||
+                `Check-in question ${qIdx + 1}`,
               options: opts,
               correctIndex: cIdx,
-              explanation: clampInput(q?.explanation, 400) || 'Review this CBSE concept carefully.',
+              explanation:
+                formatFormulaSymbols(clampInput(q?.explanation, 400)) ||
+                'Review this CBSE concept carefully.',
             };
           }),
         };

@@ -1,5 +1,6 @@
 import React from 'react';
 import katex from 'katex';
+import { formatFormulaSymbols } from '../utils/mathFormat';
 
 interface MarkdownTextProps {
   text: string;
@@ -113,12 +114,20 @@ function renderInline(line: string, keyPrefix: string, inverted: boolean): React
   );
 }
 
+function normalizeMarkdownText(text: string): string {
+  // Keep $...$ / $$...$$ math blocks for KaTeX; fix caret powers (2^2 -> 2²) everywhere else.
+  const parts = (text || '').split(/(\$\$[^$]+\$\$|\$[^$\n]+\$)/g);
+  return parts
+    .map((part, idx) => (idx % 2 === 1 ? part : formatFormulaSymbols(part)))
+    .join('');
+}
+
 export const MarkdownText: React.FC<MarkdownTextProps> = ({
   text,
   className = '',
   inverted = false,
 }) => {
-  const lines = (text || '').replace(/\r\n/g, '\n').split('\n');
+  const lines = normalizeMarkdownText(text || '').replace(/\r\n/g, '\n').split('\n');
   const blocks: React.ReactNode[] = [];
   let i = 0;
 

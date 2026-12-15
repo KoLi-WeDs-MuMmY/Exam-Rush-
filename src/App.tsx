@@ -8,6 +8,7 @@ import { AlertCircle, Flame, RotateCcw, X } from 'lucide-react';
 import { useHardwareBack } from './hooks/useHardwareBack';
 import { AiMentorDrawer } from './components/AiMentorDrawer';
 import { BackupModal } from './components/BackupModal';
+import { Background3D } from './components/Background3D';
 import { ChapterGuideModal } from './components/ChapterGuideModal';
 import { ChapterMatrixView } from './components/ChapterMatrixView';
 import { DynamicIslandTimer } from './components/DynamicIslandTimer';
@@ -714,15 +715,8 @@ const CommandWorkspace: React.FC = () => {
   return (
     <>
       <div className="no-print relative min-h-screen overflow-x-hidden bg-[var(--bg-main)] text-[var(--text-main)]">
-        {/* Luminous theme-reactive ambient depth orbs for 3D liquid glass refraction */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
-        >
-          <div className="ambient-orb-1 absolute -left-24 -top-24 h-[420px] w-[420px] rounded-full blur-[125px]" />
-          <div className="ambient-orb-2 absolute -bottom-28 -right-24 h-[460px] w-[460px] rounded-full blur-[135px]" />
-          <div className="ambient-orb-1 absolute left-1/2 top-1/3 h-[280px] w-[280px] -translate-x-1/2 rounded-full opacity-40 blur-[140px]" />
-        </div>
+        {/* Animated 3D liquid glass background (theme colours only) */}
+        <Background3D />
 
         <DynamicIslandTimer onReturnToTimer={handleReturnToTimer} />
 
@@ -759,9 +753,9 @@ const CommandWorkspace: React.FC = () => {
         {/* Schedule Change Undo Banner */}
         {lastScheduleUndo && (
           <div className="mx-auto mt-3 max-w-[1280px] px-4 sm:px-6">
-            <div className="glass-surface-subtle flex flex-wrap items-center justify-between gap-2.5 border border-amber-500/30 px-4 py-2.5 text-xs text-[#181715] dark:text-[#EDE8DF]">
+            <div className="glass-surface-subtle flex flex-wrap items-center justify-between gap-2.5 px-4 py-2.5 text-xs text-[#181715] dark:text-[#EDE8DF]">
               <div className="flex items-center gap-2 min-w-0">
-                <RotateCcw className="h-3.5 w-3.5 shrink-0 text-amber-700 dark:text-amber-300" aria-hidden="true" />
+                <RotateCcw className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                 <span className="truncate font-medium">
                   Schedule updated: {lastScheduleUndo.label}
                 </span>

@@ -32,6 +32,11 @@ import {
   seedInitialSubcollectionsInCloud,
   upsertUserProfile,
 } from '../firebase/studySync';
+import { fetchAiNotesFromCloud, saveAiNotesToCloud } from '../firebase/aiNotesSync';
+import {
+  AI_NOTES_UPDATED_EVENT,
+  exportAiNotesSyncPayload,
+} from '../utils/aiChapterNotes';
 import {
   AppState,
   AuraPresetId,
@@ -679,6 +684,7 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({
 
   const userRef = useRef<User | null>(null);
   userRef.current = user;
+  const aiNotesCloudExistsRef = useRef(false);
 
   const [realTodayDate, setRealTodayDate] = useState<string>(() =>
     getInitialActiveDate()
@@ -807,6 +813,38 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({
     }
   }, [stampSynced]);
 
+  const flushAiNotesCloud = useCallback(async (uid?: string) => {
+    const targetUid = uid ?? userRef.current?.uid;
+    if (!targetUid) return;
+    try {
+      const payloadString = JSON.stringify(exportAiNotesSyncPayload());
+      await saveAiNotesToCloud(targetUid, payloadString, aiNotesCloudExistsRef.current);
+      aiNotesCloudExistsRef.current = true;
+    } catch {
+      // Local AI notes stay safe even if the cloud write fails.
+    }
+  }, []);
+
+  // Save AI notes parts, weaknesses and quiz cache to the signed-in account.
+  useEffect(() => {
+    if (!authReady || !user) return;
+    if (!aiNotesCloudExistsRef.current) {
+      aiNotesCloudExistsRef.current = false;
+    }
+    let timer: number | null = null;
+    const onNotesUpdated = () => {
+      if (timer !== null) window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        void flushAiNotesCloud(user.uid);
+      }, 1200);
+    };
+    window.addEventListener(AI_NOTES_UPDATED_EVENT, onNotesUpdated);
+    return () => {
+      window.removeEventListener(AI_NOTES_UPDATED_EVENT, onNotesUpdated);
+      if (timer !== null) window.clearTimeout(timer);
+    };
+  }, [authReady, user, flushAiNotesCloud]);
+
   // Subscribe to Firebase Auth & execute zero-data-loss hydration on sign-in
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, async (nextUser) => {
@@ -827,6 +865,8 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({
 
       try {
         await upsertUserProfile(nextUser);
+        // Pull saved AI notes (Part 1, 2...), weaknesses and quizzes for this account first.
+        aiNotesCloudExistsRef.current = await fetchAiNotesFromCloud(nextUser.uid);
         const cloud = await fetchUserCloudData(nextUser.uid);
 
         if (!cloud.studyState) {
@@ -843,6 +883,7 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({
           markPendingLocalSync(false);
           hasHydratedCloudRef.current = true;
           stampSynced();
+          void flushAiNotesCloud(nextUser.uid);
         } else {
           // Case B: Returning cloud user — load cloud & non-destructively merge unsynced local work
           cloudDocExistsRef.current = true;
@@ -902,6 +943,8 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({
           markPendingLocalSync(false);
           hasHydratedCloudRef.current = true;
           stampSynced();
+          // Upload merged AI notes so this account always has every part.
+          void flushAiNotesCloud(nextUser.uid);
         }
       } catch (err) {
         hasHydratedCloudRef.current = false;

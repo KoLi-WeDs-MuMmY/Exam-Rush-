@@ -59,6 +59,11 @@ export const AiChapterNotesPanel: React.FC<AiChapterNotesPanelProps> = ({
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
   const [appended, setAppended] = useState(false);
+  const [activePartId, setActivePartId] = useState<string | null>(null);
+  const activePart =
+    savedEntry?.parts?.find((p) => p.id === activePartId) ??
+    savedEntry?.parts?.[savedEntry.parts.length - 1] ??
+    null;
 
   useEffect(() => {
     const syncLocal = () => {
@@ -142,7 +147,7 @@ export const AiChapterNotesPanel: React.FC<AiChapterNotesPanelProps> = ({
             )}
           </div>
           <p className="mt-1 text-xs leading-relaxed text-[#6B6254] dark:text-[#9D9384]">
-            Combines NCERT concepts, PYQ traps, your notes{videoId ? ', and attached YouTube lecture notes + quiz weak spots' : ''}.
+            Simple English notes in parts (Part 1, Part 2...). Each new part is saved in Mastery → Notes Directory.
           </p>
         </div>
 
@@ -181,7 +186,7 @@ export const AiChapterNotesPanel: React.FC<AiChapterNotesPanelProps> = ({
             ) : savedEntry ? (
               <>
                 <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>Regenerate Notes</span>
+                <span>Add Next Part</span>
               </>
             ) : (
               <>
@@ -206,9 +211,9 @@ export const AiChapterNotesPanel: React.FC<AiChapterNotesPanelProps> = ({
       </div>
 
       {weaknesses.length > 0 && (
-        <div className="rounded-xl border border-amber-500/25 bg-amber-500/8 px-3 py-2 text-xs">
+        <div className="rounded-xl border border-[#1E1C19]/15 bg-[#FAF8F4]/70 px-3 py-2 text-xs dark:border-[#DCD3C4]/18 dark:bg-[#121110]/70">
           <div className="flex items-center justify-between gap-2">
-            <span className="font-semibold text-amber-900 dark:text-amber-200">
+            <span className="font-semibold text-[#181715] dark:text-[#F3EFE7]">
               Weaknesses logged from video checkpoints:
             </span>
             <button
@@ -295,9 +300,33 @@ export const AiChapterNotesPanel: React.FC<AiChapterNotesPanelProps> = ({
             </div>
           </div>
 
-          {savedEntry.timestampMarkers && savedEntry.timestampMarkers.length > 0 && (
+          {savedEntry.parts && savedEntry.parts.length > 0 && (
             <div className="flex flex-wrap items-center gap-1.5">
-              {savedEntry.timestampMarkers.map((m) => (
+              {savedEntry.parts.map((p) => {
+                const active = activePart?.id === p.id;
+                return (
+                  <button
+                    key={p.id}
+                    type="button"
+                    onClick={() => {
+                      soundEngine.play('tap');
+                      setActivePartId(p.id);
+                    }}
+                    title={p.sliceLabel ? `Watch window ${p.sliceLabel}` : p.title}
+                    className={`min-h-[32px] rounded-xl px-2.5 text-[11px] font-semibold whitespace-nowrap cursor-pointer ${
+                      active ? 'stone-btn-primary' : 'stone-btn-ghost'
+                    }`}
+                  >
+                    {p.title}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+
+          {activePart?.timestampMarkers && activePart.timestampMarkers.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5">
+              {activePart.timestampMarkers.map((m) => (
                 <button
                   key={m.id}
                   type="button"
@@ -305,7 +334,7 @@ export const AiChapterNotesPanel: React.FC<AiChapterNotesPanelProps> = ({
                     soundEngine.play('tap');
                     requestVideoTimestampJump({
                       chapterId,
-                      videoId: savedEntry.videoId || videoId || undefined,
+                      videoId: activePart.videoId || savedEntry.videoId || videoId || undefined,
                       seconds: m.seconds,
                       topic: m.topic,
                     });
@@ -323,52 +352,13 @@ export const AiChapterNotesPanel: React.FC<AiChapterNotesPanelProps> = ({
             </div>
           )}
 
-          {savedEntry.aiAdditions && (
-            <div className="rounded-xl border border-amber-500/25 bg-amber-500/8 px-3 py-2 text-xs text-[#4B453B] dark:border-amber-400/25 dark:bg-amber-950/20 dark:text-[#CEC5B6]">
+          {activePart?.aiAdditions && (
+            <div className="rounded-xl border border-[#1E1C19]/15 bg-[#FAF8F4]/70 px-3 py-2 text-xs text-[#4B453B] dark:border-[#DCD3C4]/18 dark:bg-[#121110]/70 dark:text-[#CEC5B6]">
               <p className="font-semibold text-[#181715] dark:text-[#F3EFE7]">
                 AI Examiner Additions
               </p>
               <div className="mt-0.5">
-                <MarkdownText text={savedEntry.aiAdditions} />
-              </div>
-            </div>
-          )}
-
-          {savedEntry.timestampMarkers && savedEntry.timestampMarkers.length > 0 && (
-            <div className="flex flex-wrap items-center gap-1.5">
-              {savedEntry.timestampMarkers.map((m) => (
-                <button
-                  key={m.id}
-                  type="button"
-                  onClick={() => {
-                    soundEngine.play('tap');
-                    requestVideoTimestampJump({
-                      chapterId,
-                      videoId: savedEntry.videoId || videoId || undefined,
-                      seconds: m.seconds,
-                      topic: m.topic,
-                    });
-                  }}
-                  title={m.takeaway || m.topic}
-                  className="inline-flex min-h-[28px] items-center gap-1 rounded-lg border border-[#1E1C19]/15 bg-[#FAF8F4] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#181715] transition-colors hover:bg-[#181715] hover:text-[#F6F3EC] dark:border-[#DCD3C4]/20 dark:bg-[#121110] dark:text-[#EDE8DF] dark:hover:bg-[#DCD3C4] dark:hover:text-[#0B0B0C] cursor-pointer"
-                >
-                  <Play className="h-2.5 w-2.5 fill-current" aria-hidden="true" />
-                  <span>{m.timeLabel}</span>
-                  <span className="max-w-[140px] truncate font-sans font-medium">
-                    {m.topic}
-                  </span>
-                </button>
-              ))}
-            </div>
-          )}
-
-          {savedEntry.aiAdditions && (
-            <div className="rounded-xl border border-amber-500/25 bg-amber-500/8 px-3 py-2 text-xs text-[#4B453B] dark:border-amber-400/25 dark:bg-amber-950/20 dark:text-[#CEC5B6]">
-              <p className="font-semibold text-[#181715] dark:text-[#F3EFE7]">
-                AI Examiner Additions
-              </p>
-              <div className="mt-0.5">
-                <MarkdownText text={savedEntry.aiAdditions} />
+                <MarkdownText text={activePart.aiAdditions} />
               </div>
             </div>
           )}
@@ -378,7 +368,7 @@ export const AiChapterNotesPanel: React.FC<AiChapterNotesPanelProps> = ({
               compact ? 'max-h-[320px]' : 'max-h-[420px]'
             } overflow-y-auto rounded-xl border border-[#1E1C19]/10 bg-[#FAF8F4]/70 p-3.5 text-sm dark:border-[#DCD3C4]/12 dark:bg-[#0B0B0C]/60`}
           >
-            <MarkdownText text={savedEntry.notes} />
+            <MarkdownText text={activePart?.notes ?? savedEntry.notes} />
           </div>
         </div>
       ) : (

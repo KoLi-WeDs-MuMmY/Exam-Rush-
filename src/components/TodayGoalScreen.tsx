@@ -31,11 +31,12 @@ import {
   buildMasterySyncSummary,
   generateChapterNotesFromApi,
   getPendingVideoTimestampJump,
-  hasNotesForVideo,
+  hasNotesPartForGoal,
   loadAiChapterNotes,
   subscribeVideoTimestampJump,
 } from '../utils/aiChapterNotes';
 import { findBestMatchingChapter } from '../utils/chapterMatcher';
+import { parseGoalVideoSlice } from '../utils/mathFormat';
 import { requestPdfNotesPreview } from '../utils/pdfExport';
 import { downloadChapterNotesPdf } from '../utils/pdfNotesGenerator';
 import {
@@ -256,18 +257,26 @@ export const TodayGoalScreen: React.FC<TodayGoalScreenProps> = ({
         return;
       }
 
-      if (hasNotesForVideo(vid, notesKey)) {
+      const goalSlice = parseGoalVideoSlice(
+        targetBlk.videoSliceLabel,
+        targetBlk.targetOutput
+      );
+      if (hasNotesPartForGoal(notesKey, targetBlk.id, goalSlice?.label)) {
         setAutoNotesStatus('saved');
-        setAutoNotesMessage('AI Video PDF Notes logged & saved in Mastery.');
+        setAutoNotesMessage(
+          'Goal AI notes part is saved in Mastery → Notes Directory.'
+        );
         return;
       }
 
-      const lockKey = `${notesKey}::${vid}`;
+      const lockKey = `${notesKey}::${targetBlk.id}::${vid}`;
       if (inFlightNotesRef.current.has(lockKey)) return;
       inFlightNotesRef.current.add(lockKey);
       setAutoNotesStatus('checking');
       setAutoNotesMessage(
-        'Checking Video Notes Log -> Generating AI PDF notes with timestamp markers...'
+        goalSlice
+          ? `Generating simple AI notes for only ${goalSlice.label} of this goal...`
+          : 'Generating simple AI notes for this goal...'
       );
 
       try {
@@ -280,13 +289,19 @@ export const TodayGoalScreen: React.FC<TodayGoalScreenProps> = ({
           existingNotes: state.chapterProgress[notesKey]?.notes ?? '',
           videoId: vid,
           modelChoice: 'lite',
+          goalId: targetBlk.id,
+          goalTitle: targetBlk.chapterName,
+          sliceLabel: goalSlice?.label,
+          sliceStartSec: goalSlice?.startSec,
+          sliceEndSec: goalSlice?.endSec ?? null,
         });
         if (chMeta?.id) {
           updateChapterNotes(chMeta.id, buildMasterySyncSummary(entry));
         }
         setAutoNotesStatus('saved');
+        const savedPart = entry.parts?.[entry.parts.length - 1];
         setAutoNotesMessage(
-          'AI Video PDF Notes generated and saved to Mastery chapter vault.'
+          `${savedPart?.title ?? 'AI notes part'} saved in Mastery → Notes Directory.`
         );
       } catch {
         setAutoNotesStatus('error');
@@ -331,6 +346,15 @@ export const TodayGoalScreen: React.FC<TodayGoalScreenProps> = ({
   const savedVideoUrl = state.chapterProgress[videoKey]?.videoUrl ?? '';
   const videoId = extractYouTubeVideoId(savedVideoUrl);
   const notesLookupKey = effectiveChapterId ?? videoKey;
+  const goalSlice = parseGoalVideoSlice(blk.videoSliceLabel, blk.targetOutput);
+  const goalNotesEntry = loadAiChapterNotes(notesLookupKey);
+  const goalPartIndex = Math.max(
+    0,
+    (goalNotesEntry?.parts ?? []).findIndex(
+      (p) => p.goalId === blk.id || (goalSlice && p.sliceLabel === goalSlice.label)
+    )
+  );
+  const goalNotesPart = goalNotesEntry?.parts?.[goalPartIndex] ?? null;
 
   const handleToggleDoneWithNotesCheck = () => {
     const markingDone = !blk.completed;
@@ -560,7 +584,7 @@ export const TodayGoalScreen: React.FC<TodayGoalScreenProps> = ({
       </div>
 
       {/* Single Focused Goal Card */}
-      <article className={`surface-3d-elevated subject-aura-${blk.subjectId} p-4 sm:p-5 space-y-3`}>
+      <article className={`surface-3d-elevated liquid-glass-40 float-3d-slow p-4 sm:p-5 space-y-3`}>
         <div className="flex items-start justify-between gap-3">
           <div className="flex min-w-0 flex-1 items-start gap-2.5">
             <button
@@ -910,6 +934,7 @@ export const TodayGoalScreen: React.FC<TodayGoalScreenProps> = ({
                 <span className="text-xs font-medium text-[#6B6254] dark:text-[#BFB4A0]">
                   Goal YouTube One-Shot
                   {blk.videoSliceLabel ? ` · Today's Target: ${blk.videoSliceLabel}` : ''}
+                  {goalNotesPart ? ` · Notes ${goalNotesPart.title}` : ''}
                 </span>
                 {resolvedVideoInfo && (
                   <p className="truncate text-[11px] text-[#5C5447] dark:text-[#9D9384]">
@@ -1010,6 +1035,16 @@ export const TodayGoalScreen: React.FC<TodayGoalScreenProps> = ({
                 chapterId={effectiveChapterId ?? blk.chapterId ?? videoKey}
                 chapterName={blk.chapterName}
                 maxHeightClass="max-h-[260px]"
+                sliceStartSec={goalSlice?.startSec ?? 0}
+                sliceEndSec={goalSlice?.endSec ?? null}
+                sliceLabel={goalSlice?.label}
+                goalId={blk.id}
+                onGoalComplete={() => {
+                  if (!blk.completed) {
+                    toggleScheduleBlock(blk.id, true);
+                  }
+                  void ensureVideoNotesForGoal(blk);
+                }}
                 onOpenRevisionNotes={
                   effectiveChapterId
                     ? () => {

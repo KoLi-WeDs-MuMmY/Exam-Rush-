@@ -49,6 +49,7 @@
     --orb-2: rgba(140, 150, 165, 0.12);
     --accent-ring: rgba(244, 244, 245, 0.4);
     --accent-solid: #E9E9EC;
+    --subject-aura-tint: linear-gradient(145deg, rgba(255, 255, 255, 0.07) 0%, rgba(255, 255, 255, 0.02) 100%);
   }
 
   /* Claude: warm paper, terracotta accent */
@@ -70,16 +71,17 @@
     --btn-primary-fg: #FFF7F1;
     --btn-primary-glow: 0 12px 26px -12px rgba(193, 95, 60, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.28);
     --orb-1: rgba(193, 95, 60, 0.16);
-    --orb-2: rgba(120, 130, 190, 0.14);
+    --orb-2: rgba(120, 98, 76, 0.14);
     --accent-ring: rgba(193, 95, 60, 0.32);
     --accent-solid: #B0512F;
+    --subject-aura-tint: linear-gradient(145deg, rgba(193, 95, 60, 0.09) 0%, rgba(34, 31, 27, 0.03) 100%);
   }
 
   /* Gemini: cool white with Google blue and violet */
   [data-theme="gemini"] {
     --bg-main: #F4F6FC;
     --bg-mesh: radial-gradient(112% 78% at 6% 0%, rgba(66, 133, 244, 0.18) 0%, transparent 56%),
-               radial-gradient(100% 76% at 96% 100%, rgba(155, 114, 203, 0.18) 0%, transparent 58%),
+               radial-gradient(100% 76% at 96% 100%, rgba(66, 133, 244, 0.1) 0%, transparent 58%),
                linear-gradient(158deg, #FAFBFF 0%, #F1F4FD 54%, #EBEFFB 100%);
     --text-main: #191B22;
     --text-dim: #5F6577;
@@ -90,13 +92,14 @@
     --border-rim-hover: rgba(66, 133, 244, 0.36);
     --card-shadow: 0 18px 42px -20px rgba(30, 45, 90, 0.2), inset 0 1px 0 #FFFFFF;
     --card-shadow-hover: 0 26px 58px -18px rgba(30, 45, 90, 0.26), 0 10px 24px -12px rgba(66, 133, 244, 0.2), inset 0 1px 1px #FFFFFF;
-    --btn-primary-bg: linear-gradient(135deg, #4285F4 0%, #7A5AF8 100%);
+    --btn-primary-bg: linear-gradient(135deg, #4285F4 0%, #2F6BD8 100%);
     --btn-primary-fg: #FFFFFF;
     --btn-primary-glow: 0 12px 26px -12px rgba(66, 133, 244, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.32);
     --orb-1: rgba(66, 133, 244, 0.18);
-    --orb-2: rgba(155, 114, 203, 0.16);
+    --orb-2: rgba(66, 133, 244, 0.12);
     --accent-ring: rgba(66, 133, 244, 0.34);
     --accent-solid: #3367D6;
+    --subject-aura-tint: linear-gradient(145deg, rgba(66, 133, 244, 0.08) 0%, rgba(25, 27, 34, 0.03) 100%);
   }
 
   /* Liquid Glass: deep translucent blue with ice light */
@@ -121,6 +124,7 @@
     --orb-2: rgba(127, 227, 255, 0.2);
     --accent-ring: rgba(190, 224, 255, 0.44);
     --accent-solid: #9FD2FF;
+    --subject-aura-tint: linear-gradient(145deg, rgba(165, 200, 255, 0.1) 0%, rgba(127, 227, 255, 0.04) 100%);
   }
 
   /* =========================================================
@@ -246,9 +250,10 @@
     border-radius: 1.25rem;
     border: 1px solid var(--border-rim, rgba(233, 226, 212, 0.16));
     background-image: var(--surface-grad);
-    backdrop-filter: blur(24px) saturate(130%);
-    -webkit-backdrop-filter: blur(24px) saturate(130%);
-    box-shadow: var(--card-shadow);
+    /* 40% translucent liquid glass: light tint, heavy blur, soft inset light */
+    backdrop-filter: blur(26px) saturate(140%);
+    -webkit-backdrop-filter: blur(26px) saturate(140%);
+    box-shadow: var(--card-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.14);
     transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
                 box-shadow 260ms cubic-bezier(0.22, 1, 0.36, 1),
                 border-color 220ms ease,
@@ -369,24 +374,160 @@
     animation: orbFloatReverse 22s ease-in-out infinite;
   }
 
-  /* Subject Accent Tints (matches the morning flashcard deck) */
-  .subject-aura-maths {
-    background-image: linear-gradient(145deg, rgba(37, 99, 235, 0.14) 0%, rgba(30, 58, 138, 0.08) 100%), var(--surface-grad);
-  }
-  .subject-aura-science {
-    background-image: linear-gradient(145deg, rgba(13, 148, 136, 0.14) 0%, rgba(15, 118, 110, 0.08) 100%), var(--surface-grad);
-  }
-  .subject-aura-sst {
-    background-image: linear-gradient(145deg, rgba(217, 119, 6, 0.14) 0%, rgba(146, 64, 14, 0.08) 100%), var(--surface-grad);
-  }
-  .subject-aura-english {
-    background-image: linear-gradient(145deg, rgba(124, 58, 237, 0.14) 0%, rgba(91, 33, 182, 0.08) 100%), var(--surface-grad);
-  }
-  .subject-aura-kannada {
-    background-image: linear-gradient(145deg, rgba(5, 150, 105, 0.14) 0%, rgba(4, 120, 87, 0.08) 100%), var(--surface-grad);
-  }
+  /* Subject Aura: one neutral theme tint only. No rainbow per-subject colours. */
+  .subject-aura-maths,
+  .subject-aura-science,
+  .subject-aura-sst,
+  .subject-aura-english,
+  .subject-aura-kannada,
   .subject-aura-computer {
-    background-image: linear-gradient(145deg, rgba(2, 132, 199, 0.14) 0%, rgba(3, 105, 161, 0.08) 100%), var(--surface-grad);
+    background-image: var(--subject-aura-tint, linear-gradient(145deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.02) 100%)), var(--surface-grad);
+  }
+
+  /* =========================================================
+     4. 3D MOTION, FLOATING CARDS & 40% LIQUID GLASS
+     Each page stays inside 2-3 colours from its theme.
+     ========================================================= */
+  @keyframes float3dY {
+    0%, 100% {
+      transform: perspective(1200px) translate3d(0, 0, 0) rotateX(0deg);
+    }
+    50% {
+      transform: perspective(1200px) translate3d(0, -6px, 14px) rotateX(0.8deg);
+    }
+  }
+
+  @keyframes spin3dRing {
+    0% {
+      transform: rotateX(64deg) rotateZ(0deg);
+    }
+    100% {
+      transform: rotateX(64deg) rotateZ(360deg);
+    }
+  }
+
+  @keyframes spin3dCube {
+    0% {
+      transform: translateY(0) rotateX(0deg) rotateY(0deg);
+    }
+    50% {
+      transform: translateY(-22px) rotateX(180deg) rotateY(180deg);
+    }
+    100% {
+      transform: translateY(0) rotateX(360deg) rotateY(360deg);
+    }
+  }
+
+  @keyframes driftGlassOrb {
+    0%, 100% {
+      transform: translate3d(0, 0, 0) scale(1);
+      opacity: 0.75;
+    }
+    50% {
+      transform: translate3d(26px, -30px, 30px) scale(1.08);
+      opacity: 1;
+    }
+  }
+
+  @keyframes sheenSweep {
+    0% {
+      transform: translateX(-120%) skewX(-18deg);
+    }
+    100% {
+      transform: translateX(220%) skewX(-18deg);
+    }
+  }
+
+  .float-3d {
+    animation: float3dY 6.5s ease-in-out infinite;
+    will-change: transform;
+  }
+
+  .float-3d-slow {
+    animation: float3dY 9s ease-in-out infinite;
+  }
+
+  .float-3d-delay {
+    animation: float3dY 7.5s ease-in-out 1.2s infinite;
+  }
+
+  html[data-fx="minimal"] .float-3d,
+  html[data-fx="minimal"] .float-3d-slow,
+  html[data-fx="minimal"] .float-3d-delay {
+    animation: none;
+  }
+
+  /* 40% translucent liquid glass with depth shadow */
+  .liquid-glass-40 {
+    background-color: color-mix(in srgb, var(--bg-main, #0A0A0B) 60%, transparent);
+    background-image: var(--surface-grad);
+    border: 1px solid var(--border-rim, rgba(255, 255, 255, 0.14));
+    backdrop-filter: blur(26px) saturate(140%);
+    -webkit-backdrop-filter: blur(26px) saturate(140%);
+    box-shadow:
+      0 26px 60px -22px rgba(0, 0, 0, 0.7),
+      0 10px 24px -16px rgba(0, 0, 0, 0.5),
+      inset 0 1px 0 rgba(255, 255, 255, 0.2),
+      inset 0 -1px 0 rgba(0, 0, 0, 0.25);
+  }
+
+  /* Animated 3D background scene (floating rings, cubes, glass orbs) */
+  .bg-3d-scene {
+    position: fixed;
+    inset: 0;
+    z-index: -10;
+    overflow: hidden;
+    pointer-events: none;
+    perspective: 1000px;
+  }
+
+  .bg-3d-ring {
+    position: absolute;
+    border-radius: 9999px;
+    border: 1px solid var(--border-rim, rgba(255, 255, 255, 0.14));
+    border-top-color: var(--accent-ring, rgba(255, 255, 255, 0.4));
+    box-shadow: 0 20px 50px -22px rgba(0, 0, 0, 0.55);
+    animation: spin3dRing 26s linear infinite;
+    opacity: 0.55;
+  }
+
+  .bg-3d-ring-2 {
+    animation-duration: 38s;
+    animation-direction: reverse;
+    opacity: 0.35;
+  }
+
+  .bg-3d-cube {
+    position: absolute;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    border: 1px solid var(--border-rim-hover, rgba(255, 255, 255, 0.3));
+    background-image: var(--surface-grad);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    animation: spin3dCube 18s ease-in-out infinite;
+    opacity: 0.65;
+  }
+
+  .bg-3d-orb {
+    position: absolute;
+    border-radius: 9999px;
+    background-image: var(--surface-subtle-grad);
+    border: 1px solid var(--border-rim, rgba(255, 255, 255, 0.14));
+    backdrop-filter: blur(22px) saturate(140%);
+    -webkit-backdrop-filter: blur(22px) saturate(140%);
+    box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.6), inset 0 2px 4px rgba(255, 255, 255, 0.22);
+    animation: driftGlassOrb 16s ease-in-out infinite;
+    opacity: 0.8;
+  }
+
+  html[data-fx="minimal"] .bg-3d-ring,
+  html[data-fx="minimal"] .bg-3d-cube,
+  html[data-fx="minimal"] .bg-3d-orb {
+    animation: none;
+    opacity: 0.25;
   }
 
   /* 3D Flashcard Flip Mechanics */

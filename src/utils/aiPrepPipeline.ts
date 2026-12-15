@@ -1,6 +1,7 @@
 import { SUBJECT_MAP } from '../data/curriculum';
 import { SubjectId } from '../types/study';
 import { extractYouTubeVideoId } from './youtube';
+import { parseGoalVideoSlice } from './mathFormat';
 import {
   generateChapterNotesFromApi,
   loadAiChapterNotes,
@@ -40,6 +41,11 @@ export interface PrepTarget {
   chapterName: string;
   subjectId: SubjectId;
   videoId?: string | null;
+  goalId?: string;
+  goalTitle?: string;
+  sliceLabel?: string;
+  sliceStartSec?: number;
+  sliceEndSec?: number | null;
 }
 
 const STORAGE_KEY = 'cbse10_goal_prep_v1';
@@ -116,6 +122,11 @@ async function runNotesStage(target: PrepTarget): Promise<string[]> {
     existingNotes: existing?.notes ?? '',
     videoId: target.videoId ?? null,
     modelChoice: 'flash',
+    goalId: target.goalId,
+    goalTitle: target.goalTitle,
+    sliceLabel: target.sliceLabel,
+    sliceStartSec: target.sliceStartSec,
+    sliceEndSec: target.sliceEndSec,
   });
 
   setStage(target, 'timeline');
@@ -139,6 +150,9 @@ async function runQuizStage(target: PrepTarget, timeline: string[]): Promise<voi
       durationSeconds: 0,
       modelChoice: 'flash',
       timeline,
+      sliceLabel: target.sliceLabel,
+      sliceStartSec: target.sliceStartSec,
+      sliceEndSec: target.sliceEndSec,
       notesDigest: (notes?.notes ?? '').slice(0, 4000),
     }),
   });
@@ -202,10 +216,13 @@ export function queueChapterPrep(target: PrepTarget): void {
 /** Extracts a usable video id for a chapter from the saved chapter video URL. */
 export function resolveTargetsFromBlocks(
   blocks: Array<{
+    id?: string;
     chapterId?: string;
     chapterName?: string;
     title?: string;
     subjectId: SubjectId;
+    videoSliceLabel?: string;
+    targetOutput?: string;
   }>,
   videoUrlForChapter: (chapterId: string) => string | undefined
 ): PrepTarget[] {
@@ -213,14 +230,22 @@ export function resolveTargetsFromBlocks(
   const targets: PrepTarget[] = [];
   for (const blk of blocks) {
     const chapterId = blk.chapterId;
-    if (!chapterId || seen.has(chapterId)) continue;
-    seen.add(chapterId);
+    if (!chapterId) continue;
+    const slice = parseGoalVideoSlice(blk.videoSliceLabel, blk.targetOutput);
+    const dedupeKey = `${chapterId}::${slice?.label ?? 'full'}`;
+    if (seen.has(dedupeKey)) continue;
+    seen.add(dedupeKey);
     const url = videoUrlForChapter(chapterId);
     targets.push({
       chapterId,
       chapterName: blk.chapterName || blk.title || chapterId,
       subjectId: blk.subjectId,
       videoId: url ? extractYouTubeVideoId(url) : null,
+      goalId: blk.id,
+      goalTitle: blk.chapterName || blk.title,
+      sliceLabel: slice?.label,
+      sliceStartSec: slice?.startSec,
+      sliceEndSec: slice?.endSec,
     });
   }
   return targets;
